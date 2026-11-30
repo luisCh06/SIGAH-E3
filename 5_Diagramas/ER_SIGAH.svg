@@ -1,0 +1,477 @@
+<svg width="964pt" height="734pt"
+ viewBox="0.00 0.00 964.00 734.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 730)">
+<title>ER</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-730 960,-730 960,4 -4,4"/>
+<!-- rol -->
+<g id="node1" class="node">
+<title>rol</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="202.5,-647 202.5,-703 267.5,-703 267.5,-647 202.5,-647"/>
+<polygon fill="#0f766e" stroke="transparent" points="204,-684 204,-702 267,-702 267,-684 204,-684"/>
+<text text-anchor="start" x="228" y="-691.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">rol</text>
+<text text-anchor="start" x="207" y="-673.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="223" y="-673.2" font-family="Arial" font-size="11.00"> id_rol</text>
+<text text-anchor="start" x="207" y="-655.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="224" y="-655.2" font-family="Arial" font-size="11.00"> nombre</text>
+<polygon fill="none" stroke="#0f766e" points="202.5,-647 202.5,-703 267.5,-703 267.5,-647 202.5,-647"/>
+</g>
+<!-- usuario -->
+<g id="node2" class="node">
+<title>usuario</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="476,-670 476,-726 553,-726 553,-670 476,-670"/>
+<polygon fill="#0f766e" stroke="transparent" points="477.5,-707 477.5,-725 552.5,-725 552.5,-707 477.5,-707"/>
+<text text-anchor="start" x="495" y="-714.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">usuario</text>
+<text text-anchor="start" x="480.5" y="-696.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="496.5" y="-696.2" font-family="Arial" font-size="11.00"> id_usuario</text>
+<text text-anchor="start" x="480.5" y="-678.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="497.5" y="-678.2" font-family="Arial" font-size="11.00"> username</text>
+<polygon fill="none" stroke="#0f766e" points="476,-670 476,-726 553,-726 553,-670 476,-670"/>
+</g>
+<!-- rol&#45;&gt;usuario -->
+<g id="edge1" class="edge">
+<title>rol&#45;&gt;usuario</title>
+<path fill="none" stroke="#1f2937" d="M277.77,-678.46C325.74,-682.44 404.64,-688.98 457.81,-693.38"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="268.15,-682.68 268.97,-672.72 270.97,-672.88 270.14,-682.85 268.15,-682.68"/>
+<polyline fill="none" stroke="#1f2937" points="267.56,-677.62 272.55,-678.03 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="273.13,-683.09 273.96,-673.13 275.95,-673.29 275.12,-683.26 273.13,-683.09"/>
+<polyline fill="none" stroke="#1f2937" points="272.55,-678.03 277.53,-678.44 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="465.82,-694.05 475.41,-699.36 470.8,-694.46 475.78,-694.87 475.78,-694.87 475.78,-694.87 470.8,-694.46 476.15,-690.39 465.82,-694.05 465.82,-694.05"/>
+<ellipse fill="none" stroke="#1f2937" cx="461.83" cy="-693.72" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-694.2" font-family="Arial" font-size="11.00" fill="#374151">rol</text>
+</g>
+<!-- notificacion -->
+<g id="node13" class="node">
+<title>notificacion</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="467,-610 467,-648 562,-648 562,-610 467,-610"/>
+<polygon fill="#0f766e" stroke="transparent" points="468.5,-629 468.5,-647 561.5,-647 561.5,-629 468.5,-629"/>
+<text text-anchor="start" x="484" y="-636.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">notificacion</text>
+<text text-anchor="start" x="471.5" y="-618.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="487.5" y="-618.2" font-family="Arial" font-size="11.00"> id_notificacion</text>
+<polygon fill="none" stroke="#0f766e" points="467,-610 467,-648 562,-648 562,-610 467,-610"/>
+</g>
+<!-- rol&#45;&gt;notificacion -->
+<g id="edge11" class="edge">
+<title>rol&#45;&gt;notificacion</title>
+<path fill="none" stroke="#9ca3af" d="M280.42,-667.64C325.85,-660.11 396.91,-648.33 448.63,-639.75"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="269.37,-674.54 267.73,-664.67 269.7,-664.34 271.34,-674.21 269.37,-674.54"/>
+<polyline fill="none" stroke="#9ca3af" points="267.56,-669.77 272.5,-668.95 "/>
+<ellipse fill="none" stroke="#9ca3af" cx="276.44" cy="-668.3" rx="4" ry="4"/>
+<polygon fill="#9ca3af" stroke="#9ca3af" points="456.86,-638.39 467.47,-641.19 461.8,-637.57 466.73,-636.75 466.73,-636.75 466.73,-636.75 461.8,-637.57 465.99,-632.31 456.86,-638.39 456.86,-638.39"/>
+<ellipse fill="none" stroke="#9ca3af" cx="452.92" cy="-639.04" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-663.2" font-family="Arial" font-size="11.00" fill="#6b7280">rol dest</text>
+</g>
+<!-- paciente -->
+<g id="node3" class="node">
+<title>paciente</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="0,-103 0,-159 82,-159 82,-103 0,-103"/>
+<polygon fill="#0f766e" stroke="transparent" points="1,-140 1,-158 81,-158 81,-140 1,-140"/>
+<text text-anchor="start" x="18.5" y="-147.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">paciente</text>
+<text text-anchor="start" x="4" y="-129.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="20" y="-129.2" font-family="Arial" font-size="11.00"> id_paciente</text>
+<text text-anchor="start" x="4" y="-111.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="21" y="-111.2" font-family="Arial" font-size="11.00"> cedula</text>
+<polygon fill="none" stroke="#0f766e" points="0,-103 0,-159 82,-159 82,-103 0,-103"/>
+</g>
+<!-- expediente_clinico -->
+<g id="node4" class="node">
+<title>expediente_clinico</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="181,0 181,-74 289,-74 289,0 181,0"/>
+<polygon fill="#0f766e" stroke="transparent" points="182,-55 182,-73 288,-73 288,-55 182,-55"/>
+<text text-anchor="start" x="186" y="-62.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">expediente_clinico</text>
+<text text-anchor="start" x="185" y="-44.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="201" y="-44.2" font-family="Arial" font-size="11.00"> id_expediente</text>
+<text text-anchor="start" x="185" y="-26.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="202" y="-26.2" font-family="Arial" font-size="11.00"> id_paciente</text>
+<text text-anchor="start" x="185" y="-8.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="202" y="-8.2" font-family="Arial" font-size="11.00"> num_expediente</text>
+<polygon fill="none" stroke="#0f766e" points="181,0 181,-74 289,-74 289,0 181,0"/>
+</g>
+<!-- paciente&#45;&gt;expediente_clinico -->
+<g id="edge2" class="edge">
+<title>paciente&#45;&gt;expediente_clinico</title>
+<path fill="none" stroke="#1f2937" d="M83.19,-96.66C92.03,-90.25 101.56,-84 111,-79 128.82,-69.55 149.2,-61.58 168.17,-55.21"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="78.75,-106.22 72.76,-98.21 74.36,-97.02 80.35,-105.03 78.75,-106.22"/>
+<polyline fill="none" stroke="#1f2937" points="74.96,-102.82 78.96,-99.82 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="82.76,-103.23 76.77,-95.22 78.37,-94.02 84.36,-102.03 82.76,-103.23"/>
+<polyline fill="none" stroke="#1f2937" points="78.96,-99.82 82.96,-96.83 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="178.22,-46.7 181.3,-56.22 179.39,-56.83 176.31,-47.32 178.22,-46.7"/>
+<polyline fill="none" stroke="#1f2937" points="180.71,-51.15 175.95,-52.69 "/>
+<ellipse fill="none" stroke="#1f2937" cx="172.14" cy="-53.92" rx="4" ry="4"/>
+<text text-anchor="middle" x="131.5" y="-82.2" font-family="Arial" font-size="11.00" fill="#374151">paciente</text>
+</g>
+<!-- turno -->
+<g id="node5" class="node">
+<title>turno</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="187,-389 187,-463 283,-463 283,-389 187,-389"/>
+<polygon fill="#0f766e" stroke="transparent" points="188,-444 188,-462 282,-462 282,-444 188,-444"/>
+<text text-anchor="start" x="220.5" y="-451.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">turno</text>
+<text text-anchor="start" x="191" y="-433.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="207" y="-433.2" font-family="Arial" font-size="11.00"> id_turno</text>
+<text text-anchor="start" x="191" y="-415.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="208" y="-415.2" font-family="Arial" font-size="11.00"> numero_turno</text>
+<text text-anchor="start" x="191" y="-397.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="208" y="-397.2" font-family="Arial" font-size="11.00"> fecha_turno</text>
+<polygon fill="none" stroke="#0f766e" points="187,-389 187,-463 283,-463 283,-389 187,-389"/>
+</g>
+<!-- paciente&#45;&gt;turno -->
+<g id="edge3" class="edge">
+<title>paciente&#45;&gt;turno</title>
+<path fill="none" stroke="#1f2937" d="M79.5,-166.92C80.35,-167.94 81.19,-168.97 82,-170 133.21,-235.05 179.84,-318.91 207.57,-372.58"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="69.53,-163.22 77.01,-156.58 78.34,-158.08 70.86,-164.72 69.53,-163.22"/>
+<polyline fill="none" stroke="#1f2937" points="72.61,-159.16 75.93,-162.89 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="72.85,-166.96 80.33,-160.32 81.66,-161.82 74.18,-168.46 72.85,-166.96"/>
+<polyline fill="none" stroke="#1f2937" points="75.93,-162.89 79.25,-166.63 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="211.35,-379.98 211.89,-390.93 213.62,-384.43 215.9,-388.88 215.9,-388.88 215.9,-388.88 213.62,-384.43 219.91,-386.84 211.35,-379.98 211.35,-379.98"/>
+<ellipse fill="none" stroke="#1f2937" cx="209.53" cy="-376.41" rx="4" ry="4"/>
+<text text-anchor="middle" x="131.5" y="-274.2" font-family="Arial" font-size="11.00" fill="#374151">paciente</text>
+</g>
+<!-- atencion_emergencia -->
+<g id="node18" class="node">
+<title>atencion_emergencia</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="318,-142 318,-180 438,-180 438,-142 318,-142"/>
+<polygon fill="#0f766e" stroke="transparent" points="319,-161 319,-179 437,-179 437,-161 319,-161"/>
+<text text-anchor="start" x="322" y="-168.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">atencion_emergencia</text>
+<text text-anchor="start" x="322" y="-150.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="338" y="-150.2" font-family="Arial" font-size="11.00"> id_emergencia</text>
+<polygon fill="none" stroke="#0f766e" points="318,-142 318,-180 438,-180 438,-142 318,-142"/>
+</g>
+<!-- paciente&#45;&gt;atencion_emergencia -->
+<g id="edge17" class="edge">
+<title>paciente&#45;&gt;atencion_emergencia</title>
+<path fill="none" stroke="#1f2937" d="M92.12,-135.49C147.01,-140.4 235.72,-148.35 299.58,-154.07"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="82.63,-139.66 83.52,-129.7 85.51,-129.88 84.62,-139.84 82.63,-139.66"/>
+<polyline fill="none" stroke="#1f2937" points="82.08,-134.59 87.06,-135.03 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="87.61,-140.1 88.5,-130.14 90.49,-130.32 89.6,-140.28 87.61,-140.1"/>
+<polyline fill="none" stroke="#1f2937" points="87.06,-135.03 92.04,-135.48 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="307.74,-154.8 317.3,-160.17 312.72,-155.24 317.7,-155.69 317.7,-155.69 317.7,-155.69 312.72,-155.24 318.1,-151.21 307.74,-154.8 307.74,-154.8"/>
+<ellipse fill="none" stroke="#1f2937" cx="303.76" cy="-154.44" rx="4" ry="4"/>
+<text text-anchor="middle" x="131.5" y="-143.2" font-family="Arial" font-size="11.00" fill="#374151">paciente</text>
+</g>
+<!-- registro_morgue -->
+<g id="node19" class="node">
+<title>registro_morgue</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="664,-91 664,-147 768,-147 768,-91 664,-91"/>
+<polygon fill="#0f766e" stroke="transparent" points="665,-128 665,-146 767,-146 767,-128 665,-128"/>
+<text text-anchor="start" x="672" y="-135.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">registro_morgue</text>
+<text text-anchor="start" x="668" y="-117.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="684" y="-117.2" font-family="Arial" font-size="11.00"> id_morgue</text>
+<text text-anchor="start" x="668" y="-99.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="685" y="-99.2" font-family="Arial" font-size="11.00"> num_certificado</text>
+<polygon fill="none" stroke="#0f766e" points="664,-91 664,-147 768,-147 768,-91 664,-91"/>
+</g>
+<!-- paciente&#45;&gt;registro_morgue -->
+<g id="edge18" class="edge">
+<title>paciente&#45;&gt;registro_morgue</title>
+<path fill="none" stroke="#1f2937" d="M92.44,-128.15C147.76,-125.17 239.17,-120.71 318,-119 432.87,-116.5 566.47,-117.26 645.71,-118.09"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="83.48,-133.64 82.93,-123.66 84.93,-123.55 85.47,-133.53 83.48,-133.64"/>
+<polyline fill="none" stroke="#1f2937" points="82.21,-128.7 87.2,-128.43 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="88.47,-133.37 87.93,-123.39 89.92,-123.28 90.46,-133.26 88.47,-133.37"/>
+<polyline fill="none" stroke="#1f2937" points="87.2,-128.43 92.19,-128.16 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="653.92,-118.18 663.87,-122.79 658.92,-118.24 663.92,-118.29 663.92,-118.29 663.92,-118.29 658.92,-118.24 663.97,-113.79 653.92,-118.18 653.92,-118.18"/>
+<ellipse fill="none" stroke="#1f2937" cx="649.92" cy="-118.14" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-122.2" font-family="Arial" font-size="11.00" fill="#374151">paciente</text>
+</g>
+<!-- brazalete -->
+<g id="node6" class="node">
+<title>brazalete</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="471.5,-514 471.5,-588 557.5,-588 557.5,-514 471.5,-514"/>
+<polygon fill="#0f766e" stroke="transparent" points="472.5,-569 472.5,-587 556.5,-587 556.5,-569 472.5,-569"/>
+<text text-anchor="start" x="490.5" y="-576.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">brazalete</text>
+<text text-anchor="start" x="475.5" y="-558.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="491.5" y="-558.2" font-family="Arial" font-size="11.00"> id_brazalete</text>
+<text text-anchor="start" x="475.5" y="-540.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="492.5" y="-540.2" font-family="Arial" font-size="11.00"> id_turno</text>
+<text text-anchor="start" x="475.5" y="-522.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="492.5" y="-522.2" font-family="Arial" font-size="11.00"> codigo</text>
+<polygon fill="none" stroke="#0f766e" points="471.5,-514 471.5,-588 557.5,-588 557.5,-514 471.5,-514"/>
+</g>
+<!-- turno&#45;&gt;brazalete -->
+<g id="edge4" class="edge">
+<title>turno&#45;&gt;brazalete</title>
+<path fill="none" stroke="#1f2937" d="M292.09,-462.03C300.63,-466.98 309.45,-471.8 318,-476 364.22,-498.72 419.15,-519.26 459,-533.08"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="281.63,-461.66 286.71,-453.05 288.43,-454.06 283.35,-462.67 281.63,-461.66"/>
+<polyline fill="none" stroke="#1f2937" points="283.31,-456.84 287.61,-459.39 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="285.93,-464.2 291.02,-455.59 292.74,-456.61 287.65,-465.22 285.93,-464.2"/>
+<polyline fill="none" stroke="#1f2937" points="287.61,-459.39 291.92,-461.93 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="472.06,-532.27 468.81,-541.73 466.92,-541.08 470.16,-531.62 472.06,-532.27"/>
+<polyline fill="none" stroke="#1f2937" points="471.38,-537.32 466.65,-535.7 "/>
+<ellipse fill="none" stroke="#1f2937" cx="462.87" cy="-534.4" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-528.2" font-family="Arial" font-size="11.00" fill="#374151">turno</text>
+</g>
+<!-- signos_vitales -->
+<g id="node7" class="node">
+<title>signos_vitales</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="472.5,-454 472.5,-492 556.5,-492 556.5,-454 472.5,-454"/>
+<polygon fill="#0f766e" stroke="transparent" points="473.5,-473 473.5,-491 555.5,-491 555.5,-473 473.5,-473"/>
+<text text-anchor="start" x="476.5" y="-480.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">signos_vitales</text>
+<text text-anchor="start" x="476.5" y="-462.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="492.5" y="-462.2" font-family="Arial" font-size="11.00"> id_signos</text>
+<polygon fill="none" stroke="#0f766e" points="472.5,-454 472.5,-492 556.5,-492 556.5,-454 472.5,-454"/>
+</g>
+<!-- turno&#45;&gt;signos_vitales -->
+<g id="edge5" class="edge">
+<title>turno&#45;&gt;signos_vitales</title>
+<path fill="none" stroke="#1f2937" d="M293.05,-435.66C340.08,-443.63 406.57,-454.89 454.21,-462.96"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="283.23,-439.07 284.9,-429.21 286.87,-429.54 285.2,-439.4 283.23,-439.07"/>
+<polyline fill="none" stroke="#1f2937" points="283.07,-433.97 288,-434.81 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="288.15,-439.9 289.82,-430.05 291.8,-430.38 290.13,-440.24 288.15,-439.9"/>
+<polyline fill="none" stroke="#1f2937" points="288,-434.81 292.93,-435.64 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="462.23,-464.32 471.34,-470.42 467.16,-465.15 472.09,-465.99 472.09,-465.99 472.09,-465.99 467.16,-465.15 472.85,-461.55 462.23,-464.32 462.23,-464.32"/>
+<ellipse fill="none" stroke="#1f2937" cx="458.29" cy="-463.65" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-462.2" font-family="Arial" font-size="11.00" fill="#374151">turno</text>
+</g>
+<!-- consulta -->
+<g id="node8" class="node">
+<title>consulta</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="473.5,-298 473.5,-354 555.5,-354 555.5,-298 473.5,-298"/>
+<polygon fill="#0f766e" stroke="transparent" points="474.5,-335 474.5,-353 554.5,-353 554.5,-335 474.5,-335"/>
+<text text-anchor="start" x="491.5" y="-342.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">consulta</text>
+<text text-anchor="start" x="477.5" y="-324.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="493.5" y="-324.2" font-family="Arial" font-size="11.00"> id_consulta</text>
+<text text-anchor="start" x="477.5" y="-306.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="494.5" y="-306.2" font-family="Arial" font-size="11.00"> id_turno</text>
+<polygon fill="none" stroke="#0f766e" points="473.5,-298 473.5,-354 555.5,-354 555.5,-298 473.5,-298"/>
+</g>
+<!-- turno&#45;&gt;consulta -->
+<g id="edge6" class="edge">
+<title>turno&#45;&gt;consulta</title>
+<path fill="none" stroke="#1f2937" d="M292.8,-405.53C342.17,-387.74 413.1,-362.18 461.12,-344.88"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="285.71,-413.4 282.32,-403.99 284.2,-403.32 287.59,-412.72 285.71,-413.4"/>
+<polyline fill="none" stroke="#1f2937" points="283.07,-409.04 287.78,-407.34 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="290.41,-411.71 287.02,-402.3 288.91,-401.62 292.3,-411.03 290.41,-411.71"/>
+<polyline fill="none" stroke="#1f2937" points="287.78,-407.34 292.48,-405.65 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="470.78,-336.08 474.17,-345.49 472.29,-346.17 468.9,-336.76 470.78,-336.08"/>
+<polyline fill="none" stroke="#1f2937" points="473.41,-340.45 468.71,-342.14 "/>
+<ellipse fill="none" stroke="#1f2937" cx="464.95" cy="-343.5" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-396.2" font-family="Arial" font-size="11.00" fill="#374151">turno</text>
+</g>
+<!-- orden_examen -->
+<g id="node10" class="node">
+<title>orden_examen</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="471.5,-221 471.5,-259 557.5,-259 557.5,-221 471.5,-221"/>
+<polygon fill="#0f766e" stroke="transparent" points="472.5,-240 472.5,-258 556.5,-258 556.5,-240 472.5,-240"/>
+<text text-anchor="start" x="475.5" y="-247.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">orden_examen</text>
+<text text-anchor="start" x="475.5" y="-229.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="491.5" y="-229.2" font-family="Arial" font-size="11.00"> id_orden</text>
+<polygon fill="none" stroke="#0f766e" points="471.5,-221 471.5,-259 557.5,-259 557.5,-221 471.5,-221"/>
+</g>
+<!-- turno&#45;&gt;orden_examen -->
+<g id="edge8" class="edge">
+<title>turno&#45;&gt;orden_examen</title>
+<path fill="none" stroke="#1f2937" d="M272.11,-381.18C285.51,-366.29 301.49,-350.36 318,-338 360.19,-306.41 414.11,-280.27 454.63,-262.95"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="269.76,-391.41 262.26,-384.8 263.58,-383.3 271.09,-389.91 269.76,-391.41"/>
+<polyline fill="none" stroke="#1f2937" points="265.35,-388.86 268.66,-385.11 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="273.07,-387.66 265.57,-381.05 266.89,-379.55 274.39,-386.16 273.07,-387.66"/>
+<polyline fill="none" stroke="#1f2937" points="268.66,-385.11 271.96,-381.35 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="462.15,-259.81 473.11,-260.12 466.76,-257.89 471.38,-255.96 471.38,-255.96 471.38,-255.96 466.76,-257.89 469.65,-251.81 462.15,-259.81 462.15,-259.81"/>
+<ellipse fill="none" stroke="#1f2937" cx="458.46" cy="-261.35" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-341.2" font-family="Arial" font-size="11.00" fill="#374151">turno</text>
+</g>
+<!-- turno&#45;&gt;notificacion -->
+<g id="edge12" class="edge">
+<title>turno&#45;&gt;notificacion</title>
+<path fill="none" stroke="#1f2937" d="M262.01,-474.41C276.16,-497.24 295.41,-523.47 318,-542 356.65,-573.71 408.7,-596.13 449.37,-610.25"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="251.5,-466.62 260.08,-461.47 261.11,-463.19 252.53,-468.33 251.5,-466.62"/>
+<polyline fill="none" stroke="#1f2937" points="255.28,-463.19 257.85,-467.47 "/>
+<ellipse fill="none" stroke="#1f2937" cx="259.91" cy="-470.91" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="457.11,-612.83 465.18,-620.25 461.85,-614.41 466.6,-615.98 466.6,-615.98 466.6,-615.98 461.85,-614.41 468.02,-611.71 457.11,-612.83 457.11,-612.83"/>
+<ellipse fill="none" stroke="#1f2937" cx="453.31" cy="-611.57" rx="4" ry="4"/>
+<text text-anchor="middle" x="378" y="-607.2" font-family="Arial" font-size="11.00" fill="#374151">turno</text>
+</g>
+<!-- diagnostico -->
+<g id="node9" class="node">
+<title>diagnostico</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="668,-307 668,-345 764,-345 764,-307 668,-307"/>
+<polygon fill="#0f766e" stroke="transparent" points="669,-326 669,-344 763,-344 763,-326 669,-326"/>
+<text text-anchor="start" x="685" y="-333.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">diagnostico</text>
+<text text-anchor="start" x="672" y="-315.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="688" y="-315.2" font-family="Arial" font-size="11.00"> id_diagnostico</text>
+<polygon fill="none" stroke="#0f766e" points="668,-307 668,-345 764,-345 764,-307 668,-307"/>
+</g>
+<!-- consulta&#45;&gt;diagnostico -->
+<g id="edge7" class="edge">
+<title>consulta&#45;&gt;diagnostico</title>
+<path fill="none" stroke="#1f2937" d="M566.1,-326C591.46,-326 622.47,-326 649.62,-326"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="556.87,-331 556.87,-321 558.87,-321 558.87,-331 556.87,-331"/>
+<polyline fill="none" stroke="#1f2937" points="555.87,-326 560.87,-326 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="561.87,-331 561.87,-321 563.87,-321 563.87,-331 561.87,-331"/>
+<polyline fill="none" stroke="#1f2937" points="560.87,-326 565.87,-326 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="657.67,-326 667.67,-330.5 662.67,-326 667.67,-326 667.67,-326 667.67,-326 662.67,-326 667.67,-321.5 657.67,-326 657.67,-326"/>
+<ellipse fill="none" stroke="#1f2937" cx="653.67" cy="-326" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-329.2" font-family="Arial" font-size="11.00" fill="#374151">consulta</text>
+</g>
+<!-- receta -->
+<g id="node14" class="node">
+<title>receta</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="680,-247 680,-285 752,-285 752,-247 680,-247"/>
+<polygon fill="#0f766e" stroke="transparent" points="681,-266 681,-284 751,-284 751,-266 681,-266"/>
+<text text-anchor="start" x="699.5" y="-273.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">receta</text>
+<text text-anchor="start" x="684" y="-255.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="700" y="-255.2" font-family="Arial" font-size="11.00"> id_receta</text>
+<polygon fill="none" stroke="#0f766e" points="680,-247 680,-285 752,-285 752,-247 680,-247"/>
+</g>
+<!-- consulta&#45;&gt;receta -->
+<g id="edge13" class="edge">
+<title>consulta&#45;&gt;receta</title>
+<path fill="none" stroke="#1f2937" d="M565.58,-310.94C595.03,-302.08 632.23,-290.89 662.14,-281.9"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="558.27,-318.36 555.39,-308.78 557.3,-308.21 560.18,-317.78 558.27,-318.36"/>
+<polyline fill="none" stroke="#1f2937" points="555.87,-313.86 560.66,-312.42 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="563.06,-316.92 560.18,-307.34 562.09,-306.77 564.97,-316.34 563.06,-316.92"/>
+<polyline fill="none" stroke="#1f2937" points="560.66,-312.42 565.45,-310.98 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="670.12,-279.5 680.99,-280.93 674.91,-278.06 679.7,-276.62 679.7,-276.62 679.7,-276.62 674.91,-278.06 678.4,-272.31 670.12,-279.5 670.12,-279.5"/>
+<ellipse fill="none" stroke="#1f2937" cx="666.29" cy="-280.65" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-306.2" font-family="Arial" font-size="11.00" fill="#374151">consulta</text>
+</g>
+<!-- hospitalizacion -->
+<g id="node16" class="node">
+<title>hospitalizacion</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="660,-463 660,-501 772,-501 772,-463 660,-463"/>
+<polygon fill="#0f766e" stroke="transparent" points="661,-482 661,-500 771,-500 771,-482 661,-482"/>
+<text text-anchor="start" x="676.5" y="-489.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">hospitalizacion</text>
+<text text-anchor="start" x="664" y="-471.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="680" y="-471.2" font-family="Arial" font-size="11.00"> id_hospitalizacion</text>
+<polygon fill="none" stroke="#0f766e" points="660,-463 660,-501 772,-501 772,-463 660,-463"/>
+</g>
+<!-- consulta&#45;&gt;hospitalizacion -->
+<g id="edge14" class="edge">
+<title>consulta&#45;&gt;hospitalizacion</title>
+<path fill="none" stroke="#1f2937" d="M558.5,-360.4C585.66,-382.31 617.99,-408.79 631,-421 644.76,-433.91 645.08,-440.45 660,-452 660.31,-452.24 660.63,-452.48 660.94,-452.72"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="548.28,-358.59 554.55,-350.8 556.11,-352.05 549.84,-359.84 548.28,-358.59"/>
+<polyline fill="none" stroke="#1f2937" points="550.64,-354.07 554.53,-357.2 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="552.17,-361.72 558.45,-353.94 560,-355.19 553.73,-362.98 552.17,-361.72"/>
+<polyline fill="none" stroke="#1f2937" points="554.53,-357.2 558.43,-360.34 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="667.82,-457.31 673.64,-466.6 671.98,-460.08 676.14,-462.85 676.14,-462.85 676.14,-462.85 671.98,-460.08 678.64,-459.11 667.82,-457.31 667.82,-457.31"/>
+<ellipse fill="none" stroke="#1f2937" cx="664.49" cy="-455.09" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-424.2" font-family="Arial" font-size="11.00" fill="#374151">consulta</text>
+</g>
+<!-- cita_control -->
+<g id="node17" class="node">
+<title>cita_control</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="674.5,-367 674.5,-441 757.5,-441 757.5,-367 674.5,-367"/>
+<polygon fill="#0f766e" stroke="transparent" points="676,-422 676,-440 757,-440 757,-422 676,-422"/>
+<text text-anchor="start" x="685" y="-429.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">cita_control</text>
+<text text-anchor="start" x="679" y="-411.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="695" y="-411.2" font-family="Arial" font-size="11.00"> id_cita</text>
+<text text-anchor="start" x="679" y="-393.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="696" y="-393.2" font-family="Arial" font-size="11.00"> id_medico</text>
+<text text-anchor="start" x="679" y="-375.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="696" y="-375.2" font-family="Arial" font-size="11.00"> fecha_hora</text>
+<polygon fill="none" stroke="#0f766e" points="674.5,-367 674.5,-441 757.5,-441 757.5,-367 674.5,-367"/>
+</g>
+<!-- consulta&#45;&gt;cita_control -->
+<g id="edge16" class="edge">
+<title>consulta&#45;&gt;cita_control</title>
+<path fill="none" stroke="#1f2937" d="M565.51,-345.55C593.48,-356.49 628.46,-370.17 657.55,-381.54"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="554.98,-346.81 558.62,-337.49 560.49,-338.22 556.85,-347.53 554.98,-346.81"/>
+<polyline fill="none" stroke="#1f2937" points="555.87,-341.78 560.53,-343.61 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="559.64,-348.63 563.28,-339.31 565.14,-340.04 561.5,-349.35 559.64,-348.63"/>
+<polyline fill="none" stroke="#1f2937" points="560.53,-343.61 565.19,-345.43 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="665.03,-384.46 672.71,-392.3 669.69,-386.28 674.35,-388.11 674.35,-388.11 674.35,-388.11 669.69,-386.28 675.98,-383.91 665.03,-384.46 665.03,-384.46"/>
+<ellipse fill="none" stroke="#1f2937" cx="661.31" cy="-383.01" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-372.2" font-family="Arial" font-size="11.00" fill="#374151">consulta</text>
+</g>
+<!-- consulta&#45;&gt;registro_morgue -->
+<g id="edge20" class="edge">
+<title>consulta&#45;&gt;registro_morgue</title>
+<path fill="none" stroke="#1f2937" d="M560.82,-289.44C583.76,-269.4 610.92,-243.15 631,-216 645.46,-196.45 642.81,-184.17 659.47,-161.15"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="554.97,-301.05 548.46,-293.47 549.97,-292.16 556.49,-299.75 554.97,-301.05"/>
+<polyline fill="none" stroke="#1f2937" points="550.96,-297.91 554.75,-294.66 "/>
+<ellipse fill="none" stroke="#1f2937" cx="557.78" cy="-292.05" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="664.6,-154.87 674.42,-149.98 667.77,-151 670.94,-147.13 670.94,-147.13 670.94,-147.13 667.77,-151 667.46,-144.28 664.6,-154.87 664.6,-154.87"/>
+<ellipse fill="none" stroke="#1f2937" cx="662.07" cy="-157.97" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-261.2" font-family="Arial" font-size="11.00" fill="#374151">consulta</text>
+</g>
+<!-- muestra -->
+<g id="node11" class="node">
+<title>muestra</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="675.5,-169 675.5,-225 756.5,-225 756.5,-169 675.5,-169"/>
+<polygon fill="#0f766e" stroke="transparent" points="677,-206 677,-224 756,-224 756,-206 677,-206"/>
+<text text-anchor="start" x="695" y="-213.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">muestra</text>
+<text text-anchor="start" x="680" y="-195.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="696" y="-195.2" font-family="Arial" font-size="11.00"> id_muestra</text>
+<text text-anchor="start" x="680" y="-177.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="697" y="-177.2" font-family="Arial" font-size="11.00"> id_orden</text>
+<polygon fill="none" stroke="#0f766e" points="675.5,-169 675.5,-225 756.5,-225 756.5,-169 675.5,-169"/>
+</g>
+<!-- orden_examen&#45;&gt;muestra -->
+<g id="edge9" class="edge">
+<title>orden_examen&#45;&gt;muestra</title>
+<path fill="none" stroke="#1f2937" d="M556.03,-216.4C567.03,-211.04 579.18,-206.04 591,-203 613.82,-197.13 639.76,-195.17 661.99,-194.87"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="550.24,-224.95 545.71,-216.04 547.49,-215.13 552.03,-224.04 550.24,-224.95"/>
+<polyline fill="none" stroke="#1f2937" points="547.08,-220.95 551.54,-218.68 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="554.7,-222.68 550.17,-213.77 551.95,-212.86 556.48,-221.78 554.7,-222.68"/>
+<polyline fill="none" stroke="#1f2937" points="551.54,-218.68 556,-216.41 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="674.3,-189.87 674.3,-199.87 672.3,-199.87 672.3,-189.87 674.3,-189.87"/>
+<polyline fill="none" stroke="#1f2937" points="675.3,-194.87 670.3,-194.87 "/>
+<ellipse fill="none" stroke="#1f2937" cx="666.3" cy="-194.87" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-206.2" font-family="Arial" font-size="11.00" fill="#374151">orden</text>
+</g>
+<!-- resultado_lab -->
+<g id="node12" class="node">
+<title>resultado_lab</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="870,-178 870,-216 956,-216 956,-178 870,-178"/>
+<polygon fill="#0f766e" stroke="transparent" points="871,-197 871,-215 955,-215 955,-197 871,-197"/>
+<text text-anchor="start" x="877" y="-204.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">resultado_lab</text>
+<text text-anchor="start" x="874" y="-186.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="890" y="-186.2" font-family="Arial" font-size="11.00"> id_resultado</text>
+<polygon fill="none" stroke="#0f766e" points="870,-178 870,-216 956,-216 956,-178 870,-178"/>
+</g>
+<!-- muestra&#45;&gt;resultado_lab -->
+<g id="edge10" class="edge">
+<title>muestra&#45;&gt;resultado_lab</title>
+<path fill="none" stroke="#1f2937" d="M767.34,-197C793.03,-197 824.47,-197 851.47,-197"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="757.93,-202 757.93,-192 759.93,-192 759.93,-202 757.93,-202"/>
+<polyline fill="none" stroke="#1f2937" points="756.93,-197 761.93,-197 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="762.93,-202 762.93,-192 764.93,-192 764.93,-202 762.93,-202"/>
+<polyline fill="none" stroke="#1f2937" points="761.93,-197 766.93,-197 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="859.76,-197 869.76,-201.5 864.76,-197 869.76,-197 869.76,-197 869.76,-197 864.76,-197 869.76,-192.5 859.76,-197 859.76,-197"/>
+<ellipse fill="none" stroke="#1f2937" cx="855.76" cy="-197" rx="4" ry="4"/>
+<text text-anchor="middle" x="821" y="-200.2" font-family="Arial" font-size="11.00" fill="#374151">muestra</text>
+</g>
+<!-- cama -->
+<g id="node15" class="node">
+<title>cama</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="480.5,-376 480.5,-432 548.5,-432 548.5,-376 480.5,-376"/>
+<polygon fill="#0f766e" stroke="transparent" points="481.5,-413 481.5,-431 547.5,-431 547.5,-413 481.5,-413"/>
+<text text-anchor="start" x="500.5" y="-420.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">cama</text>
+<text text-anchor="start" x="484.5" y="-402.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="500.5" y="-402.2" font-family="Arial" font-size="11.00"> id_cama</text>
+<text text-anchor="start" x="484.5" y="-384.2" font-family="Arial" font-style="italic" font-size="11.00">UQ</text>
+<text text-anchor="start" x="501.5" y="-384.2" font-family="Arial" font-size="11.00"> codigo</text>
+<polygon fill="none" stroke="#0f766e" points="480.5,-376 480.5,-432 548.5,-432 548.5,-376 480.5,-376"/>
+</g>
+<!-- cama&#45;&gt;hospitalizacion -->
+<g id="edge15" class="edge">
+<title>cama&#45;&gt;hospitalizacion</title>
+<path fill="none" stroke="#1f2937" d="M558.32,-422.55C568.96,-427.05 580.36,-431.78 591,-436 608.37,-442.9 627.22,-450.06 644.86,-456.62"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="547.78,-423.5 551.69,-414.3 553.53,-415.08 549.62,-424.28 547.78,-423.5"/>
+<polyline fill="none" stroke="#1f2937" points="548.81,-418.51 553.42,-420.46 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="552.38,-425.46 556.29,-416.25 558.13,-417.04 554.22,-426.24 552.38,-425.46"/>
+<polyline fill="none" stroke="#1f2937" points="553.42,-420.46 558.02,-422.42 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="652.62,-459.48 660.44,-467.16 657.31,-461.21 662,-462.94 662,-462.94 662,-462.94 657.31,-461.21 663.56,-458.72 652.62,-459.48 652.62,-459.48"/>
+<ellipse fill="none" stroke="#1f2937" cx="648.87" cy="-458.09" rx="4" ry="4"/>
+<text text-anchor="middle" x="611" y="-453.2" font-family="Arial" font-size="11.00" fill="#374151">cama</text>
+</g>
+<!-- atencion_emergencia&#45;&gt;registro_morgue -->
+<g id="edge19" class="edge">
+<title>atencion_emergencia&#45;&gt;registro_morgue</title>
+<path fill="none" stroke="#1f2937" d="M451.52,-151.93C509.21,-144.72 589.37,-134.7 646.09,-127.61"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="439.91,-158.43 438.67,-148.5 440.65,-148.25 441.89,-158.18 439.91,-158.43"/>
+<polyline fill="none" stroke="#1f2937" points="438.3,-153.59 443.26,-152.97 "/>
+<ellipse fill="none" stroke="#1f2937" cx="447.23" cy="-152.47" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="654.06,-126.62 664.54,-129.84 659.02,-126 663.99,-125.38 663.99,-125.38 663.99,-125.38 659.02,-126 663.43,-120.91 654.06,-126.62 654.06,-126.62"/>
+<ellipse fill="none" stroke="#1f2937" cx="650.09" cy="-127.11" rx="4" ry="4"/>
+<text text-anchor="middle" x="514.5" y="-152.2" font-family="Arial" font-size="11.00" fill="#374151">emergencia</text>
+</g>
+<!-- bitacora -->
+<g id="node20" class="node">
+<title>bitacora</title>
+<polygon fill="#f0fdfa" stroke="transparent" points="1,-181 1,-219 81,-219 81,-181 1,-181"/>
+<polygon fill="#0f766e" stroke="transparent" points="2,-200 2,-218 80,-218 80,-200 2,-200"/>
+<text text-anchor="start" x="19.5" y="-207.2" font-family="Arial" font-weight="bold" font-size="11.00" fill="white">bitacora</text>
+<text text-anchor="start" x="5" y="-189.2" font-family="Arial" font-weight="bold" font-size="11.00">PK</text>
+<text text-anchor="start" x="21" y="-189.2" font-family="Arial" font-size="11.00"> id_bitacora</text>
+<polygon fill="none" stroke="#0f766e" points="1,-181 1,-219 81,-219 81,-181 1,-181"/>
+</g>
+</g>
+</svg>

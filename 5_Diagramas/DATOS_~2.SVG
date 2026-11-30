@@ -1,0 +1,108 @@
+<svg width="667pt" height="205pt"
+ viewBox="0.00 0.00 667.00 205.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 201)">
+<title>M</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-201 663,-201 663,4 -4,4"/>
+<text text-anchor="middle" x="329.5" y="-181" font-family="Arial" font-size="15.00" fill="#0f766e">Estructura de datos 1 — Seguridad y auditoría</text>
+<!-- rol -->
+<g id="node1" class="node">
+<title>rol</title>
+<polygon fill="#ffffff" stroke="transparent" points="0,-67.5 0,-137.5 171,-137.5 171,-67.5 0,-67.5"/>
+<polygon fill="#0f766e" stroke="transparent" points="1.5,-119.5 1.5,-136.5 170.5,-136.5 170.5,-119.5 1.5,-119.5"/>
+<text text-anchor="start" x="79.5" y="-126.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">rol</text>
+<text text-anchor="start" x="4.5" y="-109.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">PK</text>
+<text text-anchor="start" x="26.5" y="-108.5" font-family="Arial" font-size="10.00">id_rol</text>
+<text text-anchor="start" x="82.5" y="-108.5" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="4.5" y="-92.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">UQ</text>
+<text text-anchor="start" x="26.5" y="-91.5" font-family="Arial" font-size="10.00">nombre</text>
+<text text-anchor="start" x="82.5" y="-91.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(40) NN</text>
+<text text-anchor="start" x="4.5" y="-75.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="26.5" y="-74.5" font-family="Arial" font-size="10.00">descripcion</text>
+<text text-anchor="start" x="82.5" y="-74.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(120)</text>
+<polygon fill="none" stroke="#0f766e" points="0,-67.5 0,-137.5 171,-137.5 171,-67.5 0,-67.5"/>
+</g>
+<!-- usuario -->
+<g id="node2" class="node">
+<title>usuario</title>
+<polygon fill="#ffffff" stroke="transparent" points="243,0 243,-155 419,-155 419,0 243,0"/>
+<polygon fill="#0f766e" stroke="transparent" points="244,-136.5 244,-153.5 418,-153.5 418,-136.5 244,-136.5"/>
+<text text-anchor="start" x="313" y="-143.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">usuario</text>
+<text text-anchor="start" x="247" y="-126.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">PK</text>
+<text text-anchor="start" x="269" y="-125.5" font-family="Arial" font-size="10.00">id_usuario</text>
+<text text-anchor="start" x="325" y="-125.5" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="247" y="-109.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="269" y="-108.5" font-family="Arial" font-size="10.00">id_rol</text>
+<text text-anchor="start" x="325" y="-108.5" font-family="Arial" font-size="10.00" fill="#6b7280">INT NN</text>
+<text text-anchor="start" x="247" y="-92.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="269" y="-91.5" font-family="Arial" font-size="10.00">nombre</text>
+<text text-anchor="start" x="325" y="-91.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(80) NN</text>
+<text text-anchor="start" x="247" y="-75.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="269" y="-74.5" font-family="Arial" font-size="10.00">apellido</text>
+<text text-anchor="start" x="325" y="-74.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(80) NN</text>
+<text text-anchor="start" x="247" y="-58.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">UQ</text>
+<text text-anchor="start" x="269" y="-57.5" font-family="Arial" font-size="10.00">username</text>
+<text text-anchor="start" x="325" y="-57.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(40) NN</text>
+<text text-anchor="start" x="247" y="-41.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="269" y="-40.5" font-family="Arial" font-size="10.00">clave_hash</text>
+<text text-anchor="start" x="325" y="-40.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(255) NN</text>
+<text text-anchor="start" x="247" y="-24.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="269" y="-23.5" font-family="Arial" font-size="10.00">activo</text>
+<text text-anchor="start" x="325" y="-23.5" font-family="Arial" font-size="10.00" fill="#6b7280">TINYINT(1) NN</text>
+<text text-anchor="start" x="247" y="-7.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="269" y="-6.5" font-family="Arial" font-size="10.00">creado_en</text>
+<text text-anchor="start" x="325" y="-6.5" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME NN</text>
+<polygon fill="none" stroke="#0f766e" points="243,0 243,-155 419,-155 419,0 243,0"/>
+</g>
+<!-- rol&#45;&gt;usuario -->
+<g id="edge1" class="edge">
+<title>rol:e&#45;&gt;usuario:w</title>
+<path fill="none" stroke="#1f2937" d="M181.02,-111.5C202.01,-111.5 211.93,-111.5 232.9,-111.5"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="172,-116.5 172,-106.5 174,-106.5 174,-116.5 172,-116.5"/>
+<polyline fill="none" stroke="#1f2937" points="171,-111.5 176,-111.5 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="177,-116.5 177,-106.5 179,-106.5 179,-116.5 177,-116.5"/>
+<polyline fill="none" stroke="#1f2937" points="176,-111.5 181,-111.5 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="233,-111.5 243,-116 238,-111.5 243,-111.5 243,-111.5 243,-111.5 238,-111.5 243,-107 233,-111.5 233,-111.5"/>
+</g>
+<!-- bitacora -->
+<g id="node3" class="node">
+<title>bitacora</title>
+<polygon fill="#ffffff" stroke="transparent" points="491,-17 491,-172 659,-172 659,-17 491,-17"/>
+<polygon fill="#0f766e" stroke="transparent" points="492,-153.5 492,-170.5 658,-170.5 658,-153.5 492,-153.5"/>
+<text text-anchor="start" x="556" y="-160.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">bitacora</text>
+<text text-anchor="start" x="495" y="-143.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">PK</text>
+<text text-anchor="start" x="516" y="-142.5" font-family="Arial" font-size="10.00">id_bitacora</text>
+<text text-anchor="start" x="570" y="-142.5" font-family="Arial" font-size="10.00" fill="#6b7280">BIGINT</text>
+<text text-anchor="start" x="495" y="-126.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="516" y="-125.5" font-family="Arial" font-size="10.00">id_usuario</text>
+<text text-anchor="start" x="570" y="-125.5" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="495" y="-109.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-108.5" font-family="Arial" font-size="10.00">accion</text>
+<text text-anchor="start" x="570" y="-108.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(30) NN</text>
+<text text-anchor="start" x="495" y="-92.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-91.5" font-family="Arial" font-size="10.00">tabla</text>
+<text text-anchor="start" x="570" y="-91.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(40) NN</text>
+<text text-anchor="start" x="495" y="-75.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-74.5" font-family="Arial" font-size="10.00">registro_id</text>
+<text text-anchor="start" x="570" y="-74.5" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="495" y="-58.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-57.5" font-family="Arial" font-size="10.00">detalle</text>
+<text text-anchor="start" x="570" y="-57.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(250)</text>
+<text text-anchor="start" x="495" y="-41.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-40.5" font-family="Arial" font-size="10.00">ip</text>
+<text text-anchor="start" x="570" y="-40.5" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(45)</text>
+<text text-anchor="start" x="495" y="-24.5" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="516" y="-23.5" font-family="Arial" font-size="10.00">fecha</text>
+<text text-anchor="start" x="570" y="-23.5" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME NN</text>
+<polygon fill="none" stroke="#0f766e" points="491,-17 491,-172 659,-172 659,-17 491,-17"/>
+</g>
+<!-- usuario&#45;&gt;bitacora -->
+<g id="edge2" class="edge">
+<title>usuario:e&#45;&gt;bitacora:w</title>
+<path fill="none" stroke="#1f2937" d="M432.12,-128.5C451,-128.5 460.95,-128.5 480.77,-128.5"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="420,-133.5 420,-123.5 422,-123.5 422,-133.5 420,-133.5"/>
+<polyline fill="none" stroke="#1f2937" points="419,-128.5 424,-128.5 "/>
+<ellipse fill="none" stroke="#1f2937" cx="428" cy="-128.5" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="481,-128.5 491,-133 486,-128.5 491,-128.5 491,-128.5 491,-128.5 486,-128.5 491,-124 481,-128.5 481,-128.5"/>
+</g>
+</g>
+</svg>

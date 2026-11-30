@@ -1,0 +1,172 @@
+<svg width="811pt" height="358pt"
+ viewBox="0.00 0.00 811.00 357.53" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 353.53)">
+<title>M</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-353.53 807,-353.53 807,4 -4,4"/>
+<text text-anchor="middle" x="401.5" y="-333.53" font-family="Arial" font-size="15.00" fill="#0f766e">Estructura de datos 6 — Emergencia y morgue</text>
+<!-- atencion_emergencia -->
+<g id="node1" class="node">
+<title>atencion_emergencia</title>
+<polygon fill="#ffffff" stroke="transparent" points="174,-119.13 174,-274.13 553,-274.13 553,-119.13 174,-119.13"/>
+<polygon fill="#0f766e" stroke="transparent" points="175.5,-255.63 175.5,-272.63 552.5,-272.63 552.5,-255.63 175.5,-255.63"/>
+<text text-anchor="start" x="314" y="-262.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">atencion_emergencia</text>
+<text text-anchor="start" x="178.5" y="-245.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">PK</text>
+<text text-anchor="start" x="199.5" y="-244.63" font-family="Arial" font-size="10.00">id_emergencia</text>
+<text text-anchor="start" x="269.5" y="-244.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="178.5" y="-228.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="199.5" y="-227.63" font-family="Arial" font-size="10.00">id_paciente</text>
+<text text-anchor="start" x="269.5" y="-227.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT NN</text>
+<text text-anchor="start" x="178.5" y="-211.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="199.5" y="-210.63" font-family="Arial" font-size="10.00">id_registrador</text>
+<text text-anchor="start" x="269.5" y="-210.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT NN</text>
+<text text-anchor="start" x="178.5" y="-194.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="199.5" y="-193.63" font-family="Arial" font-size="10.00">condicion</text>
+<text text-anchor="start" x="269.5" y="-193.63" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(200) NN</text>
+<text text-anchor="start" x="178.5" y="-177.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="199.5" y="-176.63" font-family="Arial" font-size="10.00">maniobras</text>
+<text text-anchor="start" x="269.5" y="-176.63" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(250)</text>
+<text text-anchor="start" x="178.5" y="-160.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="199.5" y="-159.63" font-family="Arial" font-size="10.00">resultado</text>
+<text text-anchor="start" x="269.5" y="-159.63" font-family="Arial" font-size="10.00" fill="#6b7280">ENUM(PENDIENTE|ESTABILIZADO|NO_ESTABILIZADO) NN</text>
+<text text-anchor="start" x="178.5" y="-143.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="199.5" y="-142.63" font-family="Arial" font-size="10.00">llegada_en</text>
+<text text-anchor="start" x="269.5" y="-142.63" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME NN</text>
+<text text-anchor="start" x="178.5" y="-126.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="199.5" y="-125.63" font-family="Arial" font-size="10.00">resultado_en</text>
+<text text-anchor="start" x="269.5" y="-125.63" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME</text>
+<polygon fill="none" stroke="#0f766e" points="174,-119.13 174,-274.13 553,-274.13 553,-119.13 174,-119.13"/>
+</g>
+<!-- registro_morgue -->
+<g id="node2" class="node">
+<title>registro_morgue</title>
+<polygon fill="#ffffff" stroke="transparent" points="625,-20.63 625,-226.63 803,-226.63 803,-20.63 625,-20.63"/>
+<polygon fill="#0f766e" stroke="transparent" points="626,-208.63 626,-225.63 802,-225.63 802,-208.63 626,-208.63"/>
+<text text-anchor="start" x="675" y="-215.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">registro_morgue</text>
+<text text-anchor="start" x="629" y="-198.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">PK</text>
+<text text-anchor="start" x="651" y="-197.63" font-family="Arial" font-size="10.00">id_morgue</text>
+<text text-anchor="start" x="727" y="-197.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="629" y="-181.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="651" y="-180.63" font-family="Arial" font-size="10.00">id_paciente</text>
+<text text-anchor="start" x="727" y="-180.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT NN</text>
+<text text-anchor="start" x="629" y="-164.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="651" y="-163.63" font-family="Arial" font-size="10.00">id_emergencia</text>
+<text text-anchor="start" x="727" y="-163.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="629" y="-147.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="651" y="-146.63" font-family="Arial" font-size="10.00">id_consulta</text>
+<text text-anchor="start" x="727" y="-146.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<text text-anchor="start" x="629" y="-130.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#b45309">FK</text>
+<text text-anchor="start" x="651" y="-129.63" font-family="Arial" font-size="10.00">id_responsable</text>
+<text text-anchor="start" x="727" y="-129.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT NN</text>
+<text text-anchor="start" x="629" y="-113.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="651" y="-112.63" font-family="Arial" font-size="10.00">recibido_en</text>
+<text text-anchor="start" x="727" y="-112.63" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME NN</text>
+<text text-anchor="start" x="629" y="-96.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="651" y="-95.63" font-family="Arial" font-size="10.00">causa_muerte</text>
+<text text-anchor="start" x="727" y="-95.63" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(200)</text>
+<text text-anchor="start" x="629" y="-79.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937">UQ</text>
+<text text-anchor="start" x="651" y="-78.63" font-family="Arial" font-size="10.00">num_certificado</text>
+<text text-anchor="start" x="727" y="-78.63" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(30)</text>
+<text text-anchor="start" x="629" y="-62.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="651" y="-61.63" font-family="Arial" font-size="10.00">certificado_en</text>
+<text text-anchor="start" x="727" y="-61.63" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME</text>
+<text text-anchor="start" x="629" y="-45.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="651" y="-44.63" font-family="Arial" font-size="10.00">funeraria</text>
+<text text-anchor="start" x="727" y="-44.63" font-family="Arial" font-size="10.00" fill="#6b7280">VARCHAR(100)</text>
+<text text-anchor="start" x="629" y="-28.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="#1f2937"> </text>
+<text text-anchor="start" x="651" y="-27.63" font-family="Arial" font-size="10.00">entregado_en</text>
+<text text-anchor="start" x="727" y="-27.63" font-family="Arial" font-size="10.00" fill="#6b7280">DATETIME</text>
+<polygon fill="none" stroke="#0f766e" points="625,-20.63 625,-226.63 803,-226.63 803,-20.63 625,-20.63"/>
+</g>
+<!-- atencion_emergencia&#45;&gt;registro_morgue -->
+<g id="edge4" class="edge">
+<title>atencion_emergencia:e&#45;&gt;registro_morgue:w</title>
+<path fill="none" stroke="#1f2937" d="M565.99,-245.12C594.07,-232.67 584.23,-177.86 614.72,-168.12"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="554.93,-252.35 553.03,-242.53 555,-242.15 556.9,-251.97 554.93,-252.35"/>
+<polyline fill="none" stroke="#1f2937" points="553,-247.63 557.91,-246.68 "/>
+<ellipse fill="none" stroke="#1f2937" cx="561.84" cy="-245.92" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="615.1,-168.06 625.64,-171.08 620.05,-167.35 625,-166.63 625,-166.63 625,-166.63 620.05,-167.35 624.36,-162.18 615.1,-168.06 615.1,-168.06"/>
+</g>
+<!-- paciente -->
+<g id="node3" class="node">
+<title>paciente</title>
+<polygon fill="#f3f4f6" stroke="transparent" points="0,-260.63 0,-296.63 102,-296.63 102,-260.63 0,-260.63"/>
+<polygon fill="#9ca3af" stroke="transparent" points="1,-278.63 1,-295.63 101,-295.63 101,-278.63 1,-278.63"/>
+<text text-anchor="start" x="31" y="-285.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">paciente</text>
+<text text-anchor="start" x="4" y="-268.63" font-family="Arial" font-weight="bold" font-size="10.00">PK</text>
+<text text-anchor="start" x="25" y="-267.63" font-family="Arial" font-size="10.00">id_paciente</text>
+<text text-anchor="start" x="81" y="-267.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<polygon fill="none" stroke="#9ca3af" points="0,-260.63 0,-296.63 102,-296.63 102,-260.63 0,-260.63"/>
+</g>
+<!-- paciente&#45;&gt;atencion_emergencia -->
+<g id="edge1" class="edge">
+<title>paciente:e&#45;&gt;atencion_emergencia:w</title>
+<path fill="none" stroke="#1f2937" d="M112.07,-268.51C135.8,-262.83 140.69,-237.44 164.41,-231.76"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="103.55,-274.49 102.44,-264.55 104.43,-264.33 105.54,-274.27 103.55,-274.49"/>
+<polyline fill="none" stroke="#1f2937" points="102,-269.63 106.97,-269.08 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="108.52,-273.93 107.41,-263.99 109.4,-263.77 110.51,-273.71 108.52,-273.93"/>
+<polyline fill="none" stroke="#1f2937" points="106.97,-269.08 111.94,-268.52 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="164.56,-231.74 175,-235.1 169.53,-231.19 174.5,-230.63 174.5,-230.63 174.5,-230.63 169.53,-231.19 174,-226.16 164.56,-231.74 164.56,-231.74"/>
+</g>
+<!-- paciente&#45;&gt;registro_morgue -->
+<g id="edge3" class="edge">
+<title>paciente:e&#45;&gt;registro_morgue:w</title>
+<path fill="none" stroke="#1f2937" d="M112.21,-270.08C136.62,-272.33 145.11,-282.46 174,-285.63 341.44,-304.01 403.44,-363.13 553,-285.63 598.9,-261.85 573.61,-193.85 614.8,-184.66"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="102.78,-274.67 103.22,-264.68 105.22,-264.77 104.78,-274.76 102.78,-274.67"/>
+<polyline fill="none" stroke="#1f2937" points="102,-269.63 107,-269.85 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="107.78,-274.89 108.21,-264.9 110.21,-264.99 109.77,-274.98 107.78,-274.89"/>
+<polyline fill="none" stroke="#1f2937" points="107,-269.85 111.99,-270.07 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="615.05,-184.64 625.45,-188.11 620.03,-184.13 625,-183.63 625,-183.63 625,-183.63 620.03,-184.13 624.55,-179.15 615.05,-184.64 615.05,-184.64"/>
+</g>
+<!-- consulta -->
+<g id="node4" class="node">
+<title>consulta</title>
+<polygon fill="#f3f4f6" stroke="transparent" points="312.5,-60.63 312.5,-96.63 414.5,-96.63 414.5,-60.63 312.5,-60.63"/>
+<polygon fill="#9ca3af" stroke="transparent" points="313.5,-78.63 313.5,-95.63 413.5,-95.63 413.5,-78.63 313.5,-78.63"/>
+<text text-anchor="start" x="343.5" y="-85.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">consulta</text>
+<text text-anchor="start" x="316.5" y="-68.63" font-family="Arial" font-weight="bold" font-size="10.00">PK</text>
+<text text-anchor="start" x="337.5" y="-67.63" font-family="Arial" font-size="10.00">id_consulta</text>
+<text text-anchor="start" x="393.5" y="-67.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<polygon fill="none" stroke="#9ca3af" points="312.5,-60.63 312.5,-96.63 414.5,-96.63 414.5,-60.63 312.5,-60.63"/>
+</g>
+<!-- consulta&#45;&gt;registro_morgue -->
+<g id="edge5" class="edge">
+<title>consulta:e&#45;&gt;registro_morgue:w</title>
+<path fill="none" stroke="#1f2937" d="M427.64,-69.85C480.92,-71.76 498.26,-85.74 553,-108.63 583.52,-121.39 587.59,-144.32 614.81,-148.84"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="415.41,-74.65 415.58,-64.65 417.58,-64.68 417.41,-74.68 415.41,-74.65"/>
+<polyline fill="none" stroke="#1f2937" points="414.5,-69.63 419.5,-69.72 "/>
+<ellipse fill="none" stroke="#1f2937" cx="423.5" cy="-69.78" rx="4" ry="4"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="615.03,-148.86 624.65,-154.12 620.01,-149.24 625,-149.63 625,-149.63 625,-149.63 620.01,-149.24 625.35,-145.14 615.03,-148.86 615.03,-148.86"/>
+</g>
+<!-- usuario -->
+<g id="node5" class="node">
+<title>usuario</title>
+<polygon fill="#f3f4f6" stroke="transparent" points="2.5,-109.63 2.5,-145.63 99.5,-145.63 99.5,-109.63 2.5,-109.63"/>
+<polygon fill="#9ca3af" stroke="transparent" points="4,-127.63 4,-144.63 99,-144.63 99,-127.63 4,-127.63"/>
+<text text-anchor="start" x="33.5" y="-134.63" font-family="Arial" font-weight="bold" font-size="10.00" fill="white">usuario</text>
+<text text-anchor="start" x="7" y="-117.63" font-family="Arial" font-weight="bold" font-size="10.00">PK</text>
+<text text-anchor="start" x="28" y="-116.63" font-family="Arial" font-size="10.00">id_usuario</text>
+<text text-anchor="start" x="79" y="-116.63" font-family="Arial" font-size="10.00" fill="#6b7280">INT</text>
+<polygon fill="none" stroke="#9ca3af" points="2.5,-109.63 2.5,-145.63 99.5,-145.63 99.5,-109.63 2.5,-109.63"/>
+</g>
+<!-- usuario&#45;&gt;atencion_emergencia -->
+<g id="edge2" class="edge">
+<title>usuario:e&#45;&gt;atencion_emergencia:w</title>
+<path fill="none" stroke="#1f2937" d="M110.1,-119.97C146.55,-130.66 127.95,-201.83 164.57,-212.34"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="100.33,-123.72 101.65,-113.81 103.63,-114.07 102.31,-123.98 100.33,-123.72"/>
+<polyline fill="none" stroke="#1f2937" points="100,-118.63 104.96,-119.29 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="105.29,-124.38 106.61,-114.47 108.59,-114.73 107.27,-124.64 105.29,-124.38"/>
+<polyline fill="none" stroke="#1f2937" points="104.96,-119.29 109.91,-119.95 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="164.58,-212.34 173.92,-218.09 169.54,-212.98 174.5,-213.63 174.5,-213.63 174.5,-213.63 169.54,-212.98 175.08,-209.17 164.58,-212.34 164.58,-212.34"/>
+</g>
+<!-- usuario&#45;&gt;registro_morgue -->
+<g id="edge6" class="edge">
+<title>usuario:e&#45;&gt;registro_morgue:w</title>
+<path fill="none" stroke="#1f2937" d="M109.96,-117.62C143.23,-110.26 135.59,-64.76 174,-49.63 330.73,12.1 399.76,20.3 553,-49.63 593.96,-68.32 579.09,-123.09 614.77,-131.53"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="101.5,-123.5 100.49,-113.55 102.48,-113.35 103.49,-123.3 101.5,-123.5"/>
+<polyline fill="none" stroke="#1f2937" points="100,-118.63 104.97,-118.13 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="106.47,-123 105.46,-113.05 107.45,-112.85 108.46,-122.8 106.47,-123"/>
+<polyline fill="none" stroke="#1f2937" points="104.97,-118.13 109.95,-117.62 "/>
+<polygon fill="#1f2937" stroke="#1f2937" points="615.06,-131.56 624.52,-137.1 620.03,-132.1 625,-132.63 625,-132.63 625,-132.63 620.03,-132.1 625.48,-128.16 615.06,-131.56 615.06,-131.56"/>
+</g>
+</g>
+</svg>
