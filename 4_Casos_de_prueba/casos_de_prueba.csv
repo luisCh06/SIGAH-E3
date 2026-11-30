@@ -1,0 +1,78 @@
+﻿ID,Descripcion,Resultado
+CP-00,Inicio de sesión de los 10 roles,APROBADO
+CP-S1,Login con clave incorrecta es rechazado,APROBADO
+CP-S2,RBAC: enfermera no accede a RF-01 (403),APROBADO
+CP-S3,Sin sesión redirige a login,APROBADO
+CP-S4,POST sin token CSRF es rechazado (400),APROBADO
+CP-S5,"Inyección SQL se almacena como texto, sin afectar tablas",APROBADO
+CP-01,RF-01 registra paciente (INSERT),APROBADO
+CP-01b,RF-01 rechaza cédula duplicada,APROBADO
+CP-01c,RF-01 rechaza fecha de nacimiento futura,APROBADO
+CP-01d,RF-01 actualiza datos (UPDATE),APROBADO
+CP-02,RF-02 detecta paciente sin expediente,APROBADO
+CP-02b,RF-02 detecta expediente existente,APROBADO
+CP-02c,RF-02 detecta paciente no registrado,APROBADO
+CP-03,RF-03 crea expediente con número correlativo,APROBADO
+CP-03b,RF-03 impide segundo expediente,APROBADO
+CP-04,RF-04 genera turno y brazalete,APROBADO
+CP-04b,RF-04 impide segundo turno activo el mismo día,APROBADO
+CP-05b,RF-05 rechaza presión inconsistente (diastólica>=sistólica),APROBADO
+CP-05c,RF-05 rechaza temperatura fuera de rango,APROBADO
+CP-05,RF-05 registra signos vitales y pasa turno a triaje,APROBADO
+CP-06,RF-06 genera orden de exámenes,APROBADO
+CP-06b,RF-06 elimina orden no enviada (DELETE),APROBADO
+CP-07,RF-07 envía orden y notifica a laboratorio,APROBADO
+CP-07b,No se elimina una orden ya enviada,APROBADO
+CP-08,RF-08 registra toma de muestra (orden EN_PROCESO),APROBADO
+CP-08b,RF-08 actualiza estado de muestra,APROBADO
+CP-09b,RF-09 no finaliza sin resultados,APROBADO
+CP-09c,RF-09 corrige valor (UPDATE),APROBADO
+CP-09d,RF-09 elimina resultado (DELETE),APROBADO
+CP-09,RF-09 finaliza resultados: orden cerrada y turno en consulta,APROBADO
+CP-10,RF-10 notifica al médico la disponibilidad de resultados,APROBADO
+CP-10b,RF-10 el médico ve la notificación en pantalla,APROBADO
+CP-10c,RF-10 la enfermera no ve notificaciones de otros roles,APROBADO
+CP-11a,RF-11 muestra resultados de laboratorio al médico,APROBADO
+CP-11b,RF-11 exige descripción de diagnóstico,APROBADO
+CP-11,RF-11 registra diagnóstico,APROBADO
+CP-12b,RF-12 rechaza cantidad 0 en receta,APROBADO
+CP-12c,RF-12 exige seleccionar destino,APROBADO
+CP-12,RF-12 registra destino HOSPITALIZACION y notifica al área,APROBADO
+CP-14,RF-14 asigna cama y la marca OCUPADA,APROBADO
+CP-14b,RF-14 impide doble asignación al mismo paciente,APROBADO
+CP-14c,RF-14 registra tratamiento diario,APROBADO
+CP-13b,RF-13 no dispensa receta sin validar,APROBADO
+CP-13,RF-13 valida receta,APROBADO
+CP-13c,RF-13 no dispensa mientras el paciente sigue hospitalizado,APROBADO
+CP-14d,RF-14 alta libera la cama y notifica a Farmacia,APROBADO
+CP-13d,RF-13 dispensa tras el egreso,APROBADO
+CP-12d,RF-12 destino CITA_CONTROL notifica a Citas,APROBADO
+CP-15b,RF-15 rechaza fecha pasada,APROBADO
+CP-15c,RF-15 rechaza fuera de horario (7-17 h),APROBADO
+CP-15,RF-15 agenda cita de control,APROBADO
+CP-15d,RF-15 evita cruce de agenda del médico,APROBADO
+CP-15e,RF-15 reprograma cita (UPDATE),APROBADO
+CP-15f,RF-15 cancela cita (DELETE),APROBADO
+CP-12e,RF-12 destino ALTA notifica a Farmacia,APROBADO
+CP-16,RF-16 registra emergencia con paciente no identificado,APROBADO
+CP-16b,RF-16 agrega maniobra,APROBADO
+CP-16c,RF-16 exige condición,APROBADO
+CP-17,RF-17 NO estabilizado notifica a Morgue,APROBADO
+CP-17b,RF-17 no permite cambiar un resultado ya definido,APROBADO
+CP-17c,RF-17 ESTABILIZADO crea expediente y turno URGENTE en triaje,APROBADO
+CP-18,RF-18 recepciona cadáver,APROBADO
+CP-18b,RF-18 no entrega sin certificado,APROBADO
+CP-18c,RF-18 emite certificado de defunción,APROBADO
+CP-18d,RF-18 registra entrega a funeraria,APROBADO
+CP-18e,RF-18 recepciona cadáver proveniente de consulta (Fallecimiento),APROBADO
+CP-R-atenciones,Reporte 'atenciones' se muestra en pantalla,APROBADO
+CP-R-laboratorio,Reporte 'laboratorio' se muestra en pantalla,APROBADO
+CP-R-farmacia,Reporte 'farmacia' se muestra en pantalla,APROBADO
+CP-R-camas,Reporte 'camas' se muestra en pantalla,APROBADO
+CP-R-citas,Reporte 'citas' se muestra en pantalla,APROBADO
+CP-R-emergencias,Reporte 'emergencias' se muestra en pantalla,APROBADO
+CP-R-morgue,Reporte 'morgue' se muestra en pantalla,APROBADO
+CP-R1,"Exporta reporte a Excel (.xlsx válido, firma ZIP)",APROBADO
+CP-R2,Exporta reporte a TXT,APROBADO
+CP-R3,Exporta reporte a PDF (firma %PDF),APROBADO
+CP-A1,Bitácora registra operaciones (RNF-04),APROBADO
