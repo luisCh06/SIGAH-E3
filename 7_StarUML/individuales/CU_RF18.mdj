@@ -1,0 +1,710 @@
+{
+ "_type": "Project",
+ "_id": "AAAAAAF51Ol4POdl8Qi=",
+ "name": "SIGAH CU RF-18",
+ "ownedElements": [
+  {
+   "_type": "UMLModel",
+   "_id": "AAAAAAFCyHYYXYUoybx=",
+   "_parent": {
+    "$ref": "AAAAAAF51Ol4POdl8Qi="
+   },
+   "name": "Model",
+   "ownedElements": [
+    {
+     "_type": "UMLActor",
+     "_id": "AAAAAAFy29BI2dL/P+n=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "name": "Personal de morgue"
+    },
+    {
+     "_type": "UMLUseCase",
+     "_id": "AAAAAAFY91Cgq2Lba3y=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "name": "RF-18 Gestionar proceso de morgue",
+     "ownedElements": [
+      {
+       "_type": "UMLInclude",
+       "_id": "AAAAAAFUxi52nvWakSL=",
+       "_parent": {
+        "$ref": "AAAAAAFY91Cgq2Lba3y="
+       },
+       "source": {
+        "$ref": "AAAAAAFY91Cgq2Lba3y="
+       },
+       "target": {
+        "$ref": "AAAAAAF/ZBlQcobDZ/3="
+       }
+      },
+      {
+       "_type": "UMLInclude",
+       "_id": "AAAAAAF3AKwE68eBnoR=",
+       "_parent": {
+        "$ref": "AAAAAAFY91Cgq2Lba3y="
+       },
+       "source": {
+        "$ref": "AAAAAAFY91Cgq2Lba3y="
+       },
+       "target": {
+        "$ref": "AAAAAAFnGmpcDk76Vrx="
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLUseCase",
+     "_id": "AAAAAAF/ZBlQcobDZ/3=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "name": "Emitir certificado de defunción",
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLUseCase",
+     "_id": "AAAAAAFnGmpcDk76Vrx=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "name": "Entregar cuerpo a funeraria",
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLAssociation",
+     "_id": "AAAAAAFA1y8v2R6lAFD=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "end1": {
+      "_type": "UMLAssociationEnd",
+      "_id": "AAAAAAFrk9moaECFG7m=",
+      "_parent": {
+       "$ref": "AAAAAAFA1y8v2R6lAFD="
+      },
+      "reference": {
+       "$ref": "AAAAAAFy29BI2dL/P+n="
+      }
+     },
+     "end2": {
+      "_type": "UMLAssociationEnd",
+      "_id": "AAAAAAFgn/y+1WXmzzK=",
+      "_parent": {
+       "$ref": "AAAAAAFA1y8v2R6lAFD="
+      },
+      "reference": {
+       "$ref": "AAAAAAFY91Cgq2Lba3y="
+      }
+     }
+    },
+    {
+     "_type": "UMLUseCaseDiagram",
+     "_id": "AAAAAAFFMVveVEpfvfS=",
+     "_parent": {
+      "$ref": "AAAAAAFCyHYYXYUoybx="
+     },
+     "name": "RF-18 Gestionar proceso de morgue",
+     "defaultDiagram": true,
+     "ownedViews": [
+      {
+       "_type": "UMLActorView",
+       "_id": "AAAAAAFtweninNzSVjJ=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAFy29BI2dL/P+n="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFJOKFmoGz15eh=",
+         "_parent": {
+          "$ref": "AAAAAAFtweninNzSVjJ="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFoury6lFilOVZ=",
+         "_parent": {
+          "$ref": "AAAAAAFtweninNzSVjJ="
+         },
+         "font": "Arial;13;0",
+         "left": 64,
+         "top": 164,
+         "height": 13,
+         "width": 62,
+         "text": "Personal de morgue"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFtBZVSYgoQFuj=",
+         "_parent": {
+          "$ref": "AAAAAAFtweninNzSVjJ="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFGMW1shSHBHZx=",
+         "_parent": {
+          "$ref": "AAAAAAFtweninNzSVjJ="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 60,
+       "top": 125,
+       "width": 70,
+       "height": 90,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFJOKFmoGz15eh="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAFoury6lFilOVZ="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAFtBZVSYgoQFuj="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFGMW1shSHBHZx="
+       }
+      },
+      {
+       "_type": "UMLUseCaseView",
+       "_id": "AAAAAAFUYlpClw1n2nX=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAFY91Cgq2Lba3y="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFQWFa/UvYK4ZC=",
+         "_parent": {
+          "$ref": "AAAAAAFUYlpClw1n2nX="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFP5sooiUIQkxX=",
+         "_parent": {
+          "$ref": "AAAAAAFUYlpClw1n2nX="
+         },
+         "font": "Arial;13;0",
+         "left": 324,
+         "top": 164,
+         "height": 13,
+         "width": 232,
+         "text": "RF-18 Gestionar proceso de morgue"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF9L1kv5GkxAg8=",
+         "_parent": {
+          "$ref": "AAAAAAFUYlpClw1n2nX="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF8PgHiiAVdS5P=",
+         "_parent": {
+          "$ref": "AAAAAAFUYlpClw1n2nX="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 320,
+       "top": 135,
+       "width": 240,
+       "height": 70,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFQWFa/UvYK4ZC="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAFP5sooiUIQkxX="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAF9L1kv5GkxAg8="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF8PgHiiAVdS5P="
+       }
+      },
+      {
+       "_type": "UMLUseCaseView",
+       "_id": "AAAAAAFLzT07cUnqbzs=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAF/ZBlQcobDZ/3="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFS5i6LerIsrAD=",
+         "_parent": {
+          "$ref": "AAAAAAFLzT07cUnqbzs="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 90,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF0Zg5JdTz4J0m=",
+         "_parent": {
+          "$ref": "AAAAAAFLzT07cUnqbzs="
+         },
+         "font": "Arial;13;0",
+         "left": 684,
+         "top": 114,
+         "height": 13,
+         "width": 212,
+         "text": "Emitir certificado de defunción"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF+2WJsujwzKh6=",
+         "_parent": {
+          "$ref": "AAAAAAFLzT07cUnqbzs="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 90,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFjizyKi7WZtRT=",
+         "_parent": {
+          "$ref": "AAAAAAFLzT07cUnqbzs="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 90,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 680,
+       "top": 90,
+       "width": 220,
+       "height": 60,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFS5i6LerIsrAD="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAF0Zg5JdTz4J0m="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAF+2WJsujwzKh6="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFjizyKi7WZtRT="
+       }
+      },
+      {
+       "_type": "UMLIncludeView",
+       "_id": "AAAAAAFSJNBduSkKXxV=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAFUxi52nvWakSL="
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFWsnWliP6fxOR=",
+         "_parent": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "model": {
+          "$ref": "AAAAAAFUxi52nvWakSL="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 155,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF/AF4STc3stgx=",
+         "_parent": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "model": {
+          "$ref": "AAAAAAFUxi52nvWakSL="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 140,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 30,
+         "hostEdge": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFgdiKikWlE0EA=",
+         "_parent": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "model": {
+          "$ref": "AAAAAAFUxi52nvWakSL="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 125,
+         "height": 13,
+         "alpha": -1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFSJNBduSkKXxV="
+         },
+         "edgePosition": 1
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AAAAAAFLzT07cUnqbzs="
+       },
+       "tail": {
+        "$ref": "AAAAAAFUYlpClw1n2nX="
+       },
+       "lineStyle": 1,
+       "points": "560:170;680:120",
+       "showVisibility": true,
+       "nameLabel": {
+        "$ref": "AAAAAAFWsnWliP6fxOR="
+       },
+       "stereotypeLabel": {
+        "$ref": "AAAAAAF/AF4STc3stgx="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFgdiKikWlE0EA="
+       }
+      },
+      {
+       "_type": "UMLUseCaseView",
+       "_id": "AAAAAAFNSf34s+UZeQt=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAFnGmpcDk76Vrx="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFv9rpS84QtJkA=",
+         "_parent": {
+          "$ref": "AAAAAAFNSf34s+UZeQt="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 190,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFQ2wkPPnd/vym=",
+         "_parent": {
+          "$ref": "AAAAAAFNSf34s+UZeQt="
+         },
+         "font": "Arial;13;0",
+         "left": 684,
+         "top": 214,
+         "height": 13,
+         "width": 212,
+         "text": "Entregar cuerpo a funeraria"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFNMpfHOcCAZzm=",
+         "_parent": {
+          "$ref": "AAAAAAFNSf34s+UZeQt="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 190,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFlbfQlbdLSMT7=",
+         "_parent": {
+          "$ref": "AAAAAAFNSf34s+UZeQt="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 190,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 680,
+       "top": 190,
+       "width": 220,
+       "height": 60,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFv9rpS84QtJkA="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAFQ2wkPPnd/vym="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAFNMpfHOcCAZzm="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFlbfQlbdLSMT7="
+       }
+      },
+      {
+       "_type": "UMLIncludeView",
+       "_id": "AAAAAAF1Wu7NgCZVeiy=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAF3AKwE68eBnoR="
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFA9g53g0g/WNL=",
+         "_parent": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "model": {
+          "$ref": "AAAAAAF3AKwE68eBnoR="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 155,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFDro30B4XYXPn=",
+         "_parent": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "model": {
+          "$ref": "AAAAAAF3AKwE68eBnoR="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 140,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 30,
+         "hostEdge": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF3w1fkPOlQ86o=",
+         "_parent": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "model": {
+          "$ref": "AAAAAAF3AKwE68eBnoR="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 125,
+         "height": 13,
+         "alpha": -1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAF1Wu7NgCZVeiy="
+         },
+         "edgePosition": 1
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AAAAAAFNSf34s+UZeQt="
+       },
+       "tail": {
+        "$ref": "AAAAAAFUYlpClw1n2nX="
+       },
+       "lineStyle": 1,
+       "points": "560:170;680:220",
+       "showVisibility": true,
+       "nameLabel": {
+        "$ref": "AAAAAAFA9g53g0g/WNL="
+       },
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFDro30B4XYXPn="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF3w1fkPOlQ86o="
+       }
+      },
+      {
+       "_type": "UMLAssociationView",
+       "_id": "AAAAAAFnKQJCtIkDT4y=",
+       "_parent": {
+        "$ref": "AAAAAAFFMVveVEpfvfS="
+       },
+       "model": {
+        "$ref": "AAAAAAFA1y8v2R6lAFD="
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFxTx7XxGPghvS=",
+         "_parent": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "model": {
+          "$ref": "AAAAAAFA1y8v2R6lAFD="
+         },
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 155,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF3OA3JSFOTDJn=",
+         "_parent": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "model": {
+          "$ref": "AAAAAAFA1y8v2R6lAFD="
+         },
+         "visible": null,
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 140,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 30,
+         "hostEdge": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF4kyz05UReW3Q=",
+         "_parent": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "model": {
+          "$ref": "AAAAAAFA1y8v2R6lAFD="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 125,
+         "height": 13,
+         "alpha": -1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFnKQJCtIkDT4y="
+         },
+         "edgePosition": 1
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AAAAAAFUYlpClw1n2nX="
+       },
+       "tail": {
+        "$ref": "AAAAAAFtweninNzSVjJ="
+       },
+       "lineStyle": 1,
+       "points": "130:170;320:170",
+       "showVisibility": true,
+       "nameLabel": {
+        "$ref": "AAAAAAFxTx7XxGPghvS="
+       },
+       "stereotypeLabel": {
+        "$ref": "AAAAAAF3OA3JSFOTDJn="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF4kyz05UReW3Q="
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

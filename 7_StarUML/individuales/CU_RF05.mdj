@@ -1,0 +1,517 @@
+{
+ "_type": "Project",
+ "_id": "AAAAAAFPbfWUF6SI+AD=",
+ "name": "SIGAH CU RF-05",
+ "ownedElements": [
+  {
+   "_type": "UMLModel",
+   "_id": "AAAAAAFD/gTH2vPwn+g=",
+   "_parent": {
+    "$ref": "AAAAAAFPbfWUF6SI+AD="
+   },
+   "name": "Model",
+   "ownedElements": [
+    {
+     "_type": "UMLActor",
+     "_id": "AAAAAAFNt+WulyQZQnQ=",
+     "_parent": {
+      "$ref": "AAAAAAFD/gTH2vPwn+g="
+     },
+     "name": "Enfermero(a)"
+    },
+    {
+     "_type": "UMLUseCase",
+     "_id": "AAAAAAFurBVuRzdcnRo=",
+     "_parent": {
+      "$ref": "AAAAAAFD/gTH2vPwn+g="
+     },
+     "name": "RF-05 Registrar signos vitales",
+     "ownedElements": [
+      {
+       "_type": "UMLInclude",
+       "_id": "AAAAAAFQaNcqxSFSpHL=",
+       "_parent": {
+        "$ref": "AAAAAAFurBVuRzdcnRo="
+       },
+       "source": {
+        "$ref": "AAAAAAFurBVuRzdcnRo="
+       },
+       "target": {
+        "$ref": "AAAAAAFKuKXVRvLtPq0="
+       }
+      }
+     ]
+    },
+    {
+     "_type": "UMLUseCase",
+     "_id": "AAAAAAFKuKXVRvLtPq0=",
+     "_parent": {
+      "$ref": "AAAAAAFD/gTH2vPwn+g="
+     },
+     "name": "Validar rangos clínicos",
+     "ownedElements": []
+    },
+    {
+     "_type": "UMLAssociation",
+     "_id": "AAAAAAF/GPBFyDayUJC=",
+     "_parent": {
+      "$ref": "AAAAAAFD/gTH2vPwn+g="
+     },
+     "end1": {
+      "_type": "UMLAssociationEnd",
+      "_id": "AAAAAAF209bkoObr00q=",
+      "_parent": {
+       "$ref": "AAAAAAF/GPBFyDayUJC="
+      },
+      "reference": {
+       "$ref": "AAAAAAFNt+WulyQZQnQ="
+      }
+     },
+     "end2": {
+      "_type": "UMLAssociationEnd",
+      "_id": "AAAAAAFSYLSV3WlbFsl=",
+      "_parent": {
+       "$ref": "AAAAAAF/GPBFyDayUJC="
+      },
+      "reference": {
+       "$ref": "AAAAAAFurBVuRzdcnRo="
+      }
+     }
+    },
+    {
+     "_type": "UMLUseCaseDiagram",
+     "_id": "AAAAAAFZJMRE2G2hE8Z=",
+     "_parent": {
+      "$ref": "AAAAAAFD/gTH2vPwn+g="
+     },
+     "name": "RF-05 Registrar signos vitales",
+     "defaultDiagram": true,
+     "ownedViews": [
+      {
+       "_type": "UMLActorView",
+       "_id": "AAAAAAF/h+kDnxNJ8S+=",
+       "_parent": {
+        "$ref": "AAAAAAFZJMRE2G2hE8Z="
+       },
+       "model": {
+        "$ref": "AAAAAAFNt+WulyQZQnQ="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFoMMDiWA/YD6V=",
+         "_parent": {
+          "$ref": "AAAAAAF/h+kDnxNJ8S+="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFp9SRwTOG0f33=",
+         "_parent": {
+          "$ref": "AAAAAAF/h+kDnxNJ8S+="
+         },
+         "font": "Arial;13;0",
+         "left": 64,
+         "top": 164,
+         "height": 13,
+         "width": 62,
+         "text": "Enfermero(a)"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFmw8zbwWM6UyN=",
+         "_parent": {
+          "$ref": "AAAAAAF/h+kDnxNJ8S+="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFjFLxoIESmda/=",
+         "_parent": {
+          "$ref": "AAAAAAF/h+kDnxNJ8S+="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 60,
+         "top": 125,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 60,
+       "top": 125,
+       "width": 70,
+       "height": 90,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFoMMDiWA/YD6V="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAFp9SRwTOG0f33="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAFmw8zbwWM6UyN="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFjFLxoIESmda/="
+       }
+      },
+      {
+       "_type": "UMLUseCaseView",
+       "_id": "AAAAAAFsLeZqZ8TIuSp=",
+       "_parent": {
+        "$ref": "AAAAAAFZJMRE2G2hE8Z="
+       },
+       "model": {
+        "$ref": "AAAAAAFurBVuRzdcnRo="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFxRFbx9fuAmid=",
+         "_parent": {
+          "$ref": "AAAAAAFsLeZqZ8TIuSp="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFgh8+yih2R0Ie=",
+         "_parent": {
+          "$ref": "AAAAAAFsLeZqZ8TIuSp="
+         },
+         "font": "Arial;13;0",
+         "left": 324,
+         "top": 164,
+         "height": 13,
+         "width": 232,
+         "text": "RF-05 Registrar signos vitales"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFoSOlaoat/Ir6=",
+         "_parent": {
+          "$ref": "AAAAAAFsLeZqZ8TIuSp="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF/UQLN2t2e792=",
+         "_parent": {
+          "$ref": "AAAAAAFsLeZqZ8TIuSp="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 320,
+         "top": 135,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 320,
+       "top": 135,
+       "width": 240,
+       "height": 70,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFxRFbx9fuAmid="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAFgh8+yih2R0Ie="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAFoSOlaoat/Ir6="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF/UQLN2t2e792="
+       }
+      },
+      {
+       "_type": "UMLUseCaseView",
+       "_id": "AAAAAAFv/JLi0v+n+zi=",
+       "_parent": {
+        "$ref": "AAAAAAFZJMRE2G2hE8Z="
+       },
+       "model": {
+        "$ref": "AAAAAAFKuKXVRvLtPq0="
+       },
+       "subViews": [
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFi/Q45EXRkCSL=",
+         "_parent": {
+          "$ref": "AAAAAAFv/JLi0v+n+zi="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 140,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF3lNwUicfVOGz=",
+         "_parent": {
+          "$ref": "AAAAAAFv/JLi0v+n+zi="
+         },
+         "font": "Arial;13;0",
+         "left": 684,
+         "top": 164,
+         "height": 13,
+         "width": 212,
+         "text": "Validar rangos clínicos"
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAFCeeA7cftbKHM=",
+         "_parent": {
+          "$ref": "AAAAAAFv/JLi0v+n+zi="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 140,
+         "height": 13
+        },
+        {
+         "_type": "LabelView",
+         "_id": "AAAAAAF7G6TcCcELvku=",
+         "_parent": {
+          "$ref": "AAAAAAFv/JLi0v+n+zi="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 680,
+         "top": 140,
+         "height": 13
+        }
+       ],
+       "font": "Arial;13;0",
+       "containerChangeable": true,
+       "left": 680,
+       "top": 140,
+       "width": 220,
+       "height": 60,
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFi/Q45EXRkCSL="
+       },
+       "nameLabel": {
+        "$ref": "AAAAAAF3lNwUicfVOGz="
+       },
+       "namespaceLabel": {
+        "$ref": "AAAAAAFCeeA7cftbKHM="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF7G6TcCcELvku="
+       }
+      },
+      {
+       "_type": "UMLIncludeView",
+       "_id": "AAAAAAFS4WToDIvnZyU=",
+       "_parent": {
+        "$ref": "AAAAAAFZJMRE2G2hE8Z="
+       },
+       "model": {
+        "$ref": "AAAAAAFQaNcqxSFSpHL="
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFin7cWBC0muiH=",
+         "_parent": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "model": {
+          "$ref": "AAAAAAFQaNcqxSFSpHL="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 155,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFlXleS4ixHdbl=",
+         "_parent": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "model": {
+          "$ref": "AAAAAAFQaNcqxSFSpHL="
+         },
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 140,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 30,
+         "hostEdge": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF7wTGzBPnnH6t=",
+         "_parent": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "model": {
+          "$ref": "AAAAAAFQaNcqxSFSpHL="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 560,
+         "top": 125,
+         "height": 13,
+         "alpha": -1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFS4WToDIvnZyU="
+         },
+         "edgePosition": 1
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AAAAAAFv/JLi0v+n+zi="
+       },
+       "tail": {
+        "$ref": "AAAAAAFsLeZqZ8TIuSp="
+       },
+       "lineStyle": 1,
+       "points": "560:170;680:170",
+       "showVisibility": true,
+       "nameLabel": {
+        "$ref": "AAAAAAFin7cWBC0muiH="
+       },
+       "stereotypeLabel": {
+        "$ref": "AAAAAAFlXleS4ixHdbl="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAF7wTGzBPnnH6t="
+       }
+      },
+      {
+       "_type": "UMLAssociationView",
+       "_id": "AAAAAAFnFFoDgpMpcUo=",
+       "_parent": {
+        "$ref": "AAAAAAFZJMRE2G2hE8Z="
+       },
+       "model": {
+        "$ref": "AAAAAAF/GPBFyDayUJC="
+       },
+       "subViews": [
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFe50f8aHl2Mpv=",
+         "_parent": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "model": {
+          "$ref": "AAAAAAF/GPBFyDayUJC="
+         },
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 155,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAF/pgOVRyV2E0/=",
+         "_parent": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "model": {
+          "$ref": "AAAAAAF/GPBFyDayUJC="
+         },
+         "visible": null,
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 140,
+         "height": 13,
+         "alpha": 1.5707963267948966,
+         "distance": 30,
+         "hostEdge": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "edgePosition": 1
+        },
+        {
+         "_type": "EdgeLabelView",
+         "_id": "AAAAAAFa8usvJzu5iFC=",
+         "_parent": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "model": {
+          "$ref": "AAAAAAF/GPBFyDayUJC="
+         },
+         "visible": false,
+         "font": "Arial;13;0",
+         "left": 130,
+         "top": 125,
+         "height": 13,
+         "alpha": -1.5707963267948966,
+         "distance": 15,
+         "hostEdge": {
+          "$ref": "AAAAAAFnFFoDgpMpcUo="
+         },
+         "edgePosition": 1
+        }
+       ],
+       "font": "Arial;13;0",
+       "head": {
+        "$ref": "AAAAAAFsLeZqZ8TIuSp="
+       },
+       "tail": {
+        "$ref": "AAAAAAF/h+kDnxNJ8S+="
+       },
+       "lineStyle": 1,
+       "points": "130:170;320:170",
+       "showVisibility": true,
+       "nameLabel": {
+        "$ref": "AAAAAAFe50f8aHl2Mpv="
+       },
+       "stereotypeLabel": {
+        "$ref": "AAAAAAF/pgOVRyV2E0/="
+       },
+       "propertyLabel": {
+        "$ref": "AAAAAAFa8usvJzu5iFC="
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+ARCHIVOS .mdj PARA STARUML (todos editables)
+Proyectos completos (varios diagramas en un solo archivo):
+- SIGAH_CasosDeUso_RF01-RF18.mdj   : 18 diagramas de casos de uso
+- SIGAH_Secuencia_RF01-RF18.mdj    : 18 diagramas de secuencia
+- SIGAH_Actividad_RF01-RF18.mdj    : 18 diagramas de actividad
+- SIGAH_Colaboracion_RF01-RF18.mdj : 18 diagramas de colaboración (comunicación)
+- SIGAH_Clases.mdj                 : 4 diagramas de clases (3 por módulo + general), 29 clases con atributos y métodos
+- SIGAH_Componentes.mdj            : diagrama de componentes
+- SIGAH_ER_y_EstructuraDatos.mdj   : modelo ER completo (20 tablas) y 6 diagramas de estructura de datos con columnas, PK/FK
+individuales/ : un archivo por diagrama (CU_, SEC_, ACT_ y COL_ RFxx.mdj).
+
+Cómo abrirlos: StarUML > File > Open > elegir el .mdj. Los diagramas aparecen en el Model Explorer (panel izquierdo); doble clic para abrirlos.
+
+IMPORTANTE: los archivos se generaron por programa y NO se pudieron probar dentro de StarUML.
+- Verificados: estructura JSON válida, identificadores únicos y todas las referencias internas resueltas.
+- Menor certeza: secuencia y, sobre todo, colaboración (los nombres de elementos de comunicación de StarUML no pudieron confirmarse). Si COL_*.mdj no abre, usa la imagen de colaboración (PNG/SVG) y los mensajes numerados de SEC_*.mdj.
+- Actividad: los carriles (swimlanes) no se dibujan en el .mdj; cada acción indica su carril en la documentación y está ubicada en la columna correspondiente. Puedes agregar "Swimlane (Vertical)" desde la barra de herramientas.
+- Si StarUML muestra un error al abrir algún archivo, cópialo textualmente y mándalo para corregir el generador.
+- Si algo se ve desordenado, mueve los elementos con el ratón (todo es editable).
+- Casos de uso: para el límite del sistema agrega un "Subject" y arrastra los casos de uso dentro.
+Después de abrirlos, guarda con File > Save As, y exporta PDF/JPG con File > Export Diagram As.
