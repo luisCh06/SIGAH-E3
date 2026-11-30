@@ -1,0 +1,514 @@
+<svg width="978pt" height="1211pt"
+ viewBox="0.00 0.00 978.00 1211.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1207)">
+<title>C</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-1207 974,-1207 974,4 -4,4"/>
+<text text-anchor="middle" x="485" y="-1187" font-family="Arial" font-size="15.00" fill="#0f766e">Diagrama de clases general de SIGAH (29 clases)</text>
+<!-- Usuario -->
+<g id="node1" class="node">
+<title>Usuario</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="545.5,-504 545.5,-533 598.5,-533 598.5,-504 545.5,-504"/>
+<text text-anchor="start" x="551" y="-521.3" font-family="Arial" font-size="9.00">«abstract»</text>
+<text text-anchor="start" x="554" y="-511.5" font-family="Arial" font-weight="bold" font-style="italic" font-size="10.00">Usuario</text>
+<polygon fill="none" stroke="#0f766e" points="545.5,-504 545.5,-533 598.5,-533 598.5,-504 545.5,-504"/>
+</g>
+<!-- Rol -->
+<g id="node11" class="node">
+<title>Rol</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="754.5,-550 754.5,-571 781.5,-571 781.5,-550 754.5,-550"/>
+<text text-anchor="start" x="760" y="-558.5" font-family="Arial" font-weight="bold" font-size="10.00">Rol</text>
+<polygon fill="none" stroke="#0f766e" points="754.5,-550 754.5,-571 781.5,-571 781.5,-550 754.5,-550"/>
+</g>
+<!-- Usuario&#45;&gt;Rol -->
+<g id="edge10" class="edge">
+<title>Usuario&#45;&gt;Rol</title>
+<path fill="none" stroke="#1f2937" d="M598.87,-523.17C624.59,-527.91 665.14,-535.65 700,-543.5 718.97,-547.77 740.76,-553.44 754.21,-557.03"/>
+<text text-anchor="middle" x="675.5" y="-546.3" font-family="Arial" font-size="9.00">pertenece a</text>
+<text text-anchor="middle" x="738.45" y="-557.64" font-family="Arial" font-size="9.00">1</text>
+<text text-anchor="middle" x="614.36" y="-516.96" font-family="Arial" font-size="9.00">*</text>
+</g>
+<!-- Recepcionista -->
+<g id="node2" class="node">
+<title>Recepcionista</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="0,-282 0,-303 77,-303 77,-282 0,-282"/>
+<text text-anchor="start" x="5.5" y="-290.5" font-family="Arial" font-weight="bold" font-size="10.00">Recepcionista</text>
+<polygon fill="none" stroke="#0f766e" points="0,-282 0,-303 77,-303 77,-282 0,-282"/>
+</g>
+<!-- Recepcionista&#45;&gt;Usuario -->
+<g id="edge1" class="edge">
+<title>Recepcionista&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M69.8,-303.09C143.56,-329.19 337.75,-399.96 493,-474.5 508.29,-481.84 524.72,-490.92 538.53,-498.92"/>
+<polygon fill="none" stroke="#1f2937" points="536.8,-501.96 547.19,-503.99 540.33,-495.91 536.8,-501.96"/>
+</g>
+<!-- Paciente -->
+<g id="node12" class="node">
+<title>Paciente</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="166.5,-141 166.5,-162 216.5,-162 216.5,-141 166.5,-141"/>
+<text text-anchor="start" x="171.5" y="-149.5" font-family="Arial" font-weight="bold" font-size="10.00">Paciente</text>
+<polygon fill="none" stroke="#0f766e" points="166.5,-141 166.5,-162 216.5,-162 216.5,-141 166.5,-141"/>
+</g>
+<!-- Recepcionista&#45;&gt;Paciente -->
+<g id="edge11" class="edge">
+<title>Recepcionista&#45;&gt;Paciente</title>
+<path fill="none" stroke="#1f2937" d="M50.85,-281.9C78.83,-255.77 150.9,-188.48 179.02,-162.22"/>
+<text text-anchor="middle" x="117.5" y="-233.3" font-family="Arial" font-size="9.00">registra</text>
+<text text-anchor="middle" x="173.04" y="-174.86" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="56.83" y="-264.86" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Enfermero -->
+<g id="node3" class="node">
+<title>Enfermero</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="337,-712 337,-733 396,-733 396,-712 337,-712"/>
+<text text-anchor="start" x="342.5" y="-720.5" font-family="Arial" font-weight="bold" font-size="10.00">Enfermero</text>
+<polygon fill="none" stroke="#0f766e" points="337,-712 337,-733 396,-733 396,-712 337,-712"/>
+</g>
+<!-- Enfermero&#45;&gt;Usuario -->
+<g id="edge2" class="edge">
+<title>Enfermero&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M392.19,-711.96C403.99,-706.26 417.93,-698.55 429,-689.5 463.46,-661.35 469.09,-650.03 493,-612.5 506.99,-590.53 501.69,-579.81 518,-559.5 523.99,-552.04 531.6,-545.14 539.18,-539.21"/>
+<polygon fill="none" stroke="#1f2937" points="541.36,-541.95 547.3,-533.18 537.19,-536.33 541.36,-541.95"/>
+</g>
+<!-- SignosVitales -->
+<g id="node16" class="node">
+<title>SignosVitales</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="534.5,-727 534.5,-748 609.5,-748 609.5,-727 534.5,-727"/>
+<text text-anchor="start" x="540" y="-735.5" font-family="Arial" font-weight="bold" font-size="10.00">SignosVitales</text>
+<polygon fill="none" stroke="#0f766e" points="534.5,-727 534.5,-748 609.5,-748 609.5,-727 534.5,-727"/>
+</g>
+<!-- Enfermero&#45;&gt;SignosVitales -->
+<g id="edge15" class="edge">
+<title>Enfermero&#45;&gt;SignosVitales</title>
+<path fill="none" stroke="#1f2937" d="M396.22,-724.62C432.38,-727.28 494.53,-731.86 534.15,-734.78"/>
+<text text-anchor="middle" x="473.5" y="-733.3" font-family="Arial" font-size="9.00">registra</text>
+<text text-anchor="middle" x="519.19" y="-738.26" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="411.18" y="-716.74" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Medico -->
+<g id="node4" class="node">
+<title>Medico</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="344.5,-1078 344.5,-1099 388.5,-1099 388.5,-1078 344.5,-1078"/>
+<text text-anchor="start" x="349.5" y="-1086.5" font-family="Arial" font-weight="bold" font-size="10.00">Medico</text>
+<polygon fill="none" stroke="#0f766e" points="344.5,-1078 344.5,-1099 388.5,-1099 388.5,-1078 344.5,-1078"/>
+</g>
+<!-- Medico&#45;&gt;Usuario -->
+<g id="edge3" class="edge">
+<title>Medico&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M371.57,-1077.91C382.16,-1050.04 411.04,-972.17 429,-905.5 443.4,-852.06 429.25,-833 454,-783.5 465.69,-760.13 482.07,-763.24 493,-739.5 526.79,-666.14 477.5,-629.38 518,-559.5 522.75,-551.3 529.85,-544.16 537.33,-538.24"/>
+<polygon fill="none" stroke="#1f2937" points="539.46,-541.02 545.48,-532.31 535.34,-535.36 539.46,-541.02"/>
+</g>
+<!-- Consulta -->
+<g id="node17" class="node">
+<title>Consulta</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="545.5,-1031 545.5,-1052 598.5,-1052 598.5,-1031 545.5,-1031"/>
+<text text-anchor="start" x="551" y="-1039.5" font-family="Arial" font-weight="bold" font-size="10.00">Consulta</text>
+<polygon fill="none" stroke="#0f766e" points="545.5,-1031 545.5,-1052 598.5,-1052 598.5,-1031 545.5,-1031"/>
+</g>
+<!-- Medico&#45;&gt;Consulta -->
+<g id="edge18" class="edge">
+<title>Medico&#45;&gt;Consulta</title>
+<path fill="none" stroke="#1f2937" d="M388.51,-1083.65C426.09,-1074.97 504.65,-1056.82 545.35,-1047.43"/>
+<text text-anchor="middle" x="473.5" y="-1070.3" font-family="Arial" font-size="9.00">atiende</text>
+<text text-anchor="middle" x="532.74" y="-1055.08" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="401.12" y="-1071.6" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- CitaControl -->
+<g id="node26" class="node">
+<title>CitaControl</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="735.5,-1110 735.5,-1131 800.5,-1131 800.5,-1110 735.5,-1110"/>
+<text text-anchor="start" x="741" y="-1118.5" font-family="Arial" font-weight="bold" font-size="10.00">CitaControl</text>
+<polygon fill="none" stroke="#0f766e" points="735.5,-1110 735.5,-1131 800.5,-1131 800.5,-1110 735.5,-1110"/>
+</g>
+<!-- Medico&#45;&gt;CitaControl -->
+<g id="edge31" class="edge">
+<title>Medico&#45;&gt;CitaControl</title>
+<path fill="none" stroke="#1f2937" d="M388.7,-1090.2C454.67,-1095.48 656.65,-1111.66 735.24,-1117.96"/>
+<text text-anchor="middle" x="572" y="-1111.3" font-family="Arial" font-size="9.00">atiende</text>
+<text text-anchor="middle" x="720.25" y="-1121.34" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="403.69" y="-1082.42" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Laboratorista -->
+<g id="node5" class="node">
+<title>Laboratorista</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="330.5,-351 330.5,-372 402.5,-372 402.5,-351 330.5,-351"/>
+<text text-anchor="start" x="335.5" y="-359.5" font-family="Arial" font-weight="bold" font-size="10.00">Laboratorista</text>
+<polygon fill="none" stroke="#0f766e" points="330.5,-351 330.5,-372 402.5,-372 402.5,-351 330.5,-351"/>
+</g>
+<!-- Laboratorista&#45;&gt;Usuario -->
+<g id="edge4" class="edge">
+<title>Laboratorista&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M402.58,-370.84C429.31,-379.18 465.98,-393.38 493,-414.5 521.44,-436.73 544.8,-471.79 558.31,-494.96"/>
+<polygon fill="none" stroke="#1f2937" points="555.35,-496.83 563.33,-503.8 561.44,-493.37 555.35,-496.83"/>
+</g>
+<!-- Muestra -->
+<g id="node20" class="node">
+<title>Muestra</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="744.5,-369 744.5,-390 791.5,-390 791.5,-369 744.5,-369"/>
+<text text-anchor="start" x="750" y="-377.5" font-family="Arial" font-weight="bold" font-size="10.00">Muestra</text>
+<polygon fill="none" stroke="#0f766e" points="744.5,-369 744.5,-390 791.5,-390 791.5,-369 744.5,-369"/>
+</g>
+<!-- Laboratorista&#45;&gt;Muestra -->
+<g id="edge24" class="edge">
+<title>Laboratorista&#45;&gt;Muestra</title>
+<path fill="none" stroke="#1f2937" d="M402.6,-363.08C482.76,-366.69 677.47,-375.47 744.16,-378.47"/>
+<text text-anchor="middle" x="572" y="-376.3" font-family="Arial" font-size="9.00">toma</text>
+<text text-anchor="middle" x="729.36" y="-382.37" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="417.39" y="-354.78" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Farmaceutico -->
+<g id="node6" class="node">
+<title>Farmaceutico</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="329.5,-652 329.5,-673 403.5,-673 403.5,-652 329.5,-652"/>
+<text text-anchor="start" x="334.5" y="-660.5" font-family="Arial" font-weight="bold" font-size="10.00">Farmaceutico</text>
+<polygon fill="none" stroke="#0f766e" points="329.5,-652 329.5,-673 403.5,-673 403.5,-652 329.5,-652"/>
+</g>
+<!-- Farmaceutico&#45;&gt;Usuario -->
+<g id="edge5" class="edge">
+<title>Farmaceutico&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M382.46,-651.91C416.11,-628.1 498.22,-570 542.15,-538.92"/>
+<polygon fill="none" stroke="#1f2937" points="544.26,-541.71 550.4,-533.08 540.22,-536 544.26,-541.71"/>
+</g>
+<!-- Receta -->
+<g id="node23" class="node">
+<title>Receta</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="747,-961 747,-982 789,-982 789,-961 747,-961"/>
+<text text-anchor="start" x="752" y="-969.5" font-family="Arial" font-weight="bold" font-size="10.00">Receta</text>
+<polygon fill="none" stroke="#0f766e" points="747,-961 747,-982 789,-982 789,-961 747,-961"/>
+</g>
+<!-- Farmaceutico&#45;&gt;Receta -->
+<g id="edge21" class="edge">
+<title>Farmaceutico&#45;&gt;Receta</title>
+<path fill="none" stroke="#1f2937" d="M403.82,-657.76C458.01,-652.73 560.61,-651.4 626,-701.5 713.04,-768.2 664.22,-836.23 725,-927.5 733.43,-940.16 745.66,-952.5 754.76,-960.87"/>
+<text text-anchor="middle" x="572" y="-704.3" font-family="Arial" font-size="9.00">valida</text>
+<text text-anchor="middle" x="739.54" y="-953.72" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="417.77" y="-647.71" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- PersonalHospitalizacion -->
+<g id="node7" class="node">
+<title>PersonalHospitalizacion</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="304,-561 304,-582 429,-582 429,-561 304,-561"/>
+<text text-anchor="start" x="309.5" y="-569.5" font-family="Arial" font-weight="bold" font-size="10.00">PersonalHospitalizacion</text>
+<polygon fill="none" stroke="#0f766e" points="304,-561 304,-582 429,-582 429,-561 304,-561"/>
+</g>
+<!-- PersonalHospitalizacion&#45;&gt;Usuario -->
+<g id="edge6" class="edge">
+<title>PersonalHospitalizacion&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M392.48,-560.92C409.55,-554.02 432.83,-545.27 454,-539.5 480.76,-532.21 511.68,-526.79 535.01,-523.28"/>
+<polygon fill="none" stroke="#1f2937" points="535.76,-526.71 545.15,-521.8 534.75,-519.78 535.76,-526.71"/>
+</g>
+<!-- Hospitalizacion -->
+<g id="node25" class="node">
+<title>Hospitalizacion</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="726.5,-890 726.5,-911 809.5,-911 809.5,-890 726.5,-890"/>
+<text text-anchor="start" x="732" y="-898.5" font-family="Arial" font-weight="bold" font-size="10.00">Hospitalizacion</text>
+<polygon fill="none" stroke="#0f766e" points="726.5,-890 726.5,-911 809.5,-911 809.5,-890 726.5,-890"/>
+</g>
+<!-- PersonalHospitalizacion&#45;&gt;Hospitalizacion -->
+<g id="edge28" class="edge">
+<title>PersonalHospitalizacion&#45;&gt;Hospitalizacion</title>
+<path fill="none" stroke="#1f2937" d="M429.26,-579.2C483.97,-588.11 564.46,-606.44 626,-642.5 722.89,-699.28 757.38,-849.01 765.17,-890"/>
+<text text-anchor="middle" x="572" y="-645.3" font-family="Arial" font-size="9.00">gestiona</text>
+<text text-anchor="middle" x="755.61" y="-874.96" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="444.7" y="-572.81" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- PersonalCitas -->
+<g id="node8" class="node">
+<title>PersonalCitas</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="328.5,-1157 328.5,-1178 404.5,-1178 404.5,-1157 328.5,-1157"/>
+<text text-anchor="start" x="333.5" y="-1165.5" font-family="Arial" font-weight="bold" font-size="10.00">PersonalCitas</text>
+<polygon fill="none" stroke="#0f766e" points="328.5,-1157 328.5,-1178 404.5,-1178 404.5,-1157 328.5,-1157"/>
+</g>
+<!-- PersonalCitas&#45;&gt;Usuario -->
+<g id="edge7" class="edge">
+<title>PersonalCitas&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M386.42,-1156.89C400.64,-1147.84 419.28,-1133.45 429,-1115.5 471.87,-1036.34 419.52,-997.66 454,-914.5 464.8,-888.47 482.75,-890.75 493,-864.5 542.45,-737.8 453.14,-679.05 518,-559.5 522.56,-551.09 529.66,-543.85 537.2,-537.9"/>
+<polygon fill="none" stroke="#1f2937" points="539.39,-540.64 545.45,-531.95 535.3,-534.96 539.39,-540.64"/>
+</g>
+<!-- PersonalCitas&#45;&gt;CitaControl -->
+<g id="edge30" class="edge">
+<title>PersonalCitas&#45;&gt;CitaControl</title>
+<path fill="none" stroke="#1f2937" d="M404.65,-1166.07C466.36,-1163.27 593.73,-1155.66 700,-1137.5 711.59,-1135.52 724.13,-1132.56 735.19,-1129.67"/>
+<text text-anchor="middle" x="572" y="-1161.3" font-family="Arial" font-size="9.00">agenda</text>
+<text text-anchor="middle" x="722.84" y="-1137.65" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="418.81" y="-1156.41" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- PersonalAmbulancia -->
+<g id="node9" class="node">
+<title>PersonalAmbulancia</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="312.5,-209 312.5,-230 420.5,-230 420.5,-209 312.5,-209"/>
+<text text-anchor="start" x="317.5" y="-217.5" font-family="Arial" font-weight="bold" font-size="10.00">PersonalAmbulancia</text>
+<polygon fill="none" stroke="#0f766e" points="312.5,-209 312.5,-230 420.5,-230 420.5,-209 312.5,-209"/>
+</g>
+<!-- PersonalAmbulancia&#45;&gt;Usuario -->
+<g id="edge8" class="edge">
+<title>PersonalAmbulancia&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M386.31,-230C399.06,-237.59 415.91,-248.57 429,-260.5 462.4,-290.93 469.54,-300.88 493,-339.5 524.72,-391.71 550.43,-459.12 562.88,-494.45"/>
+<polygon fill="none" stroke="#1f2937" points="559.58,-495.63 566.17,-503.93 566.2,-493.34 559.58,-495.63"/>
+</g>
+<!-- AtencionEmergencia -->
+<g id="node27" class="node">
+<title>AtencionEmergencia</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="518,-191 518,-212 626,-212 626,-191 518,-191"/>
+<text text-anchor="start" x="523" y="-199.5" font-family="Arial" font-weight="bold" font-size="10.00">AtencionEmergencia</text>
+<polygon fill="none" stroke="#0f766e" points="518,-191 518,-212 626,-212 626,-191 518,-191"/>
+</g>
+<!-- PersonalAmbulancia&#45;&gt;AtencionEmergencia -->
+<g id="edge33" class="edge">
+<title>PersonalAmbulancia&#45;&gt;AtencionEmergencia</title>
+<path fill="none" stroke="#1f2937" d="M420.89,-209.78C431.81,-208.09 443.25,-206.55 454,-205.5 474.84,-203.47 497.84,-202.42 517.91,-201.9"/>
+<text text-anchor="middle" x="473.5" y="-208.3" font-family="Arial" font-size="9.00">registra</text>
+<text text-anchor="middle" x="503.6" y="-206.87" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="434.21" y="-198.71" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- PersonalMorgue -->
+<g id="node10" class="node">
+<title>PersonalMorgue</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="323,-277 323,-298 410,-298 410,-277 323,-277"/>
+<text text-anchor="start" x="328.5" y="-285.5" font-family="Arial" font-weight="bold" font-size="10.00">PersonalMorgue</text>
+<polygon fill="none" stroke="#0f766e" points="323,-277 323,-298 410,-298 410,-277 323,-277"/>
+</g>
+<!-- PersonalMorgue&#45;&gt;Usuario -->
+<g id="edge9" class="edge">
+<title>PersonalMorgue&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M385.96,-298.15C412.2,-313.97 460.68,-345.78 493,-382.5 523.57,-417.22 547.93,-465.79 560.85,-494.51"/>
+<polygon fill="none" stroke="#1f2937" points="557.7,-496.04 564.93,-503.78 564.11,-493.22 557.7,-496.04"/>
+</g>
+<!-- RegistroMorgue -->
+<g id="node28" class="node">
+<title>RegistroMorgue</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="725,-240 725,-261 811,-261 811,-240 725,-240"/>
+<text text-anchor="start" x="730" y="-248.5" font-family="Arial" font-weight="bold" font-size="10.00">RegistroMorgue</text>
+<polygon fill="none" stroke="#0f766e" points="725,-240 725,-261 811,-261 811,-240 725,-240"/>
+</g>
+<!-- PersonalMorgue&#45;&gt;RegistroMorgue -->
+<g id="edge37" class="edge">
+<title>PersonalMorgue&#45;&gt;RegistroMorgue</title>
+<path fill="none" stroke="#1f2937" d="M410.25,-283.54C487.25,-276.41 648.31,-261.49 724.85,-254.4"/>
+<text text-anchor="middle" x="572" y="-276.3" font-family="Arial" font-size="9.00">gestiona</text>
+<text text-anchor="middle" x="711.04" y="-260.27" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="424.07" y="-273.27" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ExpedienteClinico -->
+<g id="node13" class="node">
+<title>ExpedienteClinico</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="318.5,0 318.5,-21 414.5,-21 414.5,0 318.5,0"/>
+<text text-anchor="start" x="323.5" y="-8.5" font-family="Arial" font-weight="bold" font-size="10.00">ExpedienteClinico</text>
+<polygon fill="none" stroke="#0f766e" points="318.5,0 318.5,-21 414.5,-21 414.5,0 318.5,0"/>
+</g>
+<!-- Paciente&#45;&gt;ExpedienteClinico -->
+<g id="edge12" class="edge">
+<title>Paciente&#45;&gt;ExpedienteClinico</title>
+<path fill="none" stroke="#1f2937" d="M194.53,-140.9C199.54,-117.84 214.72,-62.99 250,-35.5 269.26,-20.49 295.57,-14.04 318.22,-11.42"/>
+<text text-anchor="middle" x="264.5" y="-38.3" font-family="Arial" font-size="9.00">tiene</text>
+<text text-anchor="middle" x="304.72" y="-17.81" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="191.23" y="-123.04" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Turno -->
+<g id="node14" class="node">
+<title>Turno</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="347.5,-868 347.5,-889 385.5,-889 385.5,-868 347.5,-868"/>
+<text text-anchor="start" x="352.5" y="-876.5" font-family="Arial" font-weight="bold" font-size="10.00">Turno</text>
+<polygon fill="none" stroke="#0f766e" points="347.5,-868 347.5,-889 385.5,-889 385.5,-868 347.5,-868"/>
+</g>
+<!-- Paciente&#45;&gt;Turno -->
+<g id="edge13" class="edge">
+<title>Paciente&#45;&gt;Turno</title>
+<path fill="none" stroke="#1f2937" d="M193.46,-162.38C198.99,-222.48 229.16,-519.53 304,-749.5 318.97,-795.51 346.82,-846.27 359.24,-867.85"/>
+<text text-anchor="middle" x="264.5" y="-656.3" font-family="Arial" font-size="9.00">solicita</text>
+<text text-anchor="middle" x="346.19" y="-856.39" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="201.6" y="-173.96" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Paciente&#45;&gt;AtencionEmergencia -->
+<g id="edge32" class="edge">
+<title>Paciente&#45;&gt;AtencionEmergencia</title>
+<path fill="none" stroke="#1f2937" d="M216.68,-154.65C259.48,-160.22 351.41,-172.22 429,-182.5 458.34,-186.39 491.09,-190.76 517.73,-194.34"/>
+<text text-anchor="middle" x="366.5" y="-185.3" font-family="Arial" font-size="9.00">ingresa por</text>
+<text text-anchor="middle" x="502.46" y="-196.91" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="231.93" y="-147.62" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Paciente&#45;&gt;RegistroMorgue -->
+<g id="edge34" class="edge">
+<title>Paciente&#45;&gt;RegistroMorgue</title>
+<path fill="none" stroke="#1f2937" d="M216.65,-148.93C283.45,-142.64 475.68,-130.02 626,-174.5 675.6,-189.18 727.56,-222.65 752.26,-239.85"/>
+<text text-anchor="middle" x="473.5" y="-152.3" font-family="Arial" font-size="9.00">genera</text>
+<text text-anchor="middle" x="736.48" y="-235.04" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="230.53" y="-138.76" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Brazalete -->
+<g id="node15" class="node">
+<title>Brazalete</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="545,-797 545,-818 599,-818 599,-797 545,-797"/>
+<text text-anchor="start" x="550" y="-805.5" font-family="Arial" font-weight="bold" font-size="10.00">Brazalete</text>
+<polygon fill="none" stroke="#0f766e" points="545,-797 545,-818 599,-818 599,-797 545,-797"/>
+</g>
+<!-- Turno&#45;&gt;Brazalete -->
+<g id="edge14" class="edge">
+<title>Turno&#45;&gt;Brazalete</title>
+<path fill="none" stroke="#1f2937" d="M385.56,-872.2C421.65,-859.61 502.8,-831.29 544.77,-816.65"/>
+<text text-anchor="middle" x="473.5" y="-849.3" font-family="Arial" font-size="9.00">identifica</text>
+<text text-anchor="middle" x="533.3" y="-825.61" font-family="Arial" font-size="9.00">1</text>
+<text text-anchor="middle" x="397.02" y="-858.84" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Turno&#45;&gt;SignosVitales -->
+<g id="edge16" class="edge">
+<title>Turno&#45;&gt;SignosVitales</title>
+<path fill="none" stroke="#1f2937" d="M382.81,-867.87C400.1,-855.88 429.06,-835.78 454,-818.5 490.35,-793.31 533.07,-763.75 555.48,-748.24"/>
+<text text-anchor="middle" x="473.5" y="-821.3" font-family="Arial" font-size="9.00">tiene</text>
+<text text-anchor="middle" x="547.4" y="-759.85" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="390.87" y="-851.85" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Turno&#45;&gt;Consulta -->
+<g id="edge17" class="edge">
+<title>Turno&#45;&gt;Consulta</title>
+<path fill="none" stroke="#1f2937" d="M371.79,-889.16C382.14,-913.53 410.85,-973.66 454,-1005.5 481.19,-1025.56 519.74,-1034.59 545.05,-1038.55"/>
+<text text-anchor="middle" x="473.5" y="-1027.3" font-family="Arial" font-size="9.00">origina</text>
+<text text-anchor="middle" x="529.62" y="-1040.6" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="383.81" y="-897.52" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- OrdenExamen -->
+<g id="node19" class="node">
+<title>OrdenExamen</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="533.5,-850 533.5,-871 610.5,-871 610.5,-850 533.5,-850"/>
+<text text-anchor="start" x="539" y="-858.5" font-family="Arial" font-weight="bold" font-size="10.00">OrdenExamen</text>
+<polygon fill="none" stroke="#0f766e" points="533.5,-850 533.5,-871 610.5,-871 610.5,-850 533.5,-850"/>
+</g>
+<!-- Turno&#45;&gt;OrdenExamen -->
+<g id="edge22" class="edge">
+<title>Turno&#45;&gt;OrdenExamen</title>
+<path fill="none" stroke="#1f2937" d="M385.87,-880.1C410.4,-881.91 455.14,-884.04 493,-879.5 507.12,-877.81 522.36,-874.45 535.6,-871.02"/>
+<text text-anchor="middle" x="473.5" y="-884.3" font-family="Arial" font-size="9.00">genera</text>
+<text text-anchor="middle" x="523.22" y="-878.94" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="400.8" y="-872.15" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Diagnostico -->
+<g id="node18" class="node">
+<title>Diagnostico</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="734.5,-1031 734.5,-1052 801.5,-1052 801.5,-1031 734.5,-1031"/>
+<text text-anchor="start" x="740" y="-1039.5" font-family="Arial" font-weight="bold" font-size="10.00">Diagnostico</text>
+<polygon fill="none" stroke="#0f766e" points="734.5,-1031 734.5,-1052 801.5,-1052 801.5,-1031 734.5,-1031"/>
+</g>
+<!-- Consulta&#45;&gt;Diagnostico -->
+<g id="edge19" class="edge">
+<title>Consulta&#45;&gt;Diagnostico</title>
+<path fill="none" stroke="#1f2937" d="M598.76,-1041.5C633.7,-1041.5 696.13,-1041.5 734.32,-1041.5"/>
+<text text-anchor="middle" x="675.5" y="-1044.3" font-family="Arial" font-size="9.00">incluye</text>
+<text text-anchor="middle" x="719.82" y="-1046.06" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="613.26" y="-1032.54" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Consulta&#45;&gt;Receta -->
+<g id="edge20" class="edge">
+<title>Consulta&#45;&gt;Receta</title>
+<path fill="none" stroke="#1f2937" d="M598.76,-1032.2C637.83,-1018.11 711.24,-991.62 746.75,-978.81"/>
+<text text-anchor="middle" x="675.5" y="-1015.3" font-family="Arial" font-size="9.00">emite</text>
+<text text-anchor="middle" x="735.4" y="-987.89" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="610.11" y="-1018.72" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Consulta&#45;&gt;Hospitalizacion -->
+<g id="edge26" class="edge">
+<title>Consulta&#45;&gt;Hospitalizacion</title>
+<path fill="none" stroke="#1f2937" d="M592.64,-1030.86C603.09,-1024.73 615.84,-1016.47 626,-1007.5 639.01,-996.01 638.08,-989.09 651,-977.5 681.77,-949.9 723.19,-924.82 747.3,-911.2"/>
+<text text-anchor="middle" x="675.5" y="-980.3" font-family="Arial" font-size="9.00">deriva</text>
+<text text-anchor="middle" x="738.08" y="-922.07" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="601.65" y="-1015.44" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Consulta&#45;&gt;CitaControl -->
+<g id="edge29" class="edge">
+<title>Consulta&#45;&gt;CitaControl</title>
+<path fill="none" stroke="#1f2937" d="M598.57,-1050.19C624.41,-1059.15 665.35,-1073.85 700,-1088.5 715.67,-1095.13 733,-1103.43 746.1,-1109.91"/>
+<text text-anchor="middle" x="675.5" y="-1091.3" font-family="Arial" font-size="9.00">programa</text>
+<text text-anchor="middle" x="730.1" y="-1107.37" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="614.49" y="-1046.38" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Consulta&#45;&gt;RegistroMorgue -->
+<g id="edge36" class="edge">
+<title>Consulta&#45;&gt;RegistroMorgue</title>
+<path fill="none" stroke="#1f2937" d="M598.61,-1031.38C608.95,-1025.92 619.86,-1018.09 626,-1007.5 681.03,-912.61 612.38,-617.17 651,-514.5 663.36,-481.63 684.51,-484.02 700,-452.5 720.21,-411.39 710.69,-396.02 725,-352.5 736.25,-318.3 753.63,-279.32 762.07,-261.03"/>
+<text text-anchor="middle" x="675.5" y="-517.3" font-family="Arial" font-size="9.00">origina</text>
+<text text-anchor="middle" x="762.18" y="-274.83" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="608.07" y="-1016.27" font-family="Arial" font-size="9.00">0..1</text>
+</g>
+<!-- OrdenExamen&#45;&gt;Muestra -->
+<g id="edge23" class="edge">
+<title>OrdenExamen&#45;&gt;Muestra</title>
+<path fill="none" stroke="#1f2937" d="M607.8,-849.91C614.91,-846.16 621.56,-841.15 626,-834.5 674.98,-761.18 602.56,-512.17 651,-438.5 672.23,-406.22 716.85,-390.74 744.15,-384.02"/>
+<text text-anchor="middle" x="675.5" y="-441.3" font-family="Arial" font-size="9.00">genera</text>
+<text text-anchor="middle" x="731.85" y="-392.05" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="617.25" y="-834.8" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ResultadoLab -->
+<g id="node21" class="node">
+<title>ResultadoLab</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="895,-369 895,-390 970,-390 970,-369 895,-369"/>
+<text text-anchor="start" x="900.5" y="-377.5" font-family="Arial" font-weight="bold" font-size="10.00">ResultadoLab</text>
+<polygon fill="none" stroke="#0f766e" points="895,-369 895,-390 970,-390 970,-369 895,-369"/>
+</g>
+<!-- Muestra&#45;&gt;ResultadoLab -->
+<g id="edge25" class="edge">
+<title>Muestra&#45;&gt;ResultadoLab</title>
+<path fill="none" stroke="#1f2937" d="M791.59,-379.5C818.28,-379.5 863.04,-379.5 894.74,-379.5"/>
+<text text-anchor="middle" x="853" y="-382.3" font-family="Arial" font-size="9.00">produce</text>
+<text text-anchor="middle" x="880.24" y="-384.06" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="806.1" y="-370.54" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Notificacion -->
+<g id="node22" class="node">
+<title>Notificacion</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="158,-967 158,-988 225,-988 225,-967 158,-967"/>
+<text text-anchor="start" x="163.5" y="-975.5" font-family="Arial" font-weight="bold" font-size="10.00">Notificacion</text>
+<polygon fill="none" stroke="#0f766e" points="158,-967 158,-988 225,-988 225,-967 158,-967"/>
+</g>
+<!-- Notificacion&#45;&gt;Rol -->
+<g id="edge38" class="edge">
+<title>Notificacion&#45;&gt;Rol</title>
+<path fill="none" stroke="#1f2937" d="M225.02,-980.23C303.4,-984.99 505.21,-986.28 626,-887.5 732.72,-800.22 760.51,-616.87 765.9,-571.05"/>
+<text text-anchor="middle" x="473.5" y="-966.3" font-family="Arial" font-size="9.00">dirigida a</text>
+<text text-anchor="middle" x="770.69" y="-584.11" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="239.81" y="-971.93" font-family="Arial" font-size="9.00">*</text>
+</g>
+<!-- Notificacion&#45;&gt;Turno -->
+<g id="edge39" class="edge">
+<title>Notificacion&#45;&gt;Turno</title>
+<path fill="none" stroke="#1f2937" d="M211.01,-966.91C244.4,-947.8 314.28,-907.81 347.38,-888.87"/>
+<text text-anchor="middle" x="264.5" y="-945.3" font-family="Arial" font-size="9.00">sobre</text>
+<text text-anchor="middle" x="338.15" y="-899.74" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="220.24" y="-951.63" font-family="Arial" font-size="9.00">*</text>
+</g>
+<!-- Cama -->
+<g id="node24" class="node">
+<title>Cama</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="553,-970 553,-991 591,-991 591,-970 553,-970"/>
+<text text-anchor="start" x="558" y="-978.5" font-family="Arial" font-weight="bold" font-size="10.00">Cama</text>
+<polygon fill="none" stroke="#0f766e" points="553,-970 553,-991 591,-991 591,-970 553,-970"/>
+</g>
+<!-- Cama&#45;&gt;Hospitalizacion -->
+<g id="edge27" class="edge">
+<title>Cama&#45;&gt;Hospitalizacion</title>
+<path fill="none" stroke="#1f2937" d="M591.3,-971.34C602.33,-965.15 616.11,-956.18 626,-945.5 641.55,-928.71 631.28,-912.1 651,-900.5 673.48,-887.27 702.9,-887.43 726.48,-890.81"/>
+<text text-anchor="middle" x="675.5" y="-903.3" font-family="Arial" font-size="9.00">aloja</text>
+<text text-anchor="middle" x="711.26" y="-893.52" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="600.52" y="-956.06" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- AtencionEmergencia&#45;&gt;RegistroMorgue -->
+<g id="edge35" class="edge">
+<title>AtencionEmergencia&#45;&gt;RegistroMorgue</title>
+<path fill="none" stroke="#1f2937" d="M614.62,-212.01C647.24,-220.25 692.43,-231.66 725.12,-239.92"/>
+<text text-anchor="middle" x="675.5" y="-236.3" font-family="Arial" font-size="9.00">origina</text>
+<text text-anchor="middle" x="709.4" y="-240.73" font-family="Arial" font-size="9.00">*</text>
+<text text-anchor="middle" x="630.33" y="-206.81" font-family="Arial" font-size="9.00">0..1</text>
+</g>
+<!-- Bitacora -->
+<g id="node29" class="node">
+<title>Bitacora</title>
+<polygon fill="#ccfbf1" stroke="transparent" points="341.5,-482 341.5,-503 391.5,-503 391.5,-482 341.5,-482"/>
+<text text-anchor="start" x="346.5" y="-490.5" font-family="Arial" font-weight="bold" font-size="10.00">Bitacora</text>
+<polygon fill="none" stroke="#0f766e" points="341.5,-482 341.5,-503 391.5,-503 391.5,-482 341.5,-482"/>
+</g>
+<!-- Bitacora&#45;&gt;Usuario -->
+<g id="edge40" class="edge">
+<title>Bitacora&#45;&gt;Usuario</title>
+<path fill="none" stroke="#1f2937" d="M391.81,-487.9C417.28,-483.88 458.33,-479.66 493,-486.5 511.24,-490.1 530.58,-498 545.44,-505.05"/>
+<text text-anchor="middle" x="473.5" y="-489.3" font-family="Arial" font-size="9.00">audita a</text>
+<text text-anchor="middle" x="529.44" y="-502.86" font-family="Arial" font-size="9.00">0..1</text>
+<text text-anchor="middle" x="405.16" y="-476.88" font-family="Arial" font-size="9.00">*</text>
+</g>
+</g>
+</svg>

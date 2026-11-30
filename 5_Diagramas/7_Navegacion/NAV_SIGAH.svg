@@ -1,0 +1,504 @@
+<svg width="1542pt" height="1047pt"
+ viewBox="0.00 0.00 1542.00 1046.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1042.5)">
+<title>N</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-1042.5 1538,-1042.5 1538,4 -4,4"/>
+<text text-anchor="middle" x="767" y="-1021.7" font-family="Arial" font-size="16.00" fill="#0f766e">Diagrama de navegación de SIGAH</text>
+<g id="clust1" class="cluster">
+<title>cluster_0</title>
+<path fill="#dbeafe" fill-opacity="0.333333" stroke="#dbeafe" d="M478.5,-380C478.5,-380 694.5,-380 694.5,-380 700.5,-380 706.5,-386 706.5,-392 706.5,-392 706.5,-834.5 706.5,-834.5 706.5,-840.5 700.5,-846.5 694.5,-846.5 694.5,-846.5 478.5,-846.5 478.5,-846.5 472.5,-846.5 466.5,-840.5 466.5,-834.5 466.5,-834.5 466.5,-392 466.5,-392 466.5,-386 472.5,-380 478.5,-380"/>
+<text text-anchor="middle" x="586.5" y="-833.7" font-family="Arial" font-size="11.00" fill="#0f766e">Recepcionista</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_1</title>
+<path fill="#fce7f3" fill-opacity="0.333333" stroke="#fce7f3" d="M723.5,-256C723.5,-256 825.5,-256 825.5,-256 831.5,-256 837.5,-262 837.5,-268 837.5,-268 837.5,-336 837.5,-336 837.5,-342 831.5,-348 825.5,-348 825.5,-348 723.5,-348 723.5,-348 717.5,-348 711.5,-342 711.5,-336 711.5,-336 711.5,-268 711.5,-268 711.5,-262 717.5,-256 723.5,-256"/>
+<text text-anchor="middle" x="774.5" y="-335.2" font-family="Arial" font-size="11.00" fill="#0f766e">Enfermero(a)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_2</title>
+<path fill="#fde68a" fill-opacity="0.333333" stroke="#fde68a" d="M726.5,-628C726.5,-628 854.5,-628 854.5,-628 860.5,-628 866.5,-634 866.5,-640 866.5,-640 866.5,-834.5 866.5,-834.5 866.5,-840.5 860.5,-846.5 854.5,-846.5 854.5,-846.5 726.5,-846.5 726.5,-846.5 720.5,-846.5 714.5,-840.5 714.5,-834.5 714.5,-834.5 714.5,-640 714.5,-640 714.5,-634 720.5,-628 726.5,-628"/>
+<text text-anchor="middle" x="790.5" y="-833.7" font-family="Arial" font-size="11.00" fill="#0f766e">Enfermero(a) / Médico</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_3</title>
+<path fill="#e9d5ff" fill-opacity="0.333333" stroke="#e9d5ff" d="M1159.5,-504C1159.5,-504 1277.5,-504 1277.5,-504 1283.5,-504 1289.5,-510 1289.5,-516 1289.5,-516 1289.5,-708 1289.5,-708 1289.5,-714 1283.5,-720 1277.5,-720 1277.5,-720 1159.5,-720 1159.5,-720 1153.5,-720 1147.5,-714 1147.5,-708 1147.5,-708 1147.5,-516 1147.5,-516 1147.5,-510 1153.5,-504 1159.5,-504"/>
+<text text-anchor="middle" x="1218.5" y="-707.2" font-family="Arial" font-size="11.00" fill="#0f766e">Laboratorio</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_4</title>
+<path fill="#bbf7d0" fill-opacity="0.333333" stroke="#bbf7d0" d="M972.5,-256C972.5,-256 1192.5,-256 1192.5,-256 1198.5,-256 1204.5,-262 1204.5,-268 1204.5,-268 1204.5,-460 1204.5,-460 1204.5,-466 1198.5,-472 1192.5,-472 1192.5,-472 972.5,-472 972.5,-472 966.5,-472 960.5,-466 960.5,-460 960.5,-460 960.5,-268 960.5,-268 960.5,-262 966.5,-256 972.5,-256"/>
+<text text-anchor="middle" x="1082.5" y="-459.2" font-family="Arial" font-size="11.00" fill="#0f766e">Médico</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_5</title>
+<path fill="#fed7aa" fill-opacity="0.333333" stroke="#fed7aa" d="M1035.5,-504C1035.5,-504 1127.5,-504 1127.5,-504 1133.5,-504 1139.5,-510 1139.5,-516 1139.5,-516 1139.5,-584 1139.5,-584 1139.5,-590 1133.5,-596 1127.5,-596 1127.5,-596 1035.5,-596 1035.5,-596 1029.5,-596 1023.5,-590 1023.5,-584 1023.5,-584 1023.5,-516 1023.5,-516 1023.5,-510 1029.5,-504 1035.5,-504"/>
+<text text-anchor="middle" x="1081.5" y="-583.2" font-family="Arial" font-size="11.00" fill="#0f766e">Médico / Ambulancia</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_6</title>
+<path fill="#fecaca" fill-opacity="0.333333" stroke="#fecaca" d="M1037.5,-8C1037.5,-8 1117.5,-8 1117.5,-8 1123.5,-8 1129.5,-14 1129.5,-20 1129.5,-20 1129.5,-88 1129.5,-88 1129.5,-94 1123.5,-100 1117.5,-100 1117.5,-100 1037.5,-100 1037.5,-100 1031.5,-100 1025.5,-94 1025.5,-88 1025.5,-88 1025.5,-20 1025.5,-20 1025.5,-14 1031.5,-8 1037.5,-8"/>
+<text text-anchor="middle" x="1077.5" y="-87.2" font-family="Arial" font-size="11.00" fill="#0f766e">Farmacéutico</text>
+</g>
+<g id="clust8" class="cluster">
+<title>cluster_7</title>
+<path fill="#bae6fd" fill-opacity="0.333333" stroke="#bae6fd" d="M929.5,-132C929.5,-132 1037.5,-132 1037.5,-132 1043.5,-132 1049.5,-138 1049.5,-144 1049.5,-144 1049.5,-212 1049.5,-212 1049.5,-218 1043.5,-224 1037.5,-224 1037.5,-224 929.5,-224 929.5,-224 923.5,-224 917.5,-218 917.5,-212 917.5,-212 917.5,-144 917.5,-144 917.5,-138 923.5,-132 929.5,-132"/>
+<text text-anchor="middle" x="983.5" y="-211.2" font-family="Arial" font-size="11.00" fill="#0f766e">Hospitalización</text>
+</g>
+<g id="clust9" class="cluster">
+<title>cluster_8</title>
+<path fill="#fef08a" fill-opacity="0.333333" stroke="#fef08a" d="M1268.5,-132C1268.5,-132 1378.5,-132 1378.5,-132 1384.5,-132 1390.5,-138 1390.5,-144 1390.5,-144 1390.5,-212 1390.5,-212 1390.5,-218 1384.5,-224 1378.5,-224 1378.5,-224 1268.5,-224 1268.5,-224 1262.5,-224 1256.5,-218 1256.5,-212 1256.5,-212 1256.5,-144 1256.5,-144 1256.5,-138 1262.5,-132 1268.5,-132"/>
+<text text-anchor="middle" x="1323.5" y="-211.2" font-family="Arial" font-size="11.00" fill="#0f766e">Citas</text>
+</g>
+<g id="clust10" class="cluster">
+<title>cluster_9</title>
+<path fill="#d1d5db" fill-opacity="0.333333" stroke="#d1d5db" d="M1143.5,-132C1143.5,-132 1217.5,-132 1217.5,-132 1223.5,-132 1229.5,-138 1229.5,-144 1229.5,-144 1229.5,-212 1229.5,-212 1229.5,-218 1223.5,-224 1217.5,-224 1217.5,-224 1143.5,-224 1143.5,-224 1137.5,-224 1131.5,-218 1131.5,-212 1131.5,-212 1131.5,-144 1131.5,-144 1131.5,-138 1137.5,-132 1143.5,-132"/>
+<text text-anchor="middle" x="1180.5" y="-211.2" font-family="Arial" font-size="11.00" fill="#0f766e">Morgue</text>
+</g>
+<!-- login -->
+<g id="node1" class="node">
+<title>login</title>
+<path fill="#0f766e" stroke="black" d="M1301,-1012.5C1301,-1012.5 1238,-1012.5 1238,-1012.5 1232,-1012.5 1226,-1006.5 1226,-1000.5 1226,-1000.5 1226,-988.5 1226,-988.5 1226,-982.5 1232,-976.5 1238,-976.5 1238,-976.5 1301,-976.5 1301,-976.5 1307,-976.5 1313,-982.5 1313,-988.5 1313,-988.5 1313,-1000.5 1313,-1000.5 1313,-1006.5 1307,-1012.5 1301,-1012.5"/>
+<text text-anchor="middle" x="1269.5" y="-997.5" font-family="Arial" font-size="10.00" fill="white">Inicio de sesión</text>
+<text text-anchor="middle" x="1269.5" y="-986.5" font-family="Arial" font-size="10.00" fill="white">(login.php)</text>
+</g>
+<!-- login&#45;&gt;login -->
+<g id="edge1" class="edge">
+<title>login&#45;&gt;login</title>
+<path fill="none" stroke="#1f2937" d="M1313.17,-1002.59C1323.43,-1001.92 1331,-999.23 1331,-994.5 1331,-991.55 1328.04,-989.39 1323.32,-988.02"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="1323.59,-984.52 1313.17,-986.41 1322.5,-991.43 1323.59,-984.52"/>
+<text text-anchor="middle" x="1377" y="-992.3" font-family="Arial" font-size="9.00">credenciales inválidas</text>
+</g>
+<!-- index -->
+<g id="node2" class="node">
+<title>index</title>
+<path fill="#ccfbf1" stroke="#0f766e" stroke-width="2" d="M1065.5,-922.5C1065.5,-922.5 1007.5,-922.5 1007.5,-922.5 1001.5,-922.5 995.5,-916.5 995.5,-910.5 995.5,-910.5 995.5,-898.5 995.5,-898.5 995.5,-892.5 1001.5,-886.5 1007.5,-886.5 1007.5,-886.5 1065.5,-886.5 1065.5,-886.5 1071.5,-886.5 1077.5,-892.5 1077.5,-898.5 1077.5,-898.5 1077.5,-910.5 1077.5,-910.5 1077.5,-916.5 1071.5,-922.5 1065.5,-922.5"/>
+<text text-anchor="middle" x="1036.5" y="-907.5" font-family="Arial" font-size="10.00">Panel principal</text>
+<text text-anchor="middle" x="1036.5" y="-896.5" font-family="Arial" font-size="10.00">(index.php)</text>
+</g>
+<!-- login&#45;&gt;index -->
+<g id="edge2" class="edge">
+<title>login&#45;&gt;index</title>
+<path fill="none" stroke="#1f2937" d="M1225.95,-977.05C1186.6,-962.19 1128.68,-940.31 1087.25,-924.67"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="1088.47,-921.39 1077.88,-921.13 1086,-927.94 1088.47,-921.39"/>
+<text text-anchor="middle" x="1202" y="-947.3" font-family="Arial" font-size="9.00">credenciales válidas</text>
+</g>
+<!-- salir -->
+<g id="node3" class="node">
+<title>salir</title>
+<path fill="#e5e7eb" stroke="black" d="M1522,-798.5C1522,-798.5 1469,-798.5 1469,-798.5 1463,-798.5 1457,-792.5 1457,-786.5 1457,-786.5 1457,-774.5 1457,-774.5 1457,-768.5 1463,-762.5 1469,-762.5 1469,-762.5 1522,-762.5 1522,-762.5 1528,-762.5 1534,-768.5 1534,-774.5 1534,-774.5 1534,-786.5 1534,-786.5 1534,-792.5 1528,-798.5 1522,-798.5"/>
+<text text-anchor="middle" x="1495.5" y="-783.5" font-family="Arial" font-size="10.00">Cerrar sesión</text>
+<text text-anchor="middle" x="1495.5" y="-772.5" font-family="Arial" font-size="10.00">(logout.php)</text>
+</g>
+<!-- index&#45;&gt;salir -->
+<g id="edge3" class="edge">
+<title>index&#45;&gt;salir</title>
+<path fill="none" stroke="#1f2937" d="M1077.61,-904.02C1168.27,-904.47 1382.1,-901.46 1442.5,-864.5 1463.49,-851.66 1477.63,-827.02 1485.99,-807.91"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="1489.28,-809.1 1489.84,-798.52 1482.81,-806.44 1489.28,-809.1"/>
+</g>
+<!-- admin -->
+<g id="node4" class="node">
+<title>admin</title>
+<path fill="#f3f4f6" stroke="black" stroke-dasharray="5,2" d="M328,-798.5C328,-798.5 211,-798.5 211,-798.5 205,-798.5 199,-792.5 199,-786.5 199,-786.5 199,-774.5 199,-774.5 199,-768.5 205,-762.5 211,-762.5 211,-762.5 328,-762.5 328,-762.5 334,-762.5 340,-768.5 340,-774.5 340,-774.5 340,-786.5 340,-786.5 340,-792.5 334,-798.5 328,-798.5"/>
+<text text-anchor="middle" x="269.5" y="-783.5" font-family="Arial" font-size="10.00">Administrador (ADMIN)</text>
+<text text-anchor="middle" x="269.5" y="-772.5" font-family="Arial" font-size="10.00">acceso a todos los módulos</text>
+</g>
+<!-- index&#45;&gt;admin -->
+<g id="edge5" class="edge">
+<title>index&#45;&gt;admin</title>
+<path fill="none" stroke="#1f2937" stroke-dasharray="5,2" d="M995.35,-902.72C898.09,-900.46 646.57,-892.2 438.5,-864.5 398.5,-859.17 386,-863.72 349.5,-846.5 328.28,-836.48 307.8,-819.67 292.88,-805.66"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="295.23,-803.06 285.61,-798.63 290.37,-808.1 295.23,-803.06"/>
+<text text-anchor="middle" x="460" y="-857.3" font-family="Arial" font-size="9.00">rol ADMIN</text>
+</g>
+<!-- reportes -->
+<g id="node7" class="node">
+<title>reportes</title>
+<path fill="#f3f4f6" stroke="black" d="M446.5,-801C446.5,-801 370.5,-801 370.5,-801 364.5,-801 358.5,-795 358.5,-789 358.5,-789 358.5,-772 358.5,-772 358.5,-766 364.5,-760 370.5,-760 370.5,-760 446.5,-760 446.5,-760 452.5,-760 458.5,-766 458.5,-772 458.5,-772 458.5,-789 458.5,-789 458.5,-795 452.5,-801 446.5,-801"/>
+<text text-anchor="middle" x="408.5" y="-789" font-family="Arial" font-size="10.00">Reportes</text>
+<text text-anchor="middle" x="408.5" y="-778" font-family="Arial" font-size="10.00">XLSX · TXT · PDF</text>
+<text text-anchor="middle" x="408.5" y="-767" font-family="Arial" font-size="10.00">(reportes.php)</text>
+</g>
+<!-- index&#45;&gt;reportes -->
+<g id="edge8" class="edge">
+<title>index&#45;&gt;reportes</title>
+<path fill="none" stroke="#1f2937" d="M995.32,-903.41C879.79,-902.53 555.03,-895.65 462.5,-846.5 446.77,-838.14 433.81,-823.1 424.54,-809.58"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="427.36,-807.5 418.98,-801.01 421.49,-811.3 427.36,-807.5"/>
+<text text-anchor="middle" x="535.5" y="-857.3" font-family="Arial" font-size="9.00">todos los roles</text>
+</g>
+<!-- noti -->
+<g id="node9" class="node">
+<title>noti</title>
+<path fill="#e5e7eb" stroke="black" d="M99,-798.5C99,-798.5 12,-798.5 12,-798.5 6,-798.5 0,-792.5 0,-786.5 0,-786.5 0,-774.5 0,-774.5 0,-768.5 6,-762.5 12,-762.5 12,-762.5 99,-762.5 99,-762.5 105,-762.5 111,-768.5 111,-774.5 111,-774.5 111,-786.5 111,-786.5 111,-792.5 105,-798.5 99,-798.5"/>
+<text text-anchor="middle" x="55.5" y="-783.5" font-family="Arial" font-size="10.00">RF&#45;10 Notificaciones</text>
+<text text-anchor="middle" x="55.5" y="-772.5" font-family="Arial" font-size="10.00">(todos los roles)</text>
+</g>
+<!-- index&#45;&gt;noti -->
+<g id="edge10" class="edge">
+<title>index&#45;&gt;noti</title>
+<path fill="none" stroke="#1f2937" d="M995.2,-903.32C814.4,-902.34 100.13,-896.47 65.5,-864.5 50.54,-850.69 48.97,-827.1 50.61,-808.59"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="54.09,-809.01 51.83,-798.66 47.14,-808.16 54.09,-809.01"/>
+<text text-anchor="middle" x="95.5" y="-857.3" font-family="Arial" font-size="9.00">todos los roles</text>
+</g>
+<!-- rf1 -->
+<g id="node10" class="node">
+<title>rf1</title>
+<path fill="white" stroke="#0f766e" d="M685.5,-798.5C685.5,-798.5 581.5,-798.5 581.5,-798.5 575.5,-798.5 569.5,-792.5 569.5,-786.5 569.5,-786.5 569.5,-774.5 569.5,-774.5 569.5,-768.5 575.5,-762.5 581.5,-762.5 581.5,-762.5 685.5,-762.5 685.5,-762.5 691.5,-762.5 697.5,-768.5 697.5,-774.5 697.5,-774.5 697.5,-786.5 697.5,-786.5 697.5,-792.5 691.5,-798.5 685.5,-798.5"/>
+<text text-anchor="middle" x="633.5" y="-783.5" font-family="Arial" font-size="10.00">RF&#45;01 Registrar paciente</text>
+<text text-anchor="middle" x="633.5" y="-772.5" font-family="Arial" font-size="10.00">(rf01.php)</text>
+</g>
+<!-- index&#45;&gt;rf1 -->
+<g id="edge11" class="edge">
+<title>index&#45;&gt;rf1</title>
+<path fill="none" stroke="#6b7280" d="M995.37,-903.57C933.24,-902.17 812.8,-893.55 715.81,-848.88"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="717.03,-845.58 706.5,-844.44 714.02,-851.9 717.03,-845.58"/>
+<text text-anchor="middle" x="776.5" y="-857.6" font-family="Arial" font-size="8.00">Recepcionista</text>
+</g>
+<!-- rf5 -->
+<g id="node14" class="node">
+<title>rf5</title>
+<path fill="white" stroke="#0f766e" d="M817.5,-300C817.5,-300 731.5,-300 731.5,-300 725.5,-300 719.5,-294 719.5,-288 719.5,-288 719.5,-276 719.5,-276 719.5,-270 725.5,-264 731.5,-264 731.5,-264 817.5,-264 817.5,-264 823.5,-264 829.5,-270 829.5,-276 829.5,-276 829.5,-288 829.5,-288 829.5,-294 823.5,-300 817.5,-300"/>
+<text text-anchor="middle" x="774.5" y="-285" font-family="Arial" font-size="10.00">RF&#45;05 Signos vitales</text>
+<text text-anchor="middle" x="774.5" y="-274" font-family="Arial" font-size="10.00">(rf05.php)</text>
+</g>
+<!-- index&#45;&gt;rf5 -->
+<g id="edge12" class="edge">
+<title>index&#45;&gt;rf5</title>
+<path fill="none" stroke="#6b7280" d="M995.29,-901.72C890.31,-897.06 604.31,-883.5 366.5,-864.5 259.42,-855.94 139.5,-888.92 139.5,-781.5 139.5,-781.5 139.5,-781.5 139.5,-405 139.5,-347.47 546.69,-303.84 708.93,-288.75"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="703.34,-294.56 711.5,-287.79 700.91,-287.99 703.34,-294.56"/>
+<text text-anchor="middle" x="164" y="-607.1" font-family="Arial" font-size="8.00">Enfermero(a)</text>
+</g>
+<!-- rf6 -->
+<g id="node15" class="node">
+<title>rf6</title>
+<path fill="white" stroke="#0f766e" d="M846.5,-798.5C846.5,-798.5 734.5,-798.5 734.5,-798.5 728.5,-798.5 722.5,-792.5 722.5,-786.5 722.5,-786.5 722.5,-774.5 722.5,-774.5 722.5,-768.5 728.5,-762.5 734.5,-762.5 734.5,-762.5 846.5,-762.5 846.5,-762.5 852.5,-762.5 858.5,-768.5 858.5,-774.5 858.5,-774.5 858.5,-786.5 858.5,-786.5 858.5,-792.5 852.5,-798.5 846.5,-798.5"/>
+<text text-anchor="middle" x="790.5" y="-783.5" font-family="Arial" font-size="10.00">RF&#45;06 Orden de exámenes</text>
+<text text-anchor="middle" x="790.5" y="-772.5" font-family="Arial" font-size="10.00">(rf06.php)</text>
+</g>
+<!-- index&#45;&gt;rf6 -->
+<g id="edge13" class="edge">
+<title>index&#45;&gt;rf6</title>
+<path fill="none" stroke="#6b7280" d="M995.4,-901.96C957.62,-898.87 901.29,-889.95 859.5,-864.5 854.18,-861.26 849.07,-857.46 844.22,-853.3"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="846.54,-850.68 836.81,-846.5 841.81,-855.83 846.54,-850.68"/>
+<text text-anchor="middle" x="884" y="-857.6" font-family="Arial" font-size="8.00">Enfermero(a)</text>
+</g>
+<!-- rf8 -->
+<g id="node17" class="node">
+<title>rf8</title>
+<path fill="white" stroke="#0f766e" d="M1269.5,-672C1269.5,-672 1167.5,-672 1167.5,-672 1161.5,-672 1155.5,-666 1155.5,-660 1155.5,-660 1155.5,-648 1155.5,-648 1155.5,-642 1161.5,-636 1167.5,-636 1167.5,-636 1269.5,-636 1269.5,-636 1275.5,-636 1281.5,-642 1281.5,-648 1281.5,-648 1281.5,-660 1281.5,-660 1281.5,-666 1275.5,-672 1269.5,-672"/>
+<text text-anchor="middle" x="1218.5" y="-657" font-family="Arial" font-size="10.00">RF&#45;08 Procesar muestra</text>
+<text text-anchor="middle" x="1218.5" y="-646" font-family="Arial" font-size="10.00">(rf08.php)</text>
+</g>
+<!-- index&#45;&gt;rf8 -->
+<g id="edge14" class="edge">
+<title>index&#45;&gt;rf8</title>
+<path fill="none" stroke="#6b7280" d="M1065.13,-886.48C1074.2,-880.27 1083.84,-872.73 1091.5,-864.5 1128.86,-824.35 1160.81,-771.49 1183.31,-728.92"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1186.45,-730.48 1187.97,-720 1180.24,-727.24 1186.45,-730.48"/>
+<text text-anchor="middle" x="1185.5" y="-778.6" font-family="Arial" font-size="8.00">Laboratorio</text>
+</g>
+<!-- rf11 -->
+<g id="node19" class="node">
+<title>rf11</title>
+<path fill="white" stroke="#0f766e" d="M1056.5,-424C1056.5,-424 980.5,-424 980.5,-424 974.5,-424 968.5,-418 968.5,-412 968.5,-412 968.5,-400 968.5,-400 968.5,-394 974.5,-388 980.5,-388 980.5,-388 1056.5,-388 1056.5,-388 1062.5,-388 1068.5,-394 1068.5,-400 1068.5,-400 1068.5,-412 1068.5,-412 1068.5,-418 1062.5,-424 1056.5,-424"/>
+<text text-anchor="middle" x="1018.5" y="-409" font-family="Arial" font-size="10.00">RF&#45;11 Diagnóstico</text>
+<text text-anchor="middle" x="1018.5" y="-398" font-family="Arial" font-size="10.00">(rf11.php)</text>
+</g>
+<!-- index&#45;&gt;rf11 -->
+<g id="edge15" class="edge">
+<title>index&#45;&gt;rf11</title>
+<path fill="none" stroke="#6b7280" d="M1035.24,-886.17C1031.9,-839.4 1022.85,-706.63 1019.5,-596 1018.36,-558.47 1018.04,-516.74 1018.04,-482.05"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1021.54,-482 1018.04,-472 1014.54,-482 1021.54,-482"/>
+<text text-anchor="middle" x="1037.5" y="-652.1" font-family="Arial" font-size="8.00">Médico</text>
+</g>
+<!-- rf16 -->
+<g id="node22" class="node">
+<title>rf16</title>
+<path fill="white" stroke="#0f766e" d="M1119.5,-548C1119.5,-548 1043.5,-548 1043.5,-548 1037.5,-548 1031.5,-542 1031.5,-536 1031.5,-536 1031.5,-524 1031.5,-524 1031.5,-518 1037.5,-512 1043.5,-512 1043.5,-512 1119.5,-512 1119.5,-512 1125.5,-512 1131.5,-518 1131.5,-524 1131.5,-524 1131.5,-536 1131.5,-536 1131.5,-542 1125.5,-548 1119.5,-548"/>
+<text text-anchor="middle" x="1081.5" y="-533" font-family="Arial" font-size="10.00">RF&#45;16 Emergencia</text>
+<text text-anchor="middle" x="1081.5" y="-522" font-family="Arial" font-size="10.00">(rf16.php)</text>
+</g>
+<!-- index&#45;&gt;rf16 -->
+<g id="edge16" class="edge">
+<title>index&#45;&gt;rf16</title>
+<path fill="none" stroke="#6b7280" d="M1043.73,-886.3C1046.26,-879.61 1048.88,-871.8 1050.5,-864.5 1069.91,-777.17 1077.18,-674.36 1079.9,-606.21"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1083.41,-606.12 1080.28,-596 1076.41,-605.86 1083.41,-606.12"/>
+<text text-anchor="middle" x="1083.5" y="-731.1" font-family="Arial" font-size="8.00">Médico</text>
+</g>
+<!-- rf13 -->
+<g id="node23" class="node">
+<title>rf13</title>
+<path fill="white" stroke="#0f766e" d="M1110,-52C1110,-52 1045,-52 1045,-52 1039,-52 1033,-46 1033,-40 1033,-40 1033,-28 1033,-28 1033,-22 1039,-16 1045,-16 1045,-16 1110,-16 1110,-16 1116,-16 1122,-22 1122,-28 1122,-28 1122,-40 1122,-40 1122,-46 1116,-52 1110,-52"/>
+<text text-anchor="middle" x="1077.5" y="-37" font-family="Arial" font-size="10.00">RF&#45;13 Farmacia</text>
+<text text-anchor="middle" x="1077.5" y="-26" font-family="Arial" font-size="10.00">(rf13.php)</text>
+</g>
+<!-- index&#45;&gt;rf13 -->
+<g id="edge17" class="edge">
+<title>index&#45;&gt;rf13</title>
+<path fill="none" stroke="#6b7280" d="M1077.71,-900.06C1154.32,-893.05 1315.21,-875.3 1362.5,-846.5 1397.66,-825.09 1428.5,-822.67 1428.5,-781.5 1428.5,-781.5 1428.5,-781.5 1428.5,-157 1428.5,-95.08 1231.15,-57.43 1132.41,-42.46"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1139.95,-40.21 1129.5,-41.96 1138.76,-47.11 1139.95,-40.21"/>
+<text text-anchor="middle" x="1453" y="-483.1" font-family="Arial" font-size="8.00">Farmacéutico</text>
+</g>
+<!-- rf14 -->
+<g id="node24" class="node">
+<title>rf14</title>
+<path fill="white" stroke="#0f766e" d="M1029,-176C1029,-176 938,-176 938,-176 932,-176 926,-170 926,-164 926,-164 926,-152 926,-152 926,-146 932,-140 938,-140 938,-140 1029,-140 1029,-140 1035,-140 1041,-146 1041,-152 1041,-152 1041,-164 1041,-164 1041,-170 1035,-176 1029,-176"/>
+<text text-anchor="middle" x="983.5" y="-161" font-family="Arial" font-size="10.00">RF&#45;14 Hospitalización</text>
+<text text-anchor="middle" x="983.5" y="-150" font-family="Arial" font-size="10.00">(rf14.php)</text>
+</g>
+<!-- index&#45;&gt;rf14 -->
+<g id="edge18" class="edge">
+<title>index&#45;&gt;rf14</title>
+<path fill="none" stroke="#6b7280" d="M1003.53,-886.34C969.86,-866.19 922.5,-829.33 922.5,-781.5 922.5,-781.5 922.5,-781.5 922.5,-281 922.5,-264.75 926.88,-248.44 933.3,-233.28"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="936.57,-234.55 937.54,-224 930.2,-231.64 936.57,-234.55"/>
+<text text-anchor="middle" x="949" y="-528.1" font-family="Arial" font-size="8.00">Hospitalización</text>
+</g>
+<!-- rf15 -->
+<g id="node25" class="node">
+<title>rf15</title>
+<path fill="white" stroke="#0f766e" d="M1370.5,-176C1370.5,-176 1276.5,-176 1276.5,-176 1270.5,-176 1264.5,-170 1264.5,-164 1264.5,-164 1264.5,-152 1264.5,-152 1264.5,-146 1270.5,-140 1276.5,-140 1276.5,-140 1370.5,-140 1370.5,-140 1376.5,-140 1382.5,-146 1382.5,-152 1382.5,-152 1382.5,-164 1382.5,-164 1382.5,-170 1376.5,-176 1370.5,-176"/>
+<text text-anchor="middle" x="1323.5" y="-161" font-family="Arial" font-size="10.00">RF&#45;15 Citas de control</text>
+<text text-anchor="middle" x="1323.5" y="-150" font-family="Arial" font-size="10.00">(rf15.php)</text>
+</g>
+<!-- index&#45;&gt;rf15 -->
+<g id="edge19" class="edge">
+<title>index&#45;&gt;rf15</title>
+<path fill="none" stroke="#6b7280" d="M1077.74,-901.3C1127.64,-897.67 1213.63,-888.27 1283.5,-864.5 1299.32,-859.12 1303.12,-856.51 1316.5,-846.5 1349.21,-822.02 1381.5,-822.36 1381.5,-781.5 1381.5,-781.5 1381.5,-781.5 1381.5,-281 1381.5,-264.83 1377.29,-248.51 1371.14,-233.31"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1374.29,-231.77 1367.08,-224 1367.87,-234.56 1374.29,-231.77"/>
+<text text-anchor="middle" x="1391" y="-528.1" font-family="Arial" font-size="8.00">Citas</text>
+</g>
+<!-- rf18 -->
+<g id="node26" class="node">
+<title>rf18</title>
+<path fill="white" stroke="#0f766e" d="M1209,-176C1209,-176 1152,-176 1152,-176 1146,-176 1140,-170 1140,-164 1140,-164 1140,-152 1140,-152 1140,-146 1146,-140 1152,-140 1152,-140 1209,-140 1209,-140 1215,-140 1221,-146 1221,-152 1221,-152 1221,-164 1221,-164 1221,-170 1215,-176 1209,-176"/>
+<text text-anchor="middle" x="1180.5" y="-161" font-family="Arial" font-size="10.00">RF&#45;18 Morgue</text>
+<text text-anchor="middle" x="1180.5" y="-150" font-family="Arial" font-size="10.00">(rf18.php)</text>
+</g>
+<!-- index&#45;&gt;rf18 -->
+<g id="edge20" class="edge">
+<title>index&#45;&gt;rf18</title>
+<path fill="none" stroke="#6b7280" d="M1077.66,-903.66C1155.71,-901.58 1317.5,-884.81 1317.5,-781.5 1317.5,-781.5 1317.5,-781.5 1317.5,-281 1317.5,-253.17 1301.5,-247.68 1278.5,-232 1268.51,-225.19 1263.01,-229.97 1252.5,-224 1247.44,-221.13 1242.44,-217.85 1237.56,-214.32"/>
+<polygon fill="#6b7280" stroke="#6b7280" points="1239.58,-211.45 1229.5,-208.18 1235.33,-217.02 1239.58,-211.45"/>
+<text text-anchor="middle" x="1331.5" y="-528.1" font-family="Arial" font-size="8.00">Morgue</text>
+</g>
+<!-- salir&#45;&gt;login -->
+<g id="edge4" class="edge">
+<title>salir&#45;&gt;login</title>
+<path fill="none" stroke="#1f2937" d="M1491.89,-798.62C1487.43,-816.57 1478.39,-844.85 1462.5,-864.5 1423.19,-913.11 1360.66,-950.17 1317.48,-971.84"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="1315.73,-968.8 1308.3,-976.36 1318.82,-975.08 1315.73,-968.8"/>
+</g>
+<!-- usuarios -->
+<g id="node5" class="node">
+<title>usuarios</title>
+<path fill="#f3f4f6" stroke="black" d="M331.5,-672C331.5,-672 275.5,-672 275.5,-672 269.5,-672 263.5,-666 263.5,-660 263.5,-660 263.5,-648 263.5,-648 263.5,-642 269.5,-636 275.5,-636 275.5,-636 331.5,-636 331.5,-636 337.5,-636 343.5,-642 343.5,-648 343.5,-648 343.5,-660 343.5,-660 343.5,-666 337.5,-672 331.5,-672"/>
+<text text-anchor="middle" x="303.5" y="-657" font-family="Arial" font-size="10.00">Usuarios</text>
+<text text-anchor="middle" x="303.5" y="-646" font-family="Arial" font-size="10.00">(usuarios.php)</text>
+</g>
+<!-- admin&#45;&gt;usuarios -->
+<g id="edge6" class="edge">
+<title>admin&#45;&gt;usuarios</title>
+<path fill="none" stroke="#1f2937" d="M274.16,-762.45C279.82,-741.71 289.45,-706.43 296.13,-681.98"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="299.53,-682.81 298.79,-672.24 292.78,-680.97 299.53,-682.81"/>
+</g>
+<!-- bitacora -->
+<g id="node6" class="node">
+<title>bitacora</title>
+<path fill="#f3f4f6" stroke="black" d="M233.5,-672C233.5,-672 179.5,-672 179.5,-672 173.5,-672 167.5,-666 167.5,-660 167.5,-660 167.5,-648 167.5,-648 167.5,-642 173.5,-636 179.5,-636 179.5,-636 233.5,-636 233.5,-636 239.5,-636 245.5,-642 245.5,-648 245.5,-648 245.5,-660 245.5,-660 245.5,-666 239.5,-672 233.5,-672"/>
+<text text-anchor="middle" x="206.5" y="-657" font-family="Arial" font-size="10.00">Bitácora</text>
+<text text-anchor="middle" x="206.5" y="-646" font-family="Arial" font-size="10.00">(bitacora.php)</text>
+</g>
+<!-- admin&#45;&gt;bitacora -->
+<g id="edge7" class="edge">
+<title>admin&#45;&gt;bitacora</title>
+<path fill="none" stroke="#1f2937" d="M260.87,-762.45C250.28,-741.52 232.21,-705.8 219.82,-681.33"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="222.86,-679.59 215.23,-672.24 216.62,-682.75 222.86,-679.59"/>
+</g>
+<!-- export -->
+<g id="node8" class="node">
+<title>export</title>
+<path fill="#e5e7eb" stroke="black" d="M447,-672C447,-672 374,-672 374,-672 368,-672 362,-666 362,-660 362,-660 362,-648 362,-648 362,-642 368,-636 374,-636 374,-636 447,-636 447,-636 453,-636 459,-642 459,-648 459,-648 459,-660 459,-660 459,-666 453,-672 447,-672"/>
+<text text-anchor="middle" x="410.5" y="-657" font-family="Arial" font-size="10.00">Archivo exportado</text>
+<text text-anchor="middle" x="410.5" y="-646" font-family="Arial" font-size="10.00">(export.php)</text>
+</g>
+<!-- reportes&#45;&gt;export -->
+<g id="edge9" class="edge">
+<title>reportes&#45;&gt;export</title>
+<path fill="none" stroke="#1f2937" d="M408.82,-759.77C409.15,-738.94 409.68,-705.93 410.06,-682.53"/>
+<polygon fill="#1f2937" stroke="#1f2937" points="413.56,-682.28 410.22,-672.23 406.56,-682.17 413.56,-682.28"/>
+<text text-anchor="middle" x="429.5" y="-730.8" font-family="Arial" font-size="9.00">descargar</text>
+</g>
+<!-- rf2 -->
+<g id="node11" class="node">
+<title>rf2</title>
+<path fill="white" stroke="#0f766e" d="M686.5,-672C686.5,-672 576.5,-672 576.5,-672 570.5,-672 564.5,-666 564.5,-660 564.5,-660 564.5,-648 564.5,-648 564.5,-642 570.5,-636 576.5,-636 576.5,-636 686.5,-636 686.5,-636 692.5,-636 698.5,-642 698.5,-648 698.5,-648 698.5,-660 698.5,-660 698.5,-666 692.5,-672 686.5,-672"/>
+<text text-anchor="middle" x="631.5" y="-657" font-family="Arial" font-size="10.00">RF&#45;02 Verificar expediente</text>
+<text text-anchor="middle" x="631.5" y="-646" font-family="Arial" font-size="10.00">(rf02.php)</text>
+</g>
+<!-- rf1&#45;&gt;rf2 -->
+<g id="edge21" class="edge">
+<title>rf1&#45;&gt;rf2</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M633.23,-762.45C632.89,-741.8 632.33,-706.74 631.94,-682.31"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="635.44,-682.19 631.78,-672.24 628.44,-682.3 635.44,-682.19"/>
+</g>
+<!-- rf3 -->
+<g id="node12" class="node">
+<title>rf3</title>
+<path fill="white" stroke="#0f766e" d="M586,-548C586,-548 487,-548 487,-548 481,-548 475,-542 475,-536 475,-536 475,-524 475,-524 475,-518 481,-512 487,-512 487,-512 586,-512 586,-512 592,-512 598,-518 598,-524 598,-524 598,-536 598,-536 598,-542 592,-548 586,-548"/>
+<text text-anchor="middle" x="536.5" y="-533" font-family="Arial" font-size="10.00">RF&#45;03 Crear expediente</text>
+<text text-anchor="middle" x="536.5" y="-522" font-family="Arial" font-size="10.00">(rf03.php)</text>
+</g>
+<!-- rf2&#45;&gt;rf3 -->
+<g id="edge22" class="edge">
+<title>rf2&#45;&gt;rf3</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M595.05,-635.92C585.43,-630.05 575.73,-622.71 568.5,-614 555.19,-597.95 547.02,-575.75 542.27,-558.35"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="545.56,-557.08 539.74,-548.23 538.77,-558.78 545.56,-557.08"/>
+<text text-anchor="middle" x="599" y="-606.8" font-family="Arial" font-size="9.00" fill="#0f766e">sin expediente</text>
+</g>
+<!-- rf4 -->
+<g id="node13" class="node">
+<title>rf4</title>
+<path fill="white" stroke="#0f766e" d="M684.5,-424C684.5,-424 584.5,-424 584.5,-424 578.5,-424 572.5,-418 572.5,-412 572.5,-412 572.5,-400 572.5,-400 572.5,-394 578.5,-388 584.5,-388 584.5,-388 684.5,-388 684.5,-388 690.5,-388 696.5,-394 696.5,-400 696.5,-400 696.5,-412 696.5,-412 696.5,-418 690.5,-424 684.5,-424"/>
+<text text-anchor="middle" x="634.5" y="-409" font-family="Arial" font-size="10.00">RF&#45;04 Turno y brazalete</text>
+<text text-anchor="middle" x="634.5" y="-398" font-family="Arial" font-size="10.00">(rf04.php)</text>
+</g>
+<!-- rf2&#45;&gt;rf4 -->
+<g id="edge23" class="edge">
+<title>rf2&#45;&gt;rf4</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M631.71,-635.7C632.22,-593.62 633.54,-485.63 634.16,-434.55"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="637.67,-434.32 634.29,-424.28 630.67,-434.24 637.67,-434.32"/>
+<text text-anchor="middle" x="664.5" y="-527.8" font-family="Arial" font-size="9.00" fill="#0f766e">con expediente</text>
+</g>
+<!-- rf3&#45;&gt;rf4 -->
+<g id="edge24" class="edge">
+<title>rf3&#45;&gt;rf4</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M550.33,-511.78C567.04,-490.98 595.28,-455.83 614.39,-432.03"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="617.2,-434.12 620.74,-424.13 611.75,-429.74 617.2,-434.12"/>
+</g>
+<!-- rf4&#45;&gt;rf5 -->
+<g id="edge25" class="edge">
+<title>rf4&#45;&gt;rf5</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M654.26,-387.78C678.55,-366.62 719.88,-330.6 747.19,-306.8"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="749.6,-309.34 754.84,-300.13 745,-304.06 749.6,-309.34"/>
+<text text-anchor="middle" x="714.5" y="-358.8" font-family="Arial" font-size="9.00" fill="#0f766e">turno emitido</text>
+</g>
+<!-- rf5&#45;&gt;rf6 -->
+<g id="edge26" class="edge">
+<title>rf5&#45;&gt;rf6</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M780.76,-300.27C798.49,-350.2 848.81,-499.3 865.5,-628 870.76,-668.55 883.29,-683.18 865.5,-720 858.32,-734.85 845.44,-747.13 832.35,-756.6"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="830.09,-753.91 823.77,-762.42 834.01,-759.7 830.09,-753.91"/>
+<text text-anchor="middle" x="875.5" y="-527.8" font-family="Arial" font-size="9.00" fill="#0f766e">redirige</text>
+</g>
+<!-- rf7 -->
+<g id="node16" class="node">
+<title>rf7</title>
+<path fill="white" stroke="#0f766e" d="M844,-672C844,-672 735,-672 735,-672 729,-672 723,-666 723,-660 723,-660 723,-648 723,-648 723,-642 729,-636 735,-636 735,-636 844,-636 844,-636 850,-636 856,-642 856,-648 856,-648 856,-660 856,-660 856,-666 850,-672 844,-672"/>
+<text text-anchor="middle" x="789.5" y="-657" font-family="Arial" font-size="10.00">RF&#45;07 Enviar a laboratorio</text>
+<text text-anchor="middle" x="789.5" y="-646" font-family="Arial" font-size="10.00">(rf07.php)</text>
+</g>
+<!-- rf6&#45;&gt;rf7 -->
+<g id="edge27" class="edge">
+<title>rf6&#45;&gt;rf7</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M790.36,-762.45C790.2,-741.8 789.92,-706.74 789.72,-682.31"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="793.22,-682.22 789.64,-672.24 786.22,-682.27 793.22,-682.22"/>
+</g>
+<!-- rf7&#45;&gt;rf8 -->
+<g id="edge28" class="edge">
+<title>rf7&#45;&gt;rf8</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M824.96,-672.02C881.52,-698.43 995.57,-742.12 1091.5,-719 1124.74,-710.99 1159.06,-692.72 1183.63,-677.58"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1185.63,-680.46 1192.22,-672.17 1181.9,-674.54 1185.63,-680.46"/>
+<text text-anchor="middle" x="979.5" y="-730.8" font-family="Arial" font-size="9.00" fill="#0f766e">notifica a laboratorio</text>
+</g>
+<!-- rf9 -->
+<g id="node18" class="node">
+<title>rf9</title>
+<path fill="white" stroke="#0f766e" d="M1269.5,-548C1269.5,-548 1167.5,-548 1167.5,-548 1161.5,-548 1155.5,-542 1155.5,-536 1155.5,-536 1155.5,-524 1155.5,-524 1155.5,-518 1161.5,-512 1167.5,-512 1167.5,-512 1269.5,-512 1269.5,-512 1275.5,-512 1281.5,-518 1281.5,-524 1281.5,-524 1281.5,-536 1281.5,-536 1281.5,-542 1275.5,-548 1269.5,-548"/>
+<text text-anchor="middle" x="1218.5" y="-533" font-family="Arial" font-size="10.00">RF&#45;09 Cargar resultados</text>
+<text text-anchor="middle" x="1218.5" y="-522" font-family="Arial" font-size="10.00">(rf09.php)</text>
+</g>
+<!-- rf8&#45;&gt;rf9 -->
+<g id="edge29" class="edge">
+<title>rf8&#45;&gt;rf9</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1218.5,-635.78C1218.5,-615.62 1218.5,-581.96 1218.5,-558.25"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1222,-558.13 1218.5,-548.13 1215,-558.13 1222,-558.13"/>
+</g>
+<!-- rf9&#45;&gt;rf11 -->
+<g id="edge30" class="edge">
+<title>rf9&#45;&gt;rf11</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1170.47,-512C1136.39,-499.45 1094.03,-482.76 1078.5,-472 1062.72,-461.06 1048.04,-445.3 1037.15,-432.04"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1039.85,-429.81 1030.88,-424.17 1034.37,-434.17 1039.85,-429.81"/>
+<text text-anchor="middle" x="1149.5" y="-482.8" font-family="Arial" font-size="9.00" fill="#0f766e">notifica al médico</text>
+</g>
+<!-- rf12 -->
+<g id="node20" class="node">
+<title>rf12</title>
+<path fill="white" stroke="#0f766e" d="M1132.5,-300C1132.5,-300 1018.5,-300 1018.5,-300 1012.5,-300 1006.5,-294 1006.5,-288 1006.5,-288 1006.5,-276 1006.5,-276 1006.5,-270 1012.5,-264 1018.5,-264 1018.5,-264 1132.5,-264 1132.5,-264 1138.5,-264 1144.5,-270 1144.5,-276 1144.5,-276 1144.5,-288 1144.5,-288 1144.5,-294 1138.5,-300 1132.5,-300"/>
+<text text-anchor="middle" x="1075.5" y="-285" font-family="Arial" font-size="10.00">RF&#45;12 Destino del paciente</text>
+<text text-anchor="middle" x="1075.5" y="-274" font-family="Arial" font-size="10.00">(rf12.php)</text>
+</g>
+<!-- rf11&#45;&gt;rf12 -->
+<g id="edge31" class="edge">
+<title>rf11&#45;&gt;rf12</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1047.7,-387.92C1055.39,-381.97 1062.83,-374.6 1067.5,-366 1076.68,-349.09 1078.48,-327.37 1078.1,-310.39"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1081.57,-309.83 1077.58,-300.02 1074.58,-310.18 1081.57,-309.83"/>
+</g>
+<!-- rf12&#45;&gt;rf13 -->
+<g id="edge32" class="edge">
+<title>rf12&#45;&gt;rf13</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1075.64,-263.7C1075.98,-221.62 1076.86,-113.63 1077.28,-62.55"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1080.78,-62.31 1077.36,-52.28 1073.78,-62.25 1080.78,-62.31"/>
+<text text-anchor="middle" x="1089.5" y="-155.8" font-family="Arial" font-size="9.00" fill="#0f766e">receta</text>
+</g>
+<!-- rf12&#45;&gt;rf14 -->
+<g id="edge33" class="edge">
+<title>rf12&#45;&gt;rf14</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1028.24,-263.95C1018.14,-258.35 1008.44,-251.14 1001.5,-242 989.46,-226.15 985.11,-203.94 983.69,-186.48"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="987.18,-186.12 983.14,-176.33 980.19,-186.5 987.18,-186.12"/>
+<text text-anchor="middle" x="1032.5" y="-234.8" font-family="Arial" font-size="9.00" fill="#0f766e">hospitalización</text>
+</g>
+<!-- rf12&#45;&gt;rf15 -->
+<g id="edge34" class="edge">
+<title>rf12&#45;&gt;rf15</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1134.94,-263.91C1165.29,-254.11 1202.3,-240.48 1233.5,-224 1255.47,-212.4 1278.13,-196 1295.22,-182.58"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1297.5,-185.23 1303.14,-176.26 1293.14,-179.76 1297.5,-185.23"/>
+<text text-anchor="middle" x="1245.5" y="-234.8" font-family="Arial" font-size="9.00" fill="#0f766e">cita de control</text>
+</g>
+<!-- rf12&#45;&gt;rf18 -->
+<g id="edge35" class="edge">
+<title>rf12&#45;&gt;rf18</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1088.96,-263.55C1096.35,-254.1 1105.78,-242.28 1114.5,-232 1128.36,-215.67 1144.48,-197.82 1157.32,-183.86"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1160.24,-185.85 1164.45,-176.13 1155.1,-181.1 1160.24,-185.85"/>
+<text text-anchor="middle" x="1140.5" y="-234.8" font-family="Arial" font-size="9.00" fill="#0f766e">fallecimiento</text>
+</g>
+<!-- rf17 -->
+<g id="node21" class="node">
+<title>rf17</title>
+<path fill="white" stroke="#0f766e" d="M1184,-424C1184,-424 1099,-424 1099,-424 1093,-424 1087,-418 1087,-412 1087,-412 1087,-400 1087,-400 1087,-394 1093,-388 1099,-388 1099,-388 1184,-388 1184,-388 1190,-388 1196,-394 1196,-400 1196,-400 1196,-412 1196,-412 1196,-418 1190,-424 1184,-424"/>
+<text text-anchor="middle" x="1141.5" y="-409" font-family="Arial" font-size="10.00">RF&#45;17 Estabilización</text>
+<text text-anchor="middle" x="1141.5" y="-398" font-family="Arial" font-size="10.00">(rf17.php)</text>
+</g>
+<!-- rf17&#45;&gt;rf5 -->
+<g id="edge37" class="edge">
+<title>rf17&#45;&gt;rf5</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1099.75,-387.9C1092.39,-385.12 1084.76,-382.37 1077.5,-380 1024.62,-362.74 1009.63,-364.48 956.5,-348 913.15,-334.55 864.79,-317.17 828.82,-303.76"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="829.61,-300.32 819.02,-300.09 827.16,-306.87 829.61,-300.32"/>
+<text text-anchor="middle" x="1076" y="-358.8" font-family="Arial" font-size="9.00" fill="#0f766e">estabilizado (URGENTE)</text>
+</g>
+<!-- rf17&#45;&gt;rf18 -->
+<g id="edge38" class="edge">
+<title>rf17&#45;&gt;rf18</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1145.42,-387.85C1147.92,-376.56 1151.13,-361.44 1153.5,-348 1163.65,-290.51 1172.61,-222.67 1177.22,-185.93"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1180.69,-186.36 1178.45,-176 1173.74,-185.49 1180.69,-186.36"/>
+<text text-anchor="middle" x="1199" y="-279.8" font-family="Arial" font-size="9.00" fill="#0f766e">no estabilizado</text>
+</g>
+<!-- rf16&#45;&gt;rf17 -->
+<g id="edge36" class="edge">
+<title>rf16&#45;&gt;rf17</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M1089.97,-511.78C1100.02,-491.34 1116.88,-457.05 1128.57,-433.29"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1131.8,-434.65 1133.07,-424.13 1125.52,-431.56 1131.8,-434.65"/>
+</g>
+<!-- rf14&#45;&gt;rf13 -->
+<g id="edge39" class="edge">
+<title>rf14&#45;&gt;rf13</title>
+<path fill="none" stroke="#0f766e" stroke-dasharray="5,2" d="M996.77,-139.78C1012.72,-119.07 1039.64,-84.13 1057.97,-60.35"/>
+<polygon fill="#0f766e" stroke="#0f766e" points="1060.97,-62.19 1064.3,-52.13 1055.42,-57.92 1060.97,-62.19"/>
+<text text-anchor="middle" x="1026.5" y="-110.8" font-family="Arial" font-size="9.00" fill="#0f766e">alta</text>
+</g>
+</g>
+</svg>
