@@ -1,0 +1,4 @@
+<?php require __DIR__.'/../lib/bootstrap.php'; requiere_login(); if(rol_actual()!=='ADMIN'){http_response_code(403);exit('Solo administrador');} $titulo='Bitácora de auditoría'; $modKey='';
+$b = rows("SELECT b.*,u.username FROM bitacora b LEFT JOIN usuario u ON u.id_usuario=b.id_usuario ORDER BY b.id_bitacora DESC LIMIT 200");
+include __DIR__.'/../inc/header.php'; ?><div class="card"><table><tr><th>Fecha</th><th>Usuario</th><th>Acción</th><th>Tabla</th><th>Registro</th><th>Detalle</th><th>IP</th></tr>
+<?php foreach($b as $x) echo '<tr><td>'.h($x['fecha']).'</td><td>'.h($x['username']).'</td><td>'.h($x['accion']).'</td><td>'.h($x['tabla']).'</td><td>'.h($x['registro_id']).'</td><td>'.h($x['detalle']).'</td><td>'.h($x['ip']).'</td></tr>'; ?></table></div><?php include __DIR__.'/../inc/footer.php';

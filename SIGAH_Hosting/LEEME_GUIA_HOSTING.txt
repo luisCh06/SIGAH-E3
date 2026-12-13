@@ -1,0 +1,62 @@
+SIGAH - PAQUETE PARA PUBLICAR LA APLICACION REAL (PHP + MySQL/MariaDB)
+======================================================================
+Contenido
+  htdocs/sigah/          -> la aplicacion (subir completa al hosting)
+  base_de_datos/sigah_hosting.sql -> las 20 tablas + datos iniciales (importar en phpMyAdmin del hosting)
+
+Que cambia respecto al repositorio
+  1) usuarios.php ahora tiene el boton ELIMINAR (ademas de Desactivar/Activar). No elimina usuarios con historial.
+  2) lib/reportes.php: corregido el PDF (las tildes de los datos salian como "?").
+  3) Se agrego sigah/index.php (redirige al login) y .htaccess que bloquean lib, inc y config.
+
+---------------------------------------------------------------------
+A) PUBLICAR EN UN HOSTING GRATUITO CON PHP Y MySQL (ejemplo: InfinityFree)
+   Verifique en su cuenta que el plan siga ofreciendo PHP y MySQL; los nombres de los menus pueden variar.
+---------------------------------------------------------------------
+1. Cree una cuenta y un sitio/subdominio (ej. sigah-tunombre.infinityfreeapp.com).
+2. En el panel, entre a "MySQL Databases" y cree una base de datos. ANOTE los 4 datos que le muestra:
+      Host (ej. sql123.infinityfree.com)  |  Nombre de la base  |  Usuario  |  Contrasena
+3. Abra phpMyAdmin desde el panel, seleccione ESA base de datos, pestana "Importar", elija
+   base_de_datos/sigah_hosting.sql y pulse Importar. Deben aparecer 20 tablas.
+4. Abra htdocs/sigah/config/config.php y cambie SOLO estas 4 lineas:
+      'db_host' => 'EL_HOST_DEL_HOSTING',
+      'db_name' => 'EL_NOMBRE_DE_LA_BASE',
+      'db_user' => 'EL_USUARIO',
+      'db_pass' => 'LA_CONTRASENA',
+   (en cada linea reemplace lo que viene despues de ?: por el valor entre comillas)
+5. Suba la carpeta htdocs/sigah completa a la carpeta "htdocs" del hosting (con el administrador de archivos
+   del panel o con FileZilla, sin cambiar nombres).
+6. Abra:  https://SU-SITIO/sigah/      (redirige al login)
+   Ingrese con  admin / Sigah2026*  (misma clave para todos los usuarios de prueba).
+7. Envie ese enlace al profesor. Los usuarios que el profesor cree, desactive o elimine en "Usuarios"
+   se guardan en la tabla `usuario` de la base de datos y quedan en la Bitacora.
+
+---------------------------------------------------------------------
+B) PROBAR EN SU COMPUTADOR (XAMPP)
+---------------------------------------------------------------------
+1. Copie htdocs/sigah a C:\xampp\htdocs\sigah
+2. Encienda Apache y MySQL. En phpMyAdmin cree la base "sigah" (utf8mb4_general_ci) e importe sigah_hosting.sql.
+3. Cree el usuario de la app: en la pestana SQL ejecute el archivo 03_usuario_bd.sql del repositorio
+   (o cambie en config.php db_user a 'root' y db_pass a '' solo para pruebas locales).
+4. Abra http://localhost/sigah/
+
+---------------------------------------------------------------------
+COMO COMPROBAR QUE LA BASE DE DATOS SE ACTUALIZA
+---------------------------------------------------------------------
+- En la app (como admin) abra Usuarios y cree un usuario.
+- En phpMyAdmin abra la tabla `usuario` -> Examinar: aparece la nueva fila (clave cifrada con bcrypt).
+- Desactivelo: la columna `activo` pasa a 0. Eliminelo (si no tiene historial): la fila desaparece.
+- La tabla `bitacora` registra INSERT / UPDATE / DELETE con usuario y fecha.
+
+---------------------------------------------------------------------
+REPORTES EN PDF / EXCEL / TEXTO
+---------------------------------------------------------------------
+Menu "Reportes": elija el informe, ajuste las fechas y pulse PDF, Excel (.xlsx) o Texto (.txt).
+Hay 7 informes: atenciones, laboratorio, farmacia, camas, citas, emergencias y morgue.
+
+---------------------------------------------------------------------
+IMPORTANTE
+---------------------------------------------------------------------
+- Todas las claves de este paquete (Sigah2026*, Sigah_App_2026!) son DE PRUEBA. Son publicas en el repositorio:
+  si deja el sitio publicado mas tiempo, cambie las claves o apague el sitio despues de la revision.
+- Si sube estos cambios a GitHub, reemplace app/public/usuarios.php y app/lib/reportes.php en el repositorio.
