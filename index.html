@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SIGAH</title>
+<style>:root{--p:#0F766E;--pl:#CCFBF1;--bg:#F3F4F6;--tx:#1F2937;--mu:#6B7280;--bd:#D1D5DB;--ok:#15803D;--er:#B91C1C;--wa:#B45309}*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--tx)}#app{display:flex;min-height:100vh;width:100%}aside{width:250px;background:var(--p);color:#fff;padding:16px 0;flex-shrink:0}aside .brand{display:flex;align-items:center;gap:10px;padding:0 18px 14px;font-weight:700;font-size:20px}aside .brand svg{width:36px;height:36px}aside .grp{font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:12px 18px 4px;color:#99f6e4}aside a{display:block;padding:8px 18px;color:#fff;text-decoration:none;font-size:14px;cursor:pointer}aside a:hover,aside a.on{background:rgba(255,255,255,.18)}main{flex:1;padding:24px;min-width:0}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:8px}h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 12px}.card{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:18px;margin-bottom:18px;overflow-x:auto}label{display:block;font-size:13px;color:var(--mu);margin:8px 0 3px}input,select,textarea{width:100%;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;font:inherit;background:#fff}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0 14px}button,.btn{background:var(--p);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block;margin-top:12px}button.sec,.btn.sec{background:#fff;color:var(--p);border:1px solid var(--p)}button.del{background:var(--er)}button.sm,.btn.sm{padding:4px 10px;margin:0;font-size:13px}table{width:100%;border-collapse:collapse;font-size:14px}th{background:var(--pl);text-align:left;padding:8px;color:#134e4a}td{padding:8px;border-bottom:1px solid var(--bd)}.msg{padding:10px 14px;border-radius:8px;margin-bottom:12px}.msg.ok{background:#dcfce7;color:var(--ok)}.msg.err{background:#fee2e2;color:var(--er)}.msg.warn{background:#fef3c7;color:var(--wa)}.tag{display:inline-block;padding:2px 8px;border-radius:12px;background:var(--pl);color:#134e4a;font-size:12px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:18px}.kpi{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:14px}.kpi b{font-size:26px;color:var(--p);display:block}.login{margin:auto;width:360px;max-width:95vw;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:28px;text-align:center}.login svg{width:72px;height:72px}.muted{color:var(--mu);font-size:13px}.brz{border:2px dashed var(--p);padding:14px;border-radius:10px;max-width:420px}.row{display:flex;gap:6px}a.lnk{color:var(--p);cursor:pointer;text-decoration:underline}.demo{background:#fef3c7;color:#92400e;font-size:12px;padding:6px 10px;border-radius:8px;margin-top:10px}@media print{aside,.top,.noprint{display:none}body{background:#fff}main{padding:0}}@media(max-width:800px){#app{flex-direction:column}aside{width:100%}}</style></head>
+<body><div id="app"></div>
+<script>
+const CLAVE='Sigah2026*';
+const USERS=[['admin','Administrador','ADMIN'],['recepcion','Rosa Ortega','RECEPCIONISTA'],['enfermera','Marta Gómez','ENFERMERO'],['medico','Dr. Luis Rojas','MEDICO'],['laboratorio','Laura Vega','LABORATORIO'],['farmacia','Pedro Díaz','FARMACEUTICO'],['hospital','Elena Cruz','HOSPITALIZACION'],['citas','Carla Mena','CITAS'],['ambulancia','Raúl Pinto','AMBULANCIA'],['morgue','Iván Sosa','MORGUE']];
+const MODS={1:['RF-01','Registrar paciente'],2:['RF-02','Verificar expediente'],3:['RF-03','Crear expediente'],4:['RF-04','Turno y brazalete'],5:['RF-05','Signos vitales'],6:['RF-06','Orden de exámenes'],7:['RF-07','Enviar a laboratorio'],8:['RF-08','Procesar muestra'],9:['RF-09','Cargar resultados'],10:['RF-10','Notificaciones'],11:['RF-11','Diagnóstico'],12:['RF-12','Destino del paciente'],13:['RF-13','Farmacia'],14:['RF-14','Hospitalización'],15:['RF-15','Citas de control'],16:['RF-16','Emergencia'],17:['RF-17','Estabilización'],18:['RF-18','Morgue']};
+const rng=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const ACC={ADMIN:rng(1,18),RECEPCIONISTA:[1,2,3,4,10],ENFERMERO:[5,6,7,10],MEDICO:[6,7,10,11,12,16,17],LABORATORIO:[8,9,10],FARMACEUTICO:[10,13],HOSPITALIZACION:[10,14],CITAS:[10,15],AMBULANCIA:[10,16],MORGUE:[10,18],PACIENTE:[]};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=(n,l)=>String(n).padStart(l,'0');
+const today=()=>new Date().toISOString().slice(0,10).replace(/-/g,'-');
+const nowS=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1,2)+'-'+pad(d.getDate(),2)+' '+pad(d.getHours(),2)+':'+pad(d.getMinutes(),2)};
+const todayLocal=()=>nowS().slice(0,10);
+let S,flashes=[],ui={q:'',edit:null,ced:''};
+function seed(){S={v:2,pac:[{id:1,ced:'8-123-456',nom:'Ana',ape:'Pérez',nac:'1985-03-12',sexo:'F',tel:'6000-1111'},{id:2,ced:'8-234-567',nom:'Carlos',ape:'Gómez',nac:'1990-07-01',sexo:'M',tel:'6000-2222'},{id:3,ced:'8-345-678',nom:'María',ape:'Díaz',nac:'1978-11-23',sexo:'F',tel:'6000-3333'}],
+ exp:[{id:1,idp:1,num:'EXP-000001',gs:'O+',alerg:'Penicilina',ant:'Hipertensión'}],turno:[],signos:[],orden:[],muestra:[],result:[],notif:[],consulta:[],receta:[],
+ cama:[{id:1,cod:'C-101',sala:'Sala A',estado:'DISPONIBLE'},{id:2,cod:'C-102',sala:'Sala A',estado:'DISPONIBLE'},{id:3,cod:'C-201',sala:'Sala B',estado:'DISPONIBLE'}],hosp:[],cita:[],emerg:[],morgue:[],bit:[],usr:[],lastBrz:0};
+ USERS.forEach((u,i)=>S.usr.push({id:i+1,user:u[0],nom:u[1],rol:u[2],clave:CLAVE,activo:1,idp:0}));
+ S.usr.push({id:S.usr.length+1,user:'paciente',nom:'Ana Pérez',rol:'PACIENTE',clave:CLAVE,activo:1,idp:1});}
+function load(){try{S=JSON.parse(localStorage.getItem('sigah_db')||'null');if(!S||S.v!==2)seed();}catch(e){seed();}}
+function save(){try{localStorage.setItem('sigah_db',JSON.stringify(S));}catch(e){}}
+const getUid=()=>{try{return +localStorage.getItem('sigah_uid')||0}catch(e){return 0}};
+const setUid=v=>{try{v?localStorage.setItem('sigah_uid',v):localStorage.removeItem('sigah_uid')}catch(e){}};
+const nid=t=>S[t].reduce((m,r)=>Math.max(m,r.id),0)+1;
+const ins=(t,r)=>{const o={id:nid(t),...r};S[t].push(o);return o.id};
+const find=(t,id)=>S[t].find(r=>r.id==id)||null;
+const me=()=>find('usr',getUid());
+const rol=()=>me()?.rol||'';
+const ok=n=>(ACC[rol()]||[]).includes(n);
+const flash=(t,m)=>flashes.push([t,m]);
+const bit=(a,d)=>ins('bit',{fecha:nowS(),user:me()?.user||'-',accion:a,det:d});
+const notif=(r,m)=>ins('notif',{rol:r,msg:m,leida:0,fecha:nowS()});
+const pacLbl=id=>{const p=find('pac',id);return p?`${p.nom} ${p.ape} (${p.ced})`:'?'};
+const turnoLbl=t=>`#${t.num} ${pacLbl(t.idp)} · ${t.estado}`;
+const turnosEn=e=>S.turno.filter(t=>[].concat(e).includes(t.estado));
+const tieneSignos=id=>S.signos.some(s=>s.idt==id);
+let cur=null;const go=p=>{cur=p};
+const logo='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="#0F766E"/><rect x="48" y="22" width="24" height="76" rx="6" fill="#fff"/><rect x="22" y="48" width="76" height="24" rx="6" fill="#fff"/><polyline points="14,60 40,60 50,40 62,82 72,52 80,60 106,60" fill="none" stroke="#0F766E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const fld=(l,n,t='text',x='')=>`<div><label>${l}</label><input type="${t}" name="${n}" ${x}></div>`;
+const sel=(l,n,o)=>`<div><label>${l}</label><select name="${n}" required><option value="">— seleccione —</option>${o}</select></div>`;
+const opt=(rows,fn)=>rows.map(r=>`<option value="${r.id}">${esc(fn(r))}</option>`).join('');
+const frm=(k,b,btn='Guardar',x='')=>`<form data-f="${k}" ${x}>${b}<button>${btn}</button></form>`;
+const hid=(n,v)=>`<input type="hidden" name="${n}" value="${esc(v)}">`;
+const mini=(a,id,t,cls='',conf='')=>`<button class="sm ${cls}" data-a="${a}" data-id="${id}" ${conf?`data-confirm="${esc(conf)}"`:''}>${t}</button> `;
+const raw=h=>({raw:h});
+const tbl=(cols,rows)=>`<table><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c&&c.raw!==undefined?c.raw:esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+const card=(t,b)=>`<div class="card">${t?`<h2>${t}</h2>`:''}${b}</div>`;
+const rev=a=>[...a].reverse();
+const cedUsada=(c,id)=>S.pac.some(p=>p.ced===c&&p.id!=id);
+const tienExp=id=>S.exp.some(e=>e.idp==id);
+
+/* ---------- Diálogos propios (confirm/alert no funcionan en páginas incrustadas) ---------- */
+function modal(html){let m=document.getElementById('modal');if(!m){m=document.createElement('div');m.id='modal';document.body.appendChild(m)}m.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:99;padding:16px';m.innerHTML='<div style="background:#fff;border-radius:12px;padding:22px;max-width:560px;width:100%">'+html+'</div>';return m}
+function closeModal(){const m=document.getElementById('modal');if(m)m.remove()}
+function ask(msg,yes){const m=modal(`<p style="margin:0 0 6px">${esc(msg)}</p><button id="mYes" class="del">Aceptar</button> <button id="mNo" class="sec">Cancelar</button>`);m.querySelector('#mYes').onclick=()=>{closeModal();yes()};m.querySelector('#mNo').onclick=closeModal}
+/* ---------- Acciones (formularios y botones) ---------- */
+const H={};
+H['login']=d=>{const u=S.usr.find(x=>x.user===(d.username||'').trim());
+ if(u&&!u.activo)return flash('err','Usuario desactivado. Contacte al administrador.');
+ if(u&&u.clave===d.clave){setUid(u.id);bit('LOGIN','Inicio de sesión');go('home');}else flash('err','Usuario o contraseña incorrectos.');};
+H['registro']=d=>{const c=(d.ced||'').trim(),n=(d.nom||'').trim(),a=(d.ape||'').trim(),f=d.nac,u=(d.username||'').trim();let pp=S.pac.find(x=>x.ced===c);ui.reg=d;
+ const E=m=>flash('err',m);
+ if(!c||!n||!a||!f||!['M','F'].includes(d.sexo)||!u)return E('Complete todos los campos obligatorios.');
+ if(f>todayLocal())return E('La fecha de nacimiento no puede ser futura.');
+ if((d.clave||'').length<8)return E('La contraseña debe tener al menos 8 caracteres.');
+ if(d.clave!==d.clave2)return E('Las contraseñas no coinciden.');
+ if(S.usr.some(x=>x.user===u))return E('El nombre de usuario ya existe.');
+ if(pp&&pp.nac!==f)return E('Los datos no coinciden con el registro existente de esa cédula. Si cree que es un error, acuda a recepción.');
+ if(pp&&S.usr.some(x=>x.idp==pp.id))return E('Ese paciente ya tiene una cuenta.');
+ if(!pp){const id=ins('pac',{ced:c,nom:n,ape:a,nac:f,sexo:d.sexo,tel:d.tel||''});pp=find('pac',id);bit('INSERT','paciente '+c+' (autorregistro)');}
+ ins('usr',{user:u,nom:pp.nom+' '+pp.ape,rol:'PACIENTE',clave:d.clave,activo:1,idp:pp.id});ui.reg=null;
+ flash('ok','Cuenta creada. Ya puede iniciar sesión. En su primera visita, recepción creará su expediente clínico.');go('login');};
+H['logout']=()=>{setUid(0);go('login')};
+H['reset']=()=>{ask('¿Restablecer todos los datos de demostración?',()=>{seed();save();setUid(0);flash('ok','Datos de demostración restablecidos.');go('login')})};
+/* RF-01 */
+H['rf01:guardar']=d=>{const id=+d.id||0,c=(d.ced||'').trim(),n=(d.nom||'').trim(),a=(d.ape||'').trim(),f=d.nac;
+ if(!c||!n||!a||!f||!d.sexo)return flash('err','Complete los campos obligatorios.');
+ if(f>todayLocal())return flash('err','La fecha de nacimiento no puede ser futura.');
+ if(cedUsada(c,id))return flash('err','La cédula ya está registrada.');
+ if(id){const x=find('pac',id);if(!x)return flash('err','Paciente no encontrado.');Object.assign(x,{ced:c,nom:n,ape:a,nac:f,sexo:d.sexo,tel:d.tel||''});bit('UPDATE','paciente '+c);flash('ok','Datos actualizados.');ui.edit=null;}
+ else{ins('pac',{ced:c,nom:n,ape:a,nac:f,sexo:d.sexo,tel:d.tel||''});bit('INSERT','paciente '+c);flash('ok','Paciente registrado correctamente.');}};
+H['rf01:editar']=d=>{ui.edit=+d.id};H['rf01:cancelar']=()=>{ui.edit=null};
+H['rf01:buscar']=d=>{ui.q=(d.q||'').trim()};
+H['rf01:eliminar']=d=>{const id=+d.id,x=find('pac',id);if(!x)return flash('err','Paciente no encontrado.');
+ if(tienExp(id))return flash('err','No se puede eliminar: el paciente ya tiene expediente clínico.');
+ if(S.turno.some(t=>t.idp==id))return flash('err','No se puede eliminar: el paciente tiene turnos registrados.');
+ S.pac=S.pac.filter(p=>p.id!=id);bit('DELETE','paciente '+x.ced);flash('ok','Paciente eliminado.');};
+H['rf02:buscar']=d=>{ui.ced=(d.ced||'').trim()};
+H['rf03:crear']=d=>{const p=+d.idp;if(!p||tienExp(p)||!find('pac',p))return flash('err','El paciente ya tiene expediente o no existe.');if(!d.gs)return flash('err','Seleccione el grupo sanguíneo.');
+ const n='EXP-'+pad(S.exp.length+1,6);ins('exp',{idp:p,num:n,gs:d.gs,alerg:d.alerg||'',ant:d.ant||''});bit('INSERT','expediente '+n);flash('ok','Expediente '+n+' creado.');};
+H['rf04:crear']=d=>{const p=+d.idp;if(!tienExp(p))return flash('err','El paciente debe tener expediente.');
+ if(S.turno.some(t=>t.idp==p&&t.estado!=='FINALIZADO'))return flash('err','El paciente ya tiene un turno activo.');if(!d.prio)return flash('err','Seleccione la prioridad.');
+ const n=S.turno.filter(t=>t.fecha===todayLocal()).length+1,id=nid('turno'),b='BRZ-'+todayLocal().replace(/-/g,'')+'-'+pad(id,4);
+ ins('turno',{idp:p,num:n,prio:d.prio,estado:'EN_ESPERA',fecha:todayLocal(),brz:b});S.lastBrz=id;bit('INSERT','turno '+n);flash('ok','Turno #'+n+' generado. Brazalete '+b+'.');};
+H['rf05:guardar']=d=>{const t=find('turno',d.idt),s=+d.sis,di=+d.dia,tp=+d.tmp;
+ if(!t||!['EN_ESPERA','EN_TRIAJE'].includes(t.estado))return flash('err','Turno no válido.');if(di>=s)return flash('err','La presión diastólica debe ser menor que la sistólica.');
+ if(tp<25||tp>45)return flash('err','Temperatura fuera de rango (25–45 °C).');if(d.fc===''||d.sat==='')return flash('err','Complete frecuencia cardíaca y saturación.');
+ ins('signos',{idt:t.id,sis:s,dia:di,fc:d.fc,tmp:tp,sat:d.sat,peso:d.peso||'',fecha:nowS()});t.estado='EN_TRIAJE';bit('INSERT','signos turno '+t.num);flash('ok','Signos vitales registrados. Continúe con la orden de exámenes (RF-06).');};
+H['rf06:crear']=d=>{const t=find('turno',d.idt);if(!t)return flash('err','Turno no válido.');if(!tieneSignos(t.id))return flash('err','Registre primero los signos vitales.');if(!d.tipo)return flash('err','Seleccione el examen.');
+ ins('orden',{idt:t.id,tipo:d.tipo,estado:'GENERADA',fecha:nowS()});bit('INSERT','orden '+d.tipo);flash('ok','Orden generada.');};
+H['rf07:enviar']=d=>{const o=find('orden',d.id);if(!o||o.estado!=='GENERADA')return flash('err','No hay órdenes pendientes de envío.');o.estado='ENVIADA';notif('LABORATORIO','Nueva orden de '+o.tipo+' (orden '+o.id+')');bit('UPDATE','orden '+o.id+' ENVIADA');flash('ok','Orden enviada a laboratorio.');};
+H['rf08:tomar']=d=>{const o=find('orden',d.id);if(!o||o.estado!=='ENVIADA')return flash('err','La orden no está disponible.');if(!(d.tm||'').trim())return flash('err','Indique el tipo de muestra.');
+ ins('muestra',{ido:o.id,tipo:d.tm.trim(),estado:'TOMADA'});o.estado='EN_PROCESO';find('turno',o.idt).estado='EN_LABORATORIO';flash('ok','Muestra registrada.');};
+H['rf08:avanzar']=d=>{const m=find('muestra',d.id),sig={TOMADA:'PROCESANDO',PROCESANDO:'PROCESADA'};if(m&&sig[m.estado]){m.estado=sig[m.estado];flash('ok','Muestra '+m.estado+'.');}};
+H['rf09:agregar']=d=>{if(!d.idm||!(d.par||'').trim()||d.val==='')return flash('err','Complete parámetro y valor.');ins('result',{idm:+d.idm,par:d.par,val:d.val,uni:d.uni||'',ref:d.ref||''});flash('ok','Resultado agregado.');};
+H['rf09:fin']=d=>{const o=find('orden',d.id);const n=S.muestra.filter(m=>m.ido==o.id).reduce((a,m)=>a+S.result.filter(r=>r.idm==m.id).length,0);
+ if(n<1)return flash('err','No se puede finalizar sin resultados.');o.estado='RESULTADO_CARGADO';const t=find('turno',o.idt);t.estado='EN_CONSULTA';notif('MEDICO','Resultados disponibles: turno #'+t.num);flash('ok','Resultados finalizados. Médico notificado.');};
+H['rf10:leer']=d=>{const n=find('notif',d.id);if(n)n.leida=1};
+H['rf11:guardar']=d=>{const t=find('turno',d.idt);const pend=S.orden.some(o=>t&&o.idt==t.id&&o.estado!=='RESULTADO_CARGADO');
+ if(!t||t.estado!=='EN_CONSULTA')return flash('err','Turno no válido.');if(pend)return flash('err','Existen exámenes sin resultado.');
+ if(!(d.mot||'').trim()||!(d.cie||'').trim()||!(d.dx||'').trim())return flash('err','Complete motivo, código CIE-10 y diagnóstico.');
+ ins('consulta',{idt:t.id,mot:d.mot,cie:d.cie,dx:d.dx,dest:'',fecha:nowS()});bit('INSERT','diagnóstico '+d.cie);flash('ok','Diagnóstico registrado. Defina el destino (RF-12).');};
+H['rf12:guardar']=d=>{const c=find('consulta',d.idc);if(!c||c.dest!=='')return flash('err','Consulta no válida.');if(!(d.med||'').trim()||(+d.cant)<=0||!d.dest)return flash('err','Indique medicamento, cantidad mayor que 0 y destino.');
+ ins('receta',{idc:c.id,med:d.med,dosis:d.dosis||'',cant:+d.cant,estado:'EMITIDA'});c.dest=d.dest;const t=find('turno',c.idt);t.estado='FINALIZADO';
+ notif({ALTA:'FARMACEUTICO',HOSPITALIZACION:'HOSPITALIZACION',CITA:'CITAS',FALLECIMIENTO:'MORGUE'}[d.dest],'Paciente '+pacLbl(t.idp)+' derivado a '+d.dest);flash('ok','Destino registrado: '+d.dest+'.');};
+const REC={validar:['EMITIDA','VALIDADA'],rechazar:['EMITIDA','RECHAZADA'],dispensar:['VALIDADA','DISPENSADA']};
+['validar','rechazar','dispensar'].forEach(a=>H['rf13:'+a]=d=>{const r=find('receta',d.id),n=REC[a];if(!r||r.estado!==n[0])return flash('err','Acción no permitida: la receta debe estar '+n[0]+'.');r.estado=n[1];bit('UPDATE','receta '+r.id+' '+n[1]);flash('ok','Receta '+n[1]+'.');});
+H['rf14:asignar']=d=>{const c=find('consulta',d.idc),cm=find('cama',d.idcama);if(!c||!cm||cm.estado!=='DISPONIBLE')return flash('err','Cama no disponible o paciente no derivado.');cm.estado='OCUPADA';ins('hosp',{idc:c.id,idcama:cm.id,trat:'',estado:'ACTIVA'});flash('ok','Cama '+cm.cod+' asignada.');};
+H['rf14:trat']=d=>{const h=find('hosp',d.id);if(h&&h.estado==='ACTIVA'&&(d.tr||'').trim()){h.trat=d.tr;flash('ok','Tratamiento registrado.');}else flash('err','Indique el tratamiento.');};
+H['rf14:alta']=d=>{const h=find('hosp',d.id);if(h&&h.estado==='ACTIVA'){h.estado='ALTA';find('cama',h.idcama).estado='DISPONIBLE';notif('FARMACEUTICO','Alta hospitalaria: revisar recetas');flash('ok','Alta registrada. Cama liberada.');}};
+const MEDICOS=['Dr. Luis Rojas','Dra. Ana Mendoza'];
+function citaErr(p,m,ts){if(!p||!m||!ts)return 'Complete todos los campos.';if(!MEDICOS.includes(m))return 'Médico no válido.';if(ts<=Date.now())return 'La fecha debe ser futura.';
+ const hr=new Date(ts).getHours();if(hr<7||hr>=17)return 'Horario permitido: 7:00 a 17:00.';
+ for(const c of S.cita){if(c.estado==='CANCELADA')continue;if(c.med===m&&c.ts===ts)return 'Conflicto de agenda: el médico ya tiene una cita a esa hora.';
+  if(c.idp==p&&new Date(c.ts).toDateString()===new Date(ts).toDateString())return 'El paciente ya tiene una cita ese día.';}return '';}
+H['rf15:agendar']=d=>{const ts=new Date(d.fh).getTime(),p=+d.idp,e=citaErr(p,d.med,ts);if(e)return flash('err',e);ins('cita',{idp:p,med:d.med,ts,estado:'PROGRAMADA',origen:'PERSONAL',motivo:''});bit('INSERT','cita '+d.fh);flash('ok','Cita programada.');};
+H['rf15:cancelar']=d=>{const c=find('cita',d.id);if(c&&c.estado==='PROGRAMADA'){c.estado='CANCELADA';bit('UPDATE','cita '+c.id+' CANCELADA');flash('ok','Cita cancelada.');}else flash('err','La cita no se puede cancelar.');};
+H['mc:agendar']=d=>{const u=me(),ts=new Date(d.fh).getTime(),e=citaErr(u.idp,d.med,ts);if(e)return flash('err',e);
+ ins('cita',{idp:u.idp,med:d.med,ts,estado:'PROGRAMADA',origen:'PACIENTE',motivo:(d.motivo||'').slice(0,120)});notif('CITAS','Cita solicitada por '+pacLbl(u.idp)+' para el '+new Date(ts).toLocaleString('es-PA'));bit('INSERT','cita autoagendada');flash('ok','Cita agendada para el '+new Date(ts).toLocaleString('es-PA')+' con '+d.med+'.');};
+H['mc:cancelar']=d=>{const u=me(),c=find('cita',d.id);if(c&&c.idp==u.idp&&c.estado==='PROGRAMADA'){c.estado='CANCELADA';bit('UPDATE','cita '+c.id+' cancelada por el paciente');flash('ok','Su cita fue cancelada.');}else flash('err','No se puede cancelar esa cita.');};
+H['rf16:crear']=d=>{if(!(d.cond||'').trim())return flash('err','Registre la condición del paciente.');let c=(d.ced||'').trim();if(!c)c='NN-'+pad(S.emerg.filter(e=>e.ced.startsWith('NN-')).length+1,3);
+ ins('emerg',{ced:c,cond:d.cond,man:d.man||'',res:'PENDIENTE',fecha:nowS()});bit('INSERT','emergencia '+c);flash('ok','Emergencia registrada ('+c+').');};
+H['rf17:est']=d=>{const e=find('emerg',d.id);if(!e||e.res!=='PENDIENTE')return flash('err','La emergencia ya fue resuelta.');e.res='ESTABILIZADO';let p=S.pac.find(x=>x.ced===e.ced),pid;
+ if(!p)pid=ins('pac',{ced:e.ced,nom:'Paciente',ape:e.ced,nac:todayLocal(),sexo:'-',tel:''});else pid=p.id;if(!tienExp(pid))ins('exp',{idp:pid,num:'EXP-'+pad(S.exp.length+1,6),gs:'?',alerg:'',ant:''});
+ ins('turno',{idp:pid,num:S.turno.filter(t=>t.fecha===todayLocal()).length+1,prio:'URGENTE',estado:'EN_ESPERA',fecha:todayLocal(),brz:'BRZ-'+todayLocal().replace(/-/g,'')+'-'+pad(nid('turno'),4)});flash('ok','Estabilizado: turno URGENTE creado (continúa en RF-05).');};
+H['rf17:no']=d=>{const e=find('emerg',d.id);if(!e||e.res!=='PENDIENTE')return flash('err','La emergencia ya fue resuelta.');e.res='NO_ESTABILIZADO';notif('MORGUE','Paciente '+e.ced+' no estabilizado');flash('warn','No estabilizado: se notificó a Morgue.');};
+H['rf18:nuevo']=d=>{if(!(d.nom||'').trim()||!(d.causa||'').trim())return flash('err','Indique el nombre y la causa de muerte.');ins('morgue',{nom:d.nom,causa:d.causa,cert:'',fun:'',ent:0,fecha:nowS()});flash('ok','Cadáver recepcionado.');};
+H['rf18:cert']=d=>{const m=find('morgue',d.id);if(m&&!m.cert){m.cert='DEF-'+new Date().getFullYear()+'-'+pad(S.morgue.filter(x=>x.cert).length+1,4);flash('ok','Certificado '+m.cert+' emitido.');}};
+H['rf18:ent']=d=>{const m=find('morgue',d.id);if(!m.cert)return flash('err','No se entrega el cuerpo sin certificado de defunción.');if(!(d.fun||'').trim())return flash('err','Indique la funeraria.');m.fun=d.fun;m.ent=1;flash('ok','Cuerpo entregado a '+m.fun+'.');};
+/* Usuarios (ADMIN) */
+H['usr:crear']=d=>{const u=(d.user||'').trim();if(!u||!(d.nom||'').trim()||!d.rol)return flash('err','Complete usuario, nombre y rol.');if((d.clave||'').length<8)return flash('err','La contraseña debe tener al menos 8 caracteres.');
+ if(S.usr.some(x=>x.user===u))return flash('err','El nombre de usuario ya existe.');if(!ACC[d.rol]||d.rol==='PACIENTE')return flash('err','Rol no válido.');ins('usr',{user:u,nom:d.nom,rol:d.rol,clave:d.clave,activo:1,idp:0});bit('INSERT','usuario '+u);flash('ok','Usuario creado.');};
+H['usr:estado']=d=>{const x=find('usr',d.id);if(!x)return flash('err','Usuario no encontrado.');if(x.id==getUid())return flash('err','No puede desactivarse a sí mismo.');x.activo=1-x.activo;bit('UPDATE','usuario '+x.user+' estado');flash('ok','Estado actualizado.');};
+H['usr:del']=d=>{const x=find('usr',d.id);if(!x)return flash('err','Usuario no encontrado.');if(x.id==getUid())return flash('err','No puede eliminarse a sí mismo.');
+ if(S.bit.some(b=>b.user===x.user))return flash('err','No se puede eliminar: «'+x.user+'» tiene historial en la bitácora. Desactívelo para conservar la trazabilidad.');S.usr=S.usr.filter(u=>u.id!=x.id);bit('DELETE','usuario '+x.user);flash('ok','Usuario «'+x.user+'» eliminado.');};
+/* Cuenta del paciente */
+H['cta:perfil']=d=>{const u=me(),p=find('pac',u.idp);if(!(d.nom||'').trim()||!(d.ape||'').trim())return flash('err','Nombre y apellido son obligatorios.');Object.assign(p,{nom:d.nom,ape:d.ape,tel:d.tel||''});u.nom=p.nom+' '+p.ape;bit('UPDATE','paciente '+p.ced+' (autogestión)');flash('ok','Sus datos fueron actualizados.');};
+H['cta:clave']=d=>{const u=me();if(d.actual!==u.clave)return flash('err','La contraseña actual no es correcta.');if((d.nueva||'').length<8)return flash('err','La nueva contraseña debe tener al menos 8 caracteres.');if(d.nueva!==d.nueva2)return flash('err','Las contraseñas nuevas no coinciden.');u.clave=d.nueva;bit('UPDATE','cambio de contraseña');flash('ok','Contraseña actualizada.');};
+H['cta:baja']=d=>{const u=me();if(d.actual!==u.clave)return flash('err','Contraseña incorrecta: la cuenta no fue eliminada.');bit('DELETE','cuenta de paciente '+u.user);S.usr=S.usr.filter(x=>x.id!=u.id);setUid(0);flash('ok','Su cuenta fue eliminada. Sus datos clínicos se conservan en el hospital.');go('login');};
+/* Reportes */
+H['csv']=d=>{const R={pacientes:['ced','nom','ape','nac','sexo',S.pac],turnos:['num','prio','estado','fecha','brz',S.turno],ordenes:['tipo','estado','fecha',S.orden],recetas:['med','dosis','cant','estado',S.receta]}[d.k];const rows=R.pop(),cols=R;
+ const t='﻿'+cols.join(';')+'\n'+rows.map(r=>cols.map(c=>String(r[c]??'').replace(/;/g,',')).join(';')).join('\n');const m=modal(`<h2>CSV · ${esc(d.k)}</h2><textarea id="csvT" rows="9" readonly style="font-family:monospace;font-size:12px"></textarea><button id="cCopy">Copiar</button> <a id="cDown" class="btn sec" style="margin-top:12px">Descargar .csv</a> <button id="cClose" class="sec">Cerrar</button><span id="cOk" class="muted"></span>`);const ta=m.querySelector('#csvT');ta.value=t;
+ try{m.querySelector('#cDown').href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));m.querySelector('#cDown').download='sigah_'+d.k+'.csv'}catch(e){}
+ m.querySelector('#cCopy').onclick=()=>{ta.select();try{navigator.clipboard.writeText(t).then(()=>m.querySelector('#cOk').textContent=' Copiado')}catch(e){document.execCommand&&document.execCommand('copy')}};m.querySelector('#cClose').onclick=closeModal;};
+H['pdf']=d=>{const R={pacientes:['Pacientes',['ced','nom','ape','nac','sexo'],S.pac],turnos:['Turnos',['num','prio','estado','fecha','brz'],S.turno],ordenes:['Órdenes de examen',['tipo','estado','fecha'],S.orden],recetas:['Recetas',['med','dosis','cant','estado'],S.receta]}[d.k];if(!R)return;
+ const [n,cols,rows]=R,t=`<!doctype html><html lang="es"><meta charset="utf-8"><title>SIGAH · ${esc(n)}</title><style>body{font-family:Arial,sans-serif;padding:24px;color:#1F2937}.bar{background:#0F766E;color:#fff;padding:12px 16px;border-radius:8px;font-weight:bold}table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}th{background:#CCFBF1;text-align:left;padding:6px;border:1px solid #D1D5DB}td{padding:6px;border:1px solid #D1D5DB}button{background:#0F766E;color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer}@media print{.np{display:none}}</style><div class="bar">SIGAH · ${esc(n)}</div><p style="color:#6B7280;font-size:13px">Generado: ${nowS()} · Registros: ${rows.length}</p><table><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${rev(rows).map(r=>`<tr>${cols.map(c=>`<td>${esc(r[c]??'')}</td>`).join('')}</tr>`).join('')}</table><p class="np"><button onclick="window.print()">Imprimir / Guardar como PDF</button></p><script>window.onload=function(){setTimeout(function(){window.print()},300)}<\/script></html>`;
+ let w=null;try{w=window.open('','_blank')}catch(e){}
+ if(w){w.document.open();w.document.write(t);w.document.close();}
+ else modal(`<h2>Exportar PDF</h2><p>Este navegador bloqueó la ventana emergente. Abra el archivo <b>sigah.html</b> directamente (doble clic) o permita ventanas emergentes, y vuelva a pulsar <b>Exportar PDF</b>. También puede usar <b>Ctrl+P → Guardar como PDF</b> en esta pantalla.</p><button id="pClose" class="sec">Cerrar</button>`).querySelector('#pClose').onclick=closeModal;};
+H['nav']=d=>go(d.p);
+
+/* ---------- Vistas ---------- */
+const V={};
+V[1]=()=>{const ed=ui.edit?find('pac',ui.edit):null,v=k=>ed?`value="${esc(ed[k])}"`:'';const sx=['F','M'].map(s=>`<option value="${s}"${ed&&ed.sexo===s?' selected':''}>${s}</option>`).join('');
+ const lista=S.pac.filter(p=>!ui.q||(p.ced+' '+p.nom+' '+p.ape).toLowerCase().includes(ui.q.toLowerCase()));
+ return card(ed?'Editar paciente':'Datos del paciente',frm('rf01:guardar',hid('id',ed?ed.id:0)+'<div class="g2">'+fld('Cédula *','ced','text','required '+v('ced'))+fld('Nombre *','nom','text','required '+v('nom'))+fld('Apellido *','ape','text','required '+v('ape'))+fld('Fecha de nacimiento *','nac','date','required '+v('nac'))+sel('Sexo *','sexo',sx)+fld('Teléfono','tel','text',v('tel'))+'</div>',ed?'Guardar cambios':'Registrar paciente')+(ed?`<button class="sec" data-a="rf01:cancelar">Cancelar</button>`:''))
+ +card('Pacientes',`<form data-f="rf01:buscar" class="row" style="margin-bottom:10px"><input name="q" placeholder="Buscar por cédula o nombre" value="${esc(ui.q)}"><button class="sec" style="margin:0">Buscar</button></form>`+tbl(['ID','Cédula','Nombre','Nacimiento','Sexo','Teléfono',''],rev(lista).map(p=>[p.id,p.ced,p.nom+' '+p.ape,p.nac,p.sexo,p.tel,raw(mini('rf01:editar',p.id,'Editar','sec')+mini('rf01:eliminar',p.id,'Eliminar','del','¿Eliminar paciente?'))])))};
+V[2]=()=>{let res='';if(ui.ced){const p=S.pac.find(x=>x.ced===ui.ced);if(!p)res=`<div class="msg warn">Paciente no registrado. <a class="lnk" data-a="nav" data-p="rf01">Registrarlo (RF-01)</a></div>`;else{const e=S.exp.find(x=>x.idp==p.id);
+ res=card(esc(p.nom+' '+p.ape),`<p class="muted">Cédula ${esc(p.ced)} · Nac. ${esc(p.nac)}</p>`+(e?`<div class="msg ok">Expediente <b>${esc(e.num)}</b> · Grupo ${esc(e.gs)} · Alergias: ${esc(e.alerg||'—')} · Antecedentes: ${esc(e.ant||'—')}</div>`:`<div class="msg warn">Sin expediente. <a class="lnk" data-a="nav" data-p="rf03">Crear expediente (RF-03)</a></div>`));}}
+ return card('Buscar por cédula',frm('rf02:buscar',fld('Cédula','ced','text',`required value="${esc(ui.ced)}"`),'Verificar'))+res};
+V[3]=()=>{const sin=S.pac.filter(p=>!tienExp(p.id));return card('Nuevo expediente',frm('rf03:crear','<div class="g2">'+sel('Paciente sin expediente *','idp',opt(sin,p=>pacLbl(p.id)))+sel('Grupo sanguíneo *','gs',['O+','O-','A+','A-','B+','B-','AB+','AB-'].map(x=>`<option>${x}</option>`).join(''))+fld('Alergias','alerg')+fld('Antecedentes','ant')+'</div>','Crear expediente'))+card('Expedientes',tbl(['Número','Paciente','Grupo'],rev(S.exp).map(e=>[e.num,pacLbl(e.idp),e.gs])))};
+V[4]=()=>{const con=S.pac.filter(p=>tienExp(p.id)),t=find('turno',S.lastBrz);
+ return card('Generar turno',frm('rf04:crear','<div class="g2">'+sel('Paciente con expediente *','idp',opt(con,p=>pacLbl(p.id)))+sel('Prioridad *','prio','<option>NORMAL</option><option>URGENTE</option>')+'</div>','Generar turno y brazalete'))
+ +(t?card('Brazalete',`<div class="brz"><b>SIGAH</b><br>Turno #${t.num} · ${esc(t.prio)}<br>${esc(pacLbl(t.idp))}<br><b>${esc(t.brz)}</b></div>${window.self===window.top?'<button class="noprint sec" onclick="window.print()">Imprimir</button>':''}`):'')
+ +card('Turnos',tbl(['#','Paciente','Prioridad','Estado','Brazalete'],rev(S.turno).map(t=>[t.num,pacLbl(t.idp),t.prio,t.estado,t.brz])))};
+V[5]=()=>card('Registrar signos vitales',frm('rf05:guardar','<div class="g2">'+sel('Turno *','idt',opt(turnosEn(['EN_ESPERA','EN_TRIAJE']),turnoLbl))+fld('Presión sistólica *','sis','number','required')+fld('Presión diastólica *','dia','number','required')+fld('Frecuencia cardíaca *','fc','number','required')+fld('Temperatura (°C) *','tmp','number','step="0.1" required')+fld('Saturación O₂ (%) *','sat','number','required')+fld('Peso (kg)','peso','number','step="0.1"')+'</div>','Guardar signos'))+card('Últimos registros',tbl(['Turno','PA','FC','Temp.','SatO₂','Fecha'],rev(S.signos).map(s=>[find('turno',s.idt).num,s.sis+'/'+s.dia,s.fc,s.tmp,s.sat,s.fecha])));
+V[6]=()=>card('Generar orden',frm('rf06:crear','<div class="g2">'+sel('Turno *','idt',opt(turnosEn(['EN_ESPERA','EN_TRIAJE']),turnoLbl))+sel('Examen *','tipo',['Hemograma','Química sanguínea','Orina','Rayos X'].map(x=>`<option>${x}</option>`).join(''))+'</div>','Generar orden'))+card('Órdenes',tbl(['ID','Turno','Examen','Estado'],rev(S.orden).map(o=>[o.id,find('turno',o.idt).num,o.tipo,o.estado])));
+V[7]=()=>card('Órdenes por enviar',tbl(['ID','Turno','Examen','Estado',''],rev(S.orden).map(o=>[o.id,find('turno',o.idt).num,o.tipo,o.estado,raw(o.estado==='GENERADA'?mini('rf07:enviar',o.id,'Enviar'):'')])));
+V[8]=()=>card('Órdenes enviadas','<table><tr><th>Orden</th><th>Examen</th><th>Paciente</th><th>Toma de muestra</th></tr>'+S.orden.filter(o=>o.estado==='ENVIADA').map(o=>`<tr><td>${o.id}</td><td>${esc(o.tipo)}</td><td>${esc(pacLbl(find('turno',o.idt).idp))}</td><td><form data-f="rf08:tomar" class="row">${hid('id',o.id)}<input name="tm" placeholder="Tipo de muestra" required><button class="sm">Registrar</button></form></td></tr>`).join('')+'</table>')
+ +card('Muestras',tbl(['ID','Orden','Tipo','Estado',''],rev(S.muestra).map(m=>[m.id,m.ido,m.tipo,m.estado,raw(m.estado!=='PROCESADA'?mini('rf08:avanzar',m.id,'Avanzar estado'):'')])));
+V[9]=()=>{const ms=S.muestra.filter(m=>find('orden',m.ido).estado==='EN_PROCESO');return card('Agregar resultado',frm('rf09:agregar','<div class="g2">'+sel('Muestra *','idm',opt(ms,m=>`Muestra ${m.id} · ${m.tipo} (orden ${m.ido})`))+fld('Parámetro *','par','text','required')+fld('Valor *','val','text','required')+fld('Unidad','uni')+fld('Rango de referencia','ref')+'</div>','Agregar'))
+ +card('Órdenes en proceso',tbl(['Orden','Examen','Estado',''],rev(S.orden).map(o=>[o.id,o.tipo,o.estado,raw(o.estado==='EN_PROCESO'?mini('rf09:fin',o.id,'Finalizar resultados'):'')])))+card('Resultados',tbl(['Muestra','Parámetro','Valor','Unidad','Referencia'],rev(S.result).map(r=>[r.idm,r.par,r.val,r.uni,r.ref])))};
+V[10]=()=>{const mis=S.notif.filter(n=>rol()==='ADMIN'||n.rol===rol());return card('Notificaciones',tbl(['Fecha','Para','Mensaje',''],rev(mis).map(n=>[n.fecha,n.rol,(n.leida?'':'● ')+n.msg,raw(n.leida?'<span class="tag">leída</span>':mini('rf10:leer',n.id,'Marcar como leída'))])))};
+V[11]=()=>{const ct=S.consulta.map(c=>c.idt),cand=turnosEn('EN_CONSULTA').filter(t=>!ct.includes(t.id));
+ const det=cand.map(t=>`<p class="muted"><b>${esc(turnoLbl(t))}</b> — `+S.signos.filter(s=>s.idt==t.id).map(s=>`PA ${s.sis}/${s.dia} FC ${s.fc} T ${s.tmp} Sat ${s.sat}. `).join('')+S.orden.filter(o=>o.idt==t.id).map(o=>S.muestra.filter(m=>m.ido==o.id).map(m=>S.result.filter(r=>r.idm==m.id).map(r=>`[${esc(o.tipo+': '+r.par+' '+r.val+' '+r.uni)}] `).join('')).join('')).join('')+'</p>').join('');
+ return card('Pacientes en consulta',det||'<p class="muted">No hay pacientes en consulta.</p>')+card('Registrar diagnóstico',frm('rf11:guardar','<div class="g2">'+sel('Turno *','idt',opt(cand,turnoLbl))+fld('Motivo de consulta *','mot','text','required')+fld('Código CIE-10 *','cie','text','required')+fld('Diagnóstico *','dx','text','required')+'</div>','Guardar diagnóstico'))};
+V[12]=()=>{const cs=S.consulta.filter(c=>c.dest==='');return card('Receta y destino',frm('rf12:guardar','<div class="g2">'+sel('Consulta *','idc',opt(cs,c=>pacLbl(find('turno',c.idt).idp)+' · '+c.dx))+fld('Medicamento *','med','text','required')+fld('Dosis','dosis')+fld('Cantidad *','cant','number','min="1" required')+sel('Destino *','dest',['ALTA','HOSPITALIZACION','CITA','FALLECIMIENTO'].map(x=>`<option>${x}</option>`).join(''))+'</div>','Registrar destino'))+card('Consultas',tbl(['Paciente','Diagnóstico','Destino'],rev(S.consulta).map(c=>[pacLbl(find('turno',c.idt).idp),c.cie+' '+c.dx,c.dest||'pendiente'])))};
+V[13]=()=>card('Recetas',tbl(['ID','Paciente','Medicamento','Dosis','Cant.','Estado',''],rev(S.receta).map(r=>[r.id,pacLbl(find('turno',find('consulta',r.idc).idt).idp),r.med,r.dosis,r.cant,r.estado,raw(r.estado==='EMITIDA'?mini('rf13:validar',r.id,'Validar')+mini('rf13:rechazar',r.id,'Rechazar','del'):r.estado==='VALIDADA'?mini('rf13:dispensar',r.id,'Dispensar'):'')])));
+V[14]=()=>{const cand=S.consulta.filter(c=>c.dest==='HOSPITALIZACION'&&!S.hosp.some(h=>h.idc==c.id));
+ const hr=rev(S.hosp).map(h=>`<tr><td>${esc(pacLbl(find('turno',find('consulta',h.idc).idt).idp))}</td><td>${esc(find('cama',h.idcama).cod)}</td><td>${h.estado}</td><td>${h.estado==='ACTIVA'?`<form data-f="rf14:trat" class="row">${hid('id',h.id)}<input name="tr" value="${esc(h.trat)}" placeholder="Tratamiento diario"><button class="sm">Guardar</button></form>`:esc(h.trat)}</td><td>${h.estado==='ACTIVA'?mini('rf14:alta',h.id,'Dar de alta','del'):''}</td></tr>`).join('');
+ return card('Asignar cama',frm('rf14:asignar','<div class="g2">'+sel('Paciente derivado *','idc',opt(cand,c=>pacLbl(find('turno',c.idt).idp)))+sel('Cama disponible *','idcama',opt(S.cama.filter(c=>c.estado==='DISPONIBLE'),c=>c.cod+' · '+c.sala))+'</div>','Asignar'))+card('Camas',tbl(['Código','Sala','Estado'],S.cama.map(c=>[c.cod,c.sala,c.estado])))+card('Hospitalizaciones','<table><tr><th>Paciente</th><th>Cama</th><th>Estado</th><th>Tratamiento</th><th></th></tr>'+hr+'</table>')};
+V[15]=()=>card('Agendar cita de control',frm('rf15:agendar','<div class="g2">'+sel('Paciente *','idp',opt(S.pac,p=>p.nom+' '+p.ape))+sel('Médico *','med',MEDICOS.map(x=>`<option>${x}</option>`).join(''))+fld('Fecha y hora *','fh','datetime-local','required')+'</div>','Agendar'))+card('Citas',tbl(['Paciente','Médico','Fecha y hora','Origen','Estado',''],rev(S.cita).map(c=>[pacLbl(c.idp),c.med,new Date(c.ts).toLocaleString('es-PA'),(c.origen==='PACIENTE'?'Paciente (en línea)':'Personal'),c.estado,raw(c.estado==='PROGRAMADA'?mini('rf15:cancelar',c.id,'Cancelar','del'):'')])));
+V[16]=()=>card('Atención de emergencia',frm('rf16:crear','<div class="g2">'+fld('Cédula (vacío = identificación NN)','ced')+fld('Condición *','cond','text','required')+fld('Maniobras realizadas','man')+'</div>','Registrar emergencia'))+card('Emergencias',tbl(['Paciente','Condición','Maniobras','Resultado'],rev(S.emerg).map(e=>[e.ced,e.cond,e.man,e.res])));
+V[17]=()=>card('Resultado de emergencias',tbl(['Paciente','Condición','Resultado',''],rev(S.emerg).map(e=>[e.ced,e.cond,e.res,raw(e.res==='PENDIENTE'?mini('rf17:est',e.id,'Estabilizado')+mini('rf17:no',e.id,'No estabilizado','del'):'')])));
+V[18]=()=>card('Recepción de cadáver',frm('rf18:nuevo','<div class="g2">'+fld('Nombre / identificación *','nom','text','required')+fld('Causa de muerte *','causa','text','required')+'</div>','Recepcionar'))
+ +card('Registros de morgue','<table><tr><th>Fallecido</th><th>Causa</th><th>Certificado</th><th>Entrega</th></tr>'+rev(S.morgue).map(m=>`<tr><td>${esc(m.nom)}</td><td>${esc(m.causa)}</td><td>${esc(m.cert||'—')}</td><td>${m.ent?'Entregado a '+esc(m.fun):(m.cert?'':mini('rf18:cert',m.id,'Emitir certificado'))+`<form data-f="rf18:ent" class="row" style="display:inline-flex">${hid('id',m.id)}<input name="fun" placeholder="Funeraria"><button class="sm">Entregar</button></form>`}</td></tr>`).join('')+'</table>');
+const PG={};
+PG.home=()=>{if(rol()==='PACIENTE')return card(`Bienvenido(a), ${esc(me().nom)}`,'<p>Desde <a class="lnk" data-a="nav" data-p="mis_citas">Mis citas</a> puede agendar o cancelar citas, y desde <a class="lnk" data-a="nav" data-p="cuenta">Mi cuenta</a> actualizar sus datos, cambiar su contraseña o eliminar su cuenta.</p>');
+ const k={'Pacientes registrados':S.pac.length,'Turnos de hoy':S.turno.length,'En espera':turnosEn('EN_ESPERA').length,'Órdenes pendientes':S.orden.filter(o=>['GENERADA','ENVIADA','EN_PROCESO'].includes(o.estado)).length,'Camas disponibles':S.cama.filter(c=>c.estado==='DISPONIBLE').length,'Emergencias activas':S.emerg.filter(e=>e.res==='PENDIENTE').length};
+ const nn=S.notif.filter(n=>!n.leida&&(rol()==='ADMIN'||n.rol===rol())).length;
+ return '<div class="kpis">'+Object.entries(k).map(([n,v])=>`<div class="kpi"><b>${v}</b>${n}</div>`).join('')+'</div>'+card(`Bienvenido(a), ${esc(me().nom)}`,`<p>Use el menú lateral para acceder a los módulos habilitados para su rol. Notificaciones sin leer: <b>${nn}</b></p>`)};
+PG.usuarios=()=>{const roles=Object.keys(ACC).filter(r=>r!=='PACIENTE');
+ return card('Nuevo usuario',frm('usr:crear','<div class="g2">'+fld('Usuario *','user','text','required')+fld('Nombre completo *','nom','text','required')+fld('Contraseña (mín. 8) *','clave','password','required')+sel('Rol *','rol',roles.map(r=>`<option>${r}</option>`).join(''))+'</div>','Crear usuario'))
+ +card('Usuarios',tbl(['Usuario','Nombre','Rol','Activo',''],S.usr.map(x=>[x.user,x.nom,x.rol,x.activo?'Sí':'No',raw(x.id==getUid()?'<span class="muted">(usted)</span>':mini('usr:estado',x.id,x.activo?'Desactivar':'Activar','sec')+mini('usr:del',x.id,'Eliminar','del','¿Eliminar definitivamente a '+x.user+'?'))]))+'<p class="muted">Desactivar conserva el historial; Eliminar solo funciona si el usuario no tiene movimientos en la bitácora.</p>')};
+PG.bitacora=()=>card('',tbl(['Fecha','Usuario','Acción','Detalle'],rev(S.bit).map(b=>[b.fecha,b.user,b.accion,b.det])));
+PG.reportes=()=>{const R={pacientes:['Pacientes',['ced','nom','ape','nac','sexo'],S.pac],turnos:['Turnos',['num','prio','estado','fecha','brz'],S.turno],ordenes:['Órdenes de examen',['tipo','estado','fecha'],S.orden],recetas:['Recetas',['med','dosis','cant','estado'],S.receta]};
+ return Object.entries(R).map(([k,[n,cols,rows]])=>card(`${n} (${rows.length}) ${mini('csv',k,'Exportar CSV','sec').replace('data-id','data-k').replace(/data-k="[^"]*"/,`data-k="${k}"`)} ${mini('pdf',k,'Exportar PDF','sec').replace('data-id','data-k').replace(/data-k="[^"]*"/,`data-k="${k}"`)}`,tbl(cols,rev(rows).slice(0,5).map(r=>cols.map(c=>r[c]??''))))).join('')};
+PG.mis_citas=()=>{const u=me(),mias=S.cita.filter(c=>c.idp==u.idp);
+ return card('Agendar una cita','<p class="muted">Horario de atención: 7:00 a 17:00. Un médico no puede tener dos citas a la misma hora y usted puede tener una cita por día.</p>'+frm('mc:agendar','<div class="g2">'+sel('Médico *','med',MEDICOS.map(x=>`<option>${x}</option>`).join(''))+fld('Fecha y hora *','fh','datetime-local','required')+fld('Motivo (opcional)','motivo','text','maxlength="120"')+'</div>','Agendar cita'))
+ +card('Mis citas',tbl(['Fecha y hora','Médico','Motivo','Estado',''],rev(mias).map(c=>[new Date(c.ts).toLocaleString('es-PA'),c.med,c.motivo||'',c.estado,raw(c.estado==='PROGRAMADA'?mini('mc:cancelar',c.id,'Cancelar cita','del'):'')])))};
+PG.cuenta=()=>{const u=me(),p=find('pac',u.idp),e=S.exp.find(x=>x.idp==p.id);
+ const tur=S.turno.filter(t=>t.idp==p.id).map(t=>['Turno',`#${t.num} · ${t.fecha}`,t.estado]),cit=S.cita.filter(c=>c.idp==p.id).map(c=>['Cita',new Date(c.ts).toLocaleString('es-PA')+' · '+c.med,c.estado]);
+ return card('Mis datos',`<p class="muted">Cédula ${esc(p.ced)} · Nacimiento ${esc(p.nac)} · Expediente: ${esc(e?.num||'sin expediente')}. La cédula y la fecha de nacimiento solo las corrige recepción.</p>`+frm('cta:perfil','<div class="g2">'+fld('Nombre *','nom','text',`required value="${esc(p.nom)}"`)+fld('Apellido *','ape','text',`required value="${esc(p.ape)}"`)+fld('Teléfono','tel','text',`value="${esc(p.tel)}"`)+'</div>','Guardar cambios'))
+ +card('Cambiar contraseña',frm('cta:clave','<div class="g2">'+fld('Contraseña actual','actual','password','required')+fld('Nueva (mín. 8)','nueva','password','required')+fld('Repetir nueva','nueva2','password','required')+'</div>','Cambiar contraseña'))
+ +card('Mis turnos y citas',tbl(['Tipo','Detalle','Estado'],[...tur,...cit]))
+ +`<div class="card" style="border-color:#B91C1C"><h2 style="color:#B91C1C">Eliminar mi cuenta</h2><p class="muted">Se elimina su acceso al sistema. Por obligación de trazabilidad, su registro y su historia clínica no se borran.</p>${frm('cta:baja',fld('Confirme con su contraseña','actual','password','required'),'Eliminar mi cuenta','data-confirm="¿Eliminar su cuenta definitivamente?"').replace('<button>','<button class="del">')}</div>`};
+
+/* ---------- Render ---------- */
+function route(){return cur||(me()?'home':'login')}
+function msgs(){const m=flashes.map(([t,x])=>`<div class="msg ${t}">${esc(x)}</div>`).join('');flashes=[];return m}
+function render(){load0();const p=route(),app=document.getElementById('app'),u=me();
+ if(p==='registro'&&!u){const v=k=>esc(ui.reg?.[k]||'');app.innerHTML=`<div class="login" style="width:420px">${logo}<h1>SIGAH</h1><p class="muted">Registro de paciente en línea</p>${msgs()}<form data-f="registro" style="text-align:left"><div class="g2"><div><label>Cédula *</label><input name="ced" required value="${v('ced')}"></div><div><label>Fecha de nacimiento *</label><input type="date" name="nac" required value="${v('nac')}"></div><div><label>Nombre *</label><input name="nom" required value="${v('nom')}"></div><div><label>Apellido *</label><input name="ape" required value="${v('ape')}"></div><div><label>Sexo *</label><select name="sexo" required><option value="">—</option><option value="F">F</option><option value="M">M</option></select></div><div><label>Teléfono</label><input name="tel" value="${v('tel')}"></div><div><label>Nombre de usuario *</label><input name="username" required value="${v('username')}"></div><div></div><div><label>Contraseña (mín. 8) *</label><input type="password" name="clave" required></div><div><label>Repetir contraseña *</label><input type="password" name="clave2" required></div></div><button style="width:100%">Crear cuenta</button></form><p class="muted">Si ya fue registrado en el hospital, use su misma cédula y fecha de nacimiento para vincular su cuenta.</p><p class="muted"><a class="lnk" data-a="nav" data-p="login">Volver al inicio de sesión</a></p></div>`;return}
+ if(!u||p==='login'&&!u){if(p!=='login'){cur='login';render();return}
+  app.innerHTML=`<div class="login">${logo}<h1>SIGAH</h1><p class="muted">Gestión de Procesos de Atención Hospitalaria</p>${msgs()}<form data-f="login" style="text-align:left"><label>Usuario</label><input name="username" required autofocus><label>Contraseña</label><input type="password" name="clave" required><button style="width:100%">Ingresar</button></form><p class="muted">¿Es paciente? <a class="lnk" data-a="nav" data-p="registro">Crear cuenta</a></p><p class="muted">Usuarios: admin, recepcion, enfermera, medico, laboratorio, farmacia, hospital, citas, ambulancia, morgue, paciente<br>Contraseña: <b>Sigah2026*</b></p><div class="demo">Maqueta de demostración: los datos se guardan solo en este navegador. <a class="lnk" data-a="reset">Restablecer datos</a></div></div>`;return}
+ if(p==='login'){go('home');return}
+ const m=/^rf(\d\d)$/.exec(p),num=m?+m[1]:null;let denied=false,body='',title='Panel principal';
+ if(num!==null&&(!V[num]||!ok(num)))denied=true;if(['usuarios','bitacora'].includes(p)&&rol()!=='ADMIN')denied=true;if((p==='cuenta'||p==='mis_citas')&&rol()!=='PACIENTE')denied=true;if(p==='reportes'&&rol()==='PACIENTE')denied=true;
+ if(!denied){if(num!==null){title=MODS[num][0]+' · '+MODS[num][1];body=V[num]();}else if(PG[p]){title={home:'Panel principal',usuarios:'Gestión de usuarios',bitacora:'Bitácora',reportes:'Reportes',cuenta:'Mi cuenta',mis_citas:'Mis citas'}[p];body=PG[p]();}else{denied=true}}
+ const link=(pp,t,on)=>`<a data-a="nav" data-p="${pp}"${on?' class="on"':''}>${esc(t)}</a>`;
+ let side=`<div class="brand">${logo}SIGAH</div>`+link('home','Inicio',p==='home');
+ if(rol()==='PACIENTE')side+='<div class="grp">Paciente</div>'+link('mis_citas','Mis citas',p==='mis_citas')+link('cuenta','Mi cuenta',p==='cuenta');
+ else{side+='<div class="grp">Módulos</div>'+Object.keys(MODS).filter(n=>ok(+n)).map(n=>link('rf'+pad(n,2),MODS[n][0]+' '+MODS[n][1],num==n)).join('')+'<div class="grp">Información</div>'+link('reportes','Reportes',p==='reportes')+(rol()==='ADMIN'?link('usuarios','Usuarios',p==='usuarios')+link('bitacora','Bitácora',p==='bitacora'):'')}
+ side+=`<a data-a="logout">Cerrar sesión</a>`;
+ app.innerHTML=`<aside>${side}</aside><main><div class="top"><h1>${denied?'Acceso denegado':esc(title)}</h1><span class="muted">${esc(u.nom)} · <span class="tag">${esc(u.rol)}</span></span></div>${msgs()}${denied?'<div class="msg err">Acceso denegado (403): su rol no tiene permiso para este módulo.</div>':body}</main>`;}
+function load0(){if(!S)load()}
+/* permisos de acciones */
+function permitido(k){const u=me();if(['login','registro','logout','reset','nav'].includes(k))return true;if(!u)return false;const r=u.rol;
+ if(k==='csv'||k==='pdf')return r!=='PACIENTE';if(k.startsWith('usr:'))return r==='ADMIN';if(k.startsWith('cta:')||k.startsWith('mc:'))return r==='PACIENTE';const m=/^rf(\d\d):/.exec(k);return m?ok(+m[1]):false}
+function dispatch(k,d,form){const h=H[k];if(!h)return;if(!permitido(k)){flash('err','Acceso denegado (403).');render();return}h(d);save();render();if(form&&!flashes.length)void 0}
+document.addEventListener('submit',e=>{const f=e.target.closest('form[data-f]');if(!f)return;e.preventDefault();const d=Object.fromEntries(new FormData(f)),run=()=>dispatch(f.dataset.f,d,f);f.dataset.confirm?ask(f.dataset.confirm,run):run()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;e.preventDefault();const d={...b.dataset},run=()=>dispatch(b.dataset.a,d);b.dataset.confirm?ask(b.dataset.confirm,run):run()});
+load();render();
+</script></body></html>
